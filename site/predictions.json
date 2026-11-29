@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T09:07:49+00:00",
+ "generated_at": "2026-11-29T09:27:35+00:00",
  "model_as_of": "2026-10-01",
  "data_through": "2026-09-30",
  "runs": {
@@ -162,10 +162,10 @@
      "date": "2026-11-29",
      "time": "11:50",
      "vessel": "ALFRED",
-     "chance": 87,
+     "chance": 0,
      "show": "percent",
-     "band": "Likely",
-     "calmac": null,
+     "band": "Unlikely",
+     "calmac": "cancelled",
      "livestock": "red",
      "livestock_source": "calmac"
     },
@@ -177,7 +177,7 @@
      "show": "percent",
      "band": "Likely",
      "calmac": null,
-     "livestock": "red",
+     "livestock": "amber",
      "livestock_source": "calmac"
     },
     {
@@ -235,10 +235,10 @@
      "date": "2026-11-29",
      "time": "10:00",
      "vessel": "ALFRED",
-     "chance": 80,
+     "chance": 0,
      "show": "percent",
-     "band": "Likely",
-     "calmac": null,
+     "band": "Unlikely",
+     "calmac": "cancelled",
      "livestock": "red",
      "livestock_source": "calmac"
     },
@@ -250,7 +250,7 @@
      "show": "percent",
      "band": "Likely",
      "calmac": null,
-     "livestock": "red",
+     "livestock": "amber",
      "livestock_source": "calmac"
     },
     {
@@ -261,7 +261,7 @@
      "show": "percent",
      "band": "Likely",
      "calmac": null,
-     "livestock": "red",
+     "livestock": "amber",
      "livestock_source": "calmac"
     },
     {
@@ -1486,18 +1486,18 @@
    "to": "Brodick",
    "vessel": "ALFRED",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 10.0,
    "p_weather": 0.1901,
    "p_non_weather": 0.0155,
-   "p_runs": 0.7973,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Likely",
+   "band": "Unlikely",
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "Please note no timber or livestock will be carried on these sailings."
+    "why": "CalMac has cancelled this sailing."
    },
    "missing_from_feed": false
   },
@@ -1510,18 +1510,18 @@
    "to": "Troon",
    "vessel": "ALFRED",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 11.8,
    "p_weather": 0.115,
    "p_non_weather": 0.0155,
-   "p_runs": 0.8713,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Likely",
+   "band": "Unlikely",
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "Please note no timber or livestock will be carried on these sailings."
+    "why": "CalMac has cancelled this sailing."
    },
    "missing_from_feed": false
   },
@@ -1543,9 +1543,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "red",
+    "light": "amber",
     "source": "calmac",
-    "why": "Please note no timber or livestock will be carried on these sailings."
+    "why": "Timber and livestock will be taken on a case by case basis."
    },
    "missing_from_feed": false
   },
@@ -1567,9 +1567,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "red",
+    "light": "amber",
     "source": "calmac",
-    "why": "Please note no timber or livestock will be carried on these sailings."
+    "why": "Timber and livestock will be taken on a case by case basis."
    },
    "missing_from_feed": false
   },
@@ -1591,9 +1591,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "red",
+    "light": "amber",
     "source": "calmac",
-    "why": "Please note no timber or livestock will be carried on these sailings."
+    "why": "Timber and livestock will be taken on a case by case basis."
    },
    "missing_from_feed": false
   },
