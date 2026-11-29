@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T19:27:39+00:00",
+ "generated_at": "2026-11-29T19:47:40+00:00",
  "model_as_of": "2026-10-01",
  "data_through": "2026-09-30",
  "runs": {
@@ -318,11 +318,7 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Please note no timber will be taken and livestock will be carried on a sailing by sailing basis."
-   },
+   "livestock": null,
    "missing_from_feed": false
   },
   {
@@ -342,11 +338,7 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Please note no timber will be taken and livestock will be carried on a sailing by sailing basis."
-   },
+   "livestock": null,
    "missing_from_feed": false
   },
   {
@@ -366,11 +358,7 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Please note no timber will be taken and livestock will be carried on a sailing by sailing basis."
-   },
+   "livestock": null,
    "missing_from_feed": false
   },
   {
@@ -390,11 +378,7 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Please note no timber will be taken and livestock will be carried on a sailing by sailing basis."
-   },
+   "livestock": null,
    "missing_from_feed": false
   },
   {
@@ -414,11 +398,7 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Please note no timber will be taken and livestock will be carried on a sailing by sailing basis."
-   },
+   "livestock": null,
    "missing_from_feed": false
   },
   {
@@ -438,11 +418,7 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Please note no timber will be taken and livestock will be carried on a sailing by sailing basis."
-   },
+   "livestock": null,
    "missing_from_feed": false
   },
   {
@@ -462,11 +438,7 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Please note no timber will be taken and livestock will be carried on a sailing by sailing basis."
-   },
+   "livestock": null,
    "missing_from_feed": false
   },
   {
@@ -487,9 +459,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Please note no timber will be taken and livestock will be carried on a sailing by sailing basis."
+    "light": "green",
+    "source": "estimate",
+    "why": "No sign of restrictions in the forecast."
    },
    "missing_from_feed": false
   },
@@ -1494,7 +1466,11 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": null,
+   "livestock": {
+    "light": "red",
+    "source": "calmac",
+    "why": "If sailings do operate no timber or livestock will be carried."
+   },
    "missing_from_feed": false
   },
   {
@@ -1514,7 +1490,11 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": null,
+   "livestock": {
+    "light": "red",
+    "source": "calmac",
+    "why": "If sailings do operate no timber or livestock will be carried."
+   },
    "missing_from_feed": false
   },
   {
@@ -1583,9 +1563,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
-    "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "light": "red",
+    "source": "calmac",
+    "why": "If sailings do operate no timber or livestock will be carried."
    },
    "missing_from_feed": false
   },
