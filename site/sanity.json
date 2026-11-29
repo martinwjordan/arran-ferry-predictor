@@ -1,12 +1,6 @@
 {
- "checked_at": "2026-11-29T09:47:38+00:00",
- "status": "warn",
- "checks": [
-  {
-   "id": "livestock_wording",
-   "status": "warn",
-   "message": "Livestock/timber wording not understood (Ardrossan to Brodick): \"MV Caledonian Isles will take livestock and timber on a sailing by sailing basis.\""
-  }
- ],
+ "checked_at": "2026-11-29T10:07:39+00:00",
+ "status": "ok",
+ "checks": [],
  "quarantine_open": false
 }
