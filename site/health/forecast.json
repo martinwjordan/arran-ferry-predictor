@@ -39,8 +39,10 @@
    ]
   }
  },
+ "error": "ForecastError: ecmwf_ifs: network error: _ssl.c:994: The handshake operation timed out",
  "job": "forecast",
- "last_failure": "2026-11-23T16:02:33+00:00",
+ "last_error": "ForecastError: ecmwf_ifs: network error: _ssl.c:994: The handshake operation timed out",
+ "last_failure": "2026-11-29T00:53:35+00:00",
  "last_success": "2026-11-29T00:06:53+00:00",
- "updated": "2026-11-29T00:06:53+00:00"
+ "updated": "2026-11-29T00:53:35+00:00"
 }
