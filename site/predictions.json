@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T09:27:35+00:00",
+ "generated_at": "2026-11-29T09:47:37+00:00",
  "model_as_of": "2026-10-01",
  "data_through": "2026-09-30",
  "runs": {
@@ -12,17 +12,6 @@
    "from": "Ardrossan",
    "to": "Brodick",
    "sailings": [
-    {
-     "date": "2026-11-29",
-     "time": "09:45",
-     "vessel": "CALEDONIAN ISLES",
-     "chance": 66,
-     "show": "percent",
-     "band": "Uncertain",
-     "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
-    },
     {
      "date": "2026-11-29",
      "time": "12:30",
@@ -72,6 +61,17 @@
      "time": "09:45",
      "vessel": "CALEDONIAN ISLES",
      "chance": 20,
+     "show": "percent",
+     "band": "Unlikely",
+     "calmac": null,
+     "livestock": "red",
+     "livestock_source": "estimate"
+    },
+    {
+     "date": "2026-11-30",
+     "time": "12:30",
+     "vessel": "CALEDONIAN ISLES",
+     "chance": 39,
      "show": "percent",
      "band": "Unlikely",
      "calmac": null,
@@ -333,7 +333,7 @@
    "from": "Ardrossan",
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
-   "departed": false,
+   "departed": true,
    "calmac": null,
    "lead_day": 1,
    "lead_hours": 9.8,
@@ -2079,7 +2079,9 @@
   }
  ],
  "sanity": {
-  "status": "ok",
-  "messages": []
+  "status": "warn",
+  "messages": [
+   "Livestock/timber wording not understood (Ardrossan to Brodick): \"MV Caledonian Isles will take livestock and timber on a sailing by sailing basis.\""
+  ]
  }
 }

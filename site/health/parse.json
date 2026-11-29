@@ -1,14 +1,14 @@
 {
  "details": {
   "events": {
-   "cancelled": 2
+   "at_risk": 1
   },
   "parser_version": 2,
   "reparsed_all": false,
-  "unparsed": 1,
+  "unparsed": 0,
   "versions_parsed": 1
  },
  "job": "parse",
- "last_success": "2026-11-29T09:27:35+00:00",
- "updated": "2026-11-29T09:27:35+00:00"
+ "last_success": "2026-11-29T09:47:37+00:00",
+ "updated": "2026-11-29T09:47:37+00:00"
 }
