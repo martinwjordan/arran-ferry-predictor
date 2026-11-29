@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T14:47:46+00:00",
+ "generated_at": "2026-11-29T15:07:37+00:00",
  "model_as_of": "2026-10-01",
  "data_through": "2026-09-30",
  "runs": {
@@ -238,8 +238,8 @@
      "chance": 94,
      "show": "percent",
      "band": "Likely",
-     "calmac": "at_risk",
-     "livestock": "amber",
+     "calmac": null,
+     "livestock": "green",
      "livestock_source": "estimate"
     },
     {
@@ -1574,7 +1574,7 @@
    "to": "Brodick",
    "vessel": "ALFRED",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 12.2,
    "p_weather": 0.0469,
@@ -1583,9 +1583,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "amber",
+    "light": "green",
     "source": "estimate",
-    "why": "CalMac has warned about this sailing; restrictions often come with that."
+    "why": "No sign of restrictions in the forecast."
    },
    "missing_from_feed": false
   },
