@@ -1,6 +1,12 @@
 {
- "checked_at": "2026-11-30T14:47:48+00:00",
- "status": "ok",
- "checks": [],
+ "checked_at": "2026-11-30T15:07:38+00:00",
+ "status": "warn",
+ "checks": [
+  {
+   "id": "livestock_wording",
+   "status": "warn",
+   "message": "Livestock/timber wording not understood (Troon to Brodick): \"Timber and livestock will not be taken on the 07:30 departure from Brodick\""
+  }
+ ],
  "quarantine_open": false
 }
