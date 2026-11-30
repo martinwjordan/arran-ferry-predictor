@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T09:47:41+00:00",
+ "generated_at": "2026-11-30T10:07:39+00:00",
  "model_as_of": "2026-10-01",
  "data_through": "2026-09-30",
  "runs": {
@@ -21,7 +21,7 @@
      "band": "Unlikely",
      "calmac": null,
      "livestock": "red",
-     "livestock_source": "estimate"
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-11-30",
@@ -32,7 +32,7 @@
      "band": "Unlikely",
      "calmac": null,
      "livestock": "red",
-     "livestock_source": "estimate"
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-11-30",
@@ -43,7 +43,7 @@
      "band": "Unlikely",
      "calmac": null,
      "livestock": "red",
-     "livestock_source": "estimate"
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-01",
@@ -94,7 +94,7 @@
      "band": "Unlikely",
      "calmac": null,
      "livestock": "red",
-     "livestock_source": "estimate"
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-11-30",
@@ -105,7 +105,7 @@
      "band": "Unlikely",
      "calmac": null,
      "livestock": "red",
-     "livestock_source": "estimate"
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-11-30",
@@ -116,7 +116,7 @@
      "band": "Unlikely",
      "calmac": null,
      "livestock": "red",
-     "livestock_source": "estimate"
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-11-30",
@@ -125,9 +125,9 @@
      "chance": 54,
      "show": "percent",
      "band": "Uncertain",
-     "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "calmac": "at_risk",
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-01",
@@ -392,8 +392,8 @@
    "band": "Unlikely",
    "livestock": {
     "light": "red",
-    "source": "estimate",
-    "why": "The sailing itself is unlikely to run."
+    "source": "calmac",
+    "why": "There will be no timber or livestock taken on these sailings until conditions are assessed."
    },
    "missing_from_feed": false
   },
@@ -416,8 +416,8 @@
    "band": "Unlikely",
    "livestock": {
     "light": "red",
-    "source": "estimate",
-    "why": "The sailing itself is unlikely to run."
+    "source": "calmac",
+    "why": "There will be no timber or livestock taken on these sailings until conditions are assessed."
    },
    "missing_from_feed": false
   },
@@ -440,8 +440,8 @@
    "band": "Unlikely",
    "livestock": {
     "light": "red",
-    "source": "estimate",
-    "why": "The sailing itself is unlikely to run."
+    "source": "calmac",
+    "why": "There will be no timber or livestock taken on these sailings until conditions are assessed."
    },
    "missing_from_feed": false
   },
@@ -464,8 +464,8 @@
    "band": "Unlikely",
    "livestock": {
     "light": "red",
-    "source": "estimate",
-    "why": "The sailing itself is unlikely to run."
+    "source": "calmac",
+    "why": "There will be no timber or livestock taken on these sailings until conditions are assessed."
    },
    "missing_from_feed": false
   },
@@ -488,8 +488,8 @@
    "band": "Unlikely",
    "livestock": {
     "light": "red",
-    "source": "estimate",
-    "why": "The sailing itself is unlikely to run."
+    "source": "calmac",
+    "why": "There will be no timber or livestock taken on these sailings until conditions are assessed."
    },
    "missing_from_feed": false
   },
@@ -512,8 +512,8 @@
    "band": "Unlikely",
    "livestock": {
     "light": "red",
-    "source": "estimate",
-    "why": "The sailing itself is unlikely to run."
+    "source": "calmac",
+    "why": "There will be no timber or livestock taken on these sailings until conditions are assessed."
    },
    "missing_from_feed": false
   },
@@ -526,7 +526,7 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "at_risk",
    "lead_day": 1,
    "lead_hours": 19.3,
    "p_weather": 0.4006,
@@ -535,9 +535,9 @@
    "show": "percent",
    "band": "Uncertain",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "There will be no timber or livestock taken on these sailings until conditions are assessed."
    },
    "missing_from_feed": false
   },
