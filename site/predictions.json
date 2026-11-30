@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T07:27:36+00:00",
+ "generated_at": "2026-11-30T07:47:42+00:00",
  "model_as_of": "2026-10-01",
  "data_through": "2026-09-30",
  "runs": {
@@ -160,17 +160,6 @@
    "sailings": [
     {
      "date": "2026-11-30",
-     "time": "07:30",
-     "vessel": "ALFRED",
-     "chance": 15,
-     "show": "percent",
-     "band": "Unlikely",
-     "calmac": null,
-     "livestock": "red",
-     "livestock_source": "calmac"
-    },
-    {
-     "date": "2026-11-30",
      "time": "12:05",
      "vessel": "ALFRED",
      "chance": 22,
@@ -216,6 +205,17 @@
     {
      "date": "2026-12-02",
      "time": "12:05",
+     "vessel": "ALFRED",
+     "chance": 98,
+     "show": "percent",
+     "band": "Likely",
+     "calmac": null,
+     "livestock": "green",
+     "livestock_source": "estimate"
+    },
+    {
+     "date": "2026-12-02",
+     "time": "16:00",
      "vessel": "ALFRED",
      "chance": 98,
      "show": "percent",
@@ -1509,7 +1509,7 @@
    "from": "Brodick",
    "to": "Troon",
    "vessel": "ALFRED",
-   "departed": false,
+   "departed": true,
    "calmac": null,
    "lead_day": 1,
    "lead_hours": 7.5,
@@ -1547,7 +1547,7 @@
     "source": "calmac",
     "why": "If sailings do operate no timber or livestock will be carried."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "301|Brodick|2026-11-30T12:05:00+00:00",
@@ -1571,7 +1571,7 @@
     "source": "calmac",
     "why": "If sailings do operate no timber or livestock will be carried."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "301|Troon|2026-11-30T14:10:00+00:00",
@@ -1595,7 +1595,7 @@
     "source": "calmac",
     "why": "If sailings do operate no timber or livestock will be carried."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "301|Brodick|2026-11-30T16:00:00+00:00",
