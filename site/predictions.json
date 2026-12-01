@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T09:07:45+00:00",
+ "generated_at": "2026-12-01T09:27:43+00:00",
  "model_as_of": "2026-10-01",
  "data_through": "2026-09-30",
  "runs": {
@@ -310,18 +310,18 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": true,
-   "calmac": "cancelled",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 7.0,
    "p_weather": 0.3602,
    "p_non_weather": 0.0952,
-   "p_runs": 0.0,
+   "p_runs": 0.5789,
    "show": "percent",
-   "band": "Unlikely",
+   "band": "Uncertain",
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "CalMac has cancelled this sailing."
+    "why": "No timber or livestock will be carried on morning sailings."
    },
    "missing_from_feed": false
   },
@@ -2079,9 +2079,7 @@
   }
  ],
  "sanity": {
-  "status": "warn",
-  "messages": [
-   "Livestock/timber wording not understood (Troon to Brodick): \"Timber and livestock will not be taken on the 07:30 departure from Brodick\""
-  ]
+  "status": "ok",
+  "messages": []
  }
 }
