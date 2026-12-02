@@ -1,6 +1,12 @@
 {
- "checked_at": "2026-12-01T23:47:43+00:00",
- "status": "ok",
- "checks": [],
+ "checked_at": "2026-12-02T00:07:41+00:00",
+ "status": "warn",
+ "checks": [
+  {
+   "id": "forecast_fresh",
+   "status": "warn",
+   "message": "The newest weather forecast is 18 hours old."
+  }
+ ],
  "quarantine_open": false
 }

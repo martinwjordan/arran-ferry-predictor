@@ -1,23 +1,30 @@
 # Live scorecard
 
-Built 2026-12-01T23:47:45+00:00. Labels 2026-11-24 to 2026-11-29: 91 sailings labelled, 70 scored. 5 predictions left out because CalMac had already cancelled.
+Built 2026-12-02T00:07:42+00:00. Labels 2026-11-24 to 2026-11-30: 107 sailings labelled, 85 scored. 12 predictions left out because CalMac had already cancelled.
 
 | Lead day | Sailings | Ran | Mean chance | Brier | Assume sails | Climatology | Skill vs climatology | AUC |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 68 | 91% | 88% | 0.0811 | 0.0882 | 0.0869 | 0.067 | 0.659 |
-| 2 | 50 | 90% | 87% | 0.0949 | 0.1 | 0.0955 | 0.007 | 0.498 |
-| 3 | 42 | 83% | 86% | 0.1522 | 0.1667 | 0.1408 | -0.081 | 0.441 |
-| 4 | 28 | 75% | 87% | 0.2162 | 0.25 | 0.1987 | – | 0.32 |
-| 5 | 3 | 67% | 87% | 0.2434 | 0.3333 | 0.2479 | – | 0.5 |
+| 1 | 83 | 83% | 78% | 0.1147 | 0.1687 | 0.1411 | 0.187 | 0.8 |
+| 2 | 65 | 80% | 76% | 0.1326 | 0.2 | 0.1628 | 0.185 | 0.741 |
+| 3 | 57 | 74% | 73% | 0.19 | 0.2632 | 0.2056 | 0.076 | 0.648 |
+| 4 | 43 | 65% | 73% | 0.2363 | 0.3488 | 0.2646 | 0.107 | 0.562 |
+| 5 | 6 | 67% | 71% | 0.2276 | 0.3333 | 0.2479 | – | 0.5 |
 
 | Band | Sailings | Ran | Mean chance |
 |---|---|---|---|
 | Likely | 184 | 86% | 88% |
-| Uncertain | 7 | 100% | 68% |
-| Unlikely | 0 | – | – |
+| Uncertain | 40 | 57% | 52% |
+| Unlikely | 30 | 47% | 28% |
 
 Confident calls that went the other way:
 
+- 2026-11-30 18:10 route 301 (ALFRED): 29% at day 3, operated (at_risk)
+- 2026-11-30 18:00 route 003 (CALEDONIAN ISLES): 24% at day 3, operated (timetable)
+- 2026-11-30 16:40 route 003 (CALEDONIAN ISLES): 18% at day 3, operated (timetable)
+- 2026-11-30 16:00 route 301 (ALFRED): 25% at day 3, operated (at_risk)
+- 2026-11-30 12:30 route 003 (CALEDONIAN ISLES): 16% at day 1, operated (timetable)
+- 2026-11-30 11:05 route 003 (CALEDONIAN ISLES): 16% at day 1, operated (at_risk)
+- 2026-11-30 07:30 route 301 (ALFRED): 15% at day 1, operated (timetable)
 - 2026-11-29 19:20 route 003 (CALEDONIAN ISLES): 80% at day 1, cancelled_weather (notice)
 - 2026-11-29 15:30 route 301 (ALFRED): 94% at day 1, cancelled_weather (notice)
 - 2026-11-29 13:40 route 301 (ALFRED): 93% at day 1, cancelled_weather (notice)
