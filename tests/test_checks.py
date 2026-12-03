@@ -94,7 +94,8 @@ def test_sanity_fails_on_tonights_failure_and_opens_then_closes_quarantine(tmp_p
     assert ids["mass_removal_003"] == "warn" and ids["timetable_301"] == "fail"
     assert out["quarantine_open"]
     assert json.loads((site / "predictions.json").read_text())["sanity"]["status"] == "fail"
-    assert checks.gate(site) == 1
+    assert checks.gate(site, data, NOW) == "hold"  # one failing run: banner, no issue yet
+    assert checks.gate(site, data, NOW + timedelta(minutes=20)) == "open"  # still failing next run: one issue
 
     # Next run: feed back, nothing shown cancelled
     later = NOW + timedelta(minutes=20)
@@ -110,7 +111,7 @@ def test_sanity_fails_on_tonights_failure_and_opens_then_closes_quarantine(tmp_p
     assert not out["quarantine_open"]
     auto = [w for w in checks.quarantine_windows(data) if w["start"] == NOW]  # config/quarantine.yaml adds its own
     assert len(auto) == 1 and auto[0]["end"] == later
-    assert checks.gate(site) == 0
+    assert checks.gate(site, data, later) == "close"
 
 
 def test_sanity_flags_stale_collect_and_forecast(tmp_path):
@@ -119,3 +120,7 @@ def test_sanity_flags_stale_collect_and_forecast(tmp_path):
     data, site = _setup(tmp_path, rows, [], predictions=preds, collected=NOW - timedelta(hours=2))
     ids = {c["id"]: c["status"] for c in checks.sanity(NOW, data, site)["checks"]}
     assert ids["collect_fresh"] == "fail" and ids["forecast_fresh"] == "warn"
+
+
+def test_gate_holds_with_no_sanity_check_yet(tmp_path):
+    assert checks.gate(tmp_path, tmp_path, NOW) == "hold"

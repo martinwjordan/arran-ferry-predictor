@@ -54,4 +54,4 @@ A successful call returns HTTP 204. Use cron-job.org's "Test run" and check that
 
 - The Actions tab shows `collect` runs every 20 minutes, triggered by `workflow_dispatch`.
 - `site/health/collect.json` on the `data` branch updates every run.
-- Three failures in a row still open a `pipeline-failure` issue.
+- Three failures in a row still open a `pipeline-failure` issue. A run that only fails its data checks stays green; that opens one `data-problem` issue instead.

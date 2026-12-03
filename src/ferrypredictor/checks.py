@@ -14,7 +14,8 @@ CalMac had cancelled one sailing (Friday's 07:00 from Ardrossan). Three layers s
 
 2. Sanity gate (run after predict). Checks the feed, the timetable, the predictions, the forecasts and the
    livestock wording against simple invariants. Writes site/sanity.json; the page and Home Assistant show a
-   "data problem" banner on a failure, and the workflow fails so three in a row raise a GitHub issue.
+   "data problem" banner on a failure; two failing runs in a row open one `data-problem` GitHub issue,
+   which closes when the checks pass. The run itself doesn't fail (see gate()).
 
 3. Quarantine. While the gate is failing, the window is recorded (data/state/quarantine.json), and windows can
    be added by hand (config/quarantine.yaml). Sailings due in a quarantine window, and removals or predictions
@@ -216,15 +217,29 @@ def run_sanity(now: datetime, data_dir: Path, site_dir: Path) -> dict:
     return {"status": out["status"], "problems": [c["message"] for c in out["checks"]]}
 
 
-def gate(site_dir: Path) -> int:
-    """Exit code for the workflow's last step: 1 when the latest sanity check failed."""
+ALERT_AFTER = timedelta(minutes=15)  # two failing collect runs in a row (they run every 20 minutes)
+
+
+def gate(site_dir: Path, data_dir: Path, now: datetime) -> str:
+    """The workflow's alert decision after the sanity check: "open", "close" or "hold".
+
+    A data problem no longer fails the run: an outage at CalMac's end failed every 20-minute run and
+    emailed M each time (26 to 27 November, 3 December). The banner and Home Assistant alert still go
+    out from the first failing run; GitHub gets one `data-problem` issue per outage instead, opened once
+    the gate has failed for two runs in a row ("open") and closed when it passes ("close").
+    Failures are printed as warning annotations on the run.
+    """
     path = Path(site_dir) / "sanity.json"
     if not path.exists():
-        return 0
+        return "hold"
     out = json.loads(path.read_text())
-    if out.get("status") == "fail":
-        for c in out["checks"]:
-            if c["status"] == "fail":
-                print(f"sanity: {c['message']}")
-        return 1
-    return 0
+    if out.get("status") != "fail":
+        return "close"
+    for c in out["checks"]:
+        if c["status"] == "fail":
+            print(f"::warning title=Data problem::{c['message']}")
+    windows = load_state(Path(data_dir) / "state" / QUARANTINE_STATE, [])
+    open_w = windows[-1] if windows and windows[-1].get("end") is None else None
+    if open_w and now - _ts(open_w["start"]) >= ALERT_AFTER:
+        return "open"
+    return "hold"

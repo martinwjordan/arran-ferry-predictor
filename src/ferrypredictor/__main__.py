@@ -114,10 +114,15 @@ def main(argv: list[str] | None = None) -> int:
         return 2
     env = {k: os.environ[k] for k in REQUIRED[args.job]}
     now = datetime.now(timezone.utc)
-    if args.job == "gate":  # the workflow's last step: fail when the sanity check failed
+    if args.job == "gate":  # after the commit: decide whether to open or close the data-problem issue
         from .checks import gate
 
-        return gate(SITE_DIR)
+        decision = gate(SITE_DIR, DATA_DIR, now)
+        print(f"decision={decision}")
+        if out := os.environ.get("GITHUB_OUTPUT"):
+            with open(out, "a") as f:
+                f.write(f"decision={decision}\n")
+        return 0
     job = {"collect": _collect, "ais": _ais, "forecast": _forecast, "backfill": _backfill, "parse": _parse, "site": _site, "predict": _predict,
            "labels": _labels, "score": _score, "archive": _archive,
            "sanity": _sanity}[args.job]

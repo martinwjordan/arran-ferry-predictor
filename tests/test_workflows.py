@@ -70,9 +70,11 @@ def test_collect_parses_notices_then_predicts_with_what_they_read_checked_out():
     assert runs.index("python -m ferrypredictor predict") == runs.index("python -m ferrypredictor parse") + 1
     assert runs.index("python -m ferrypredictor sanity") == runs.index("python -m ferrypredictor predict") + 1
     assert runs.index("python -m ferrypredictor labels") == runs.index("python -m ferrypredictor sanity") + 1
-    # The gate fails the run only after the data (with the banner) is committed and the page rebuilt
+    # The gate decides on the data-problem issue after the data (with the banner) is committed
     commit = next(i for i, r in enumerate(runs) if r.startswith("bash scripts/commit_with_retry.sh"))
-    assert runs.index("python -m ferrypredictor gate") > commit
+    gate = runs.index("python -m ferrypredictor gate")
+    assert gate > commit
+    assert runs[gate + 1].startswith("bash scripts/data_problem_issue.sh") and "steps.gate.outputs.decision" in runs[gate + 1]
     assert runs.index("python -m ferrypredictor score") == runs.index("python -m ferrypredictor labels") + 1
     assert "data/predictions" in checkout and "data/labels_live" in checkout
 
