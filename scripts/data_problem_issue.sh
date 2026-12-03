@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
 # One GitHub issue per data outage (CalMac's feed empty, stale forecasts, and so on), not a failed run
 # and an email every 20 minutes. GitHub emails the repo owner when the issue opens and when it closes.
-# Usage: data_problem_issue.sh <open|close|hold> <path to sanity.json>
+# Usage: data_problem_issue.sh <open|close|hold> <path to sanity.json> [failing since, UK time]
 set -euo pipefail
 
 decision="${1:?usage: data_problem_issue.sh <open|close|hold> <sanity.json>}"
 sanity="${2:?usage: data_problem_issue.sh <open|close|hold> <sanity.json>}"
 label="data-problem"
+since="${3:-$(date -u +'%H:%M %-d %b')}"
 repo="${GITHUB_REPOSITORY:?GITHUB_REPOSITORY not set}"
 run_url="${GITHUB_SERVER_URL:-https://github.com}/${repo}/actions/runs/${GITHUB_RUN_ID:-}"
 
@@ -23,7 +24,7 @@ case "$decision" in
 out = json.load(open(sys.argv[1]))
 print("\n".join("- " + c["message"] for c in out["checks"] if c["status"] == "fail"))' "$sanity")
     gh issue create --repo "$repo" --label "$label" \
-      --title "Data problem: sanity checks failing since $(date -u +'%H:%M %d %b') UTC" \
+      --title "Data problem: sanity checks failing since ${since}" \
       --body "The collect job's sanity checks have failed two runs in a row.
 
 ${problems}
@@ -34,7 +35,7 @@ First reported by ${run_url}"
     ;;
   close)
     if [ -n "$open" ]; then
-      gh issue comment "$open" --repo "$repo" --body "Sanity checks passing again at $(date -u +'%H:%M %d %b') UTC (${run_url}). Closing."
+      gh issue comment "$open" --repo "$repo" --body "Sanity checks passing again at $(TZ=Europe/London date +'%H:%M %-d %b') (${run_url}). Closing."
       gh issue close "$open" --repo "$repo"
     fi
     ;;

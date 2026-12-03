@@ -64,7 +64,7 @@ jobs:
         id: gate
         run: python -m ferrypredictor gate
       - name: Open or close the data-problem issue
-        run: bash scripts/data_problem_issue.sh "${{ steps.gate.outputs.decision }}" store/site/sanity.json
+        run: bash scripts/data_problem_issue.sh "${{ steps.gate.outputs.decision }}" store/site/sanity.json "${{ steps.gate.outputs.since }}"
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Raise an issue after three failures in a row
