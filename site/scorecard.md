@@ -1,23 +1,27 @@
 # Live scorecard
 
-Built 2026-12-02T23:47:46+00:00. Labels 2026-11-24 to 2026-11-30: 107 sailings labelled, 85 scored. 12 predictions left out because CalMac had already cancelled.
+Built 2026-12-03T00:07:47+00:00. Labels 2026-11-24 to 2026-12-01: 120 sailings labelled, 98 scored. 13 predictions left out because CalMac had already cancelled.
 
 | Lead day | Sailings | Ran | Mean chance | Brier | Assume sails | Climatology | Skill vs climatology | AUC |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 83 | 83% | 78% | 0.1147 | 0.1687 | 0.1443 | 0.205 | 0.8 |
-| 2 | 65 | 80% | 76% | 0.1326 | 0.2 | 0.1666 | 0.204 | 0.741 |
-| 3 | 57 | 74% | 73% | 0.19 | 0.2632 | 0.2082 | 0.087 | 0.648 |
-| 4 | 43 | 65% | 73% | 0.2363 | 0.3488 | 0.2672 | 0.116 | 0.562 |
+| 1 | 96 | 84% | 75% | 0.1289 | 0.1562 | 0.1354 | 0.048 | 0.772 |
+| 2 | 78 | 82% | 74% | 0.1364 | 0.1795 | 0.1519 | 0.102 | 0.724 |
+| 3 | 70 | 77% | 74% | 0.1658 | 0.2286 | 0.1841 | 0.099 | 0.667 |
+| 4 | 56 | 71% | 75% | 0.198 | 0.2857 | 0.2233 | 0.113 | 0.591 |
 | 5 | 6 | 67% | 71% | 0.2276 | 0.3333 | 0.2338 | – | 0.5 |
 
 | Band | Sailings | Ran | Mean chance |
 |---|---|---|---|
-| Likely | 184 | 86% | 88% |
-| Uncertain | 40 | 57% | 52% |
-| Unlikely | 30 | 47% | 28% |
+| Likely | 214 | 87% | 87% |
+| Uncertain | 59 | 66% | 54% |
+| Unlikely | 33 | 52% | 29% |
 
 Confident calls that went the other way:
 
+- 2026-12-01 12:30 route 003 (CALEDONIAN ISLES): 33% at day 1, operated (timetable)
+- 2026-12-01 12:05 route 301 (ALFRED): 38% at day 1, operated (at_risk)
+- 2026-12-01 11:05 route 003 (CALEDONIAN ISLES): 32% at day 1, operated (timetable)
+- 2026-12-01 07:00 route 003 (CALEDONIAN ISLES): 75% at day 4, cancelled_other (notice)
 - 2026-11-30 18:10 route 301 (ALFRED): 29% at day 3, operated (at_risk)
 - 2026-11-30 18:00 route 003 (CALEDONIAN ISLES): 24% at day 3, operated (timetable)
 - 2026-11-30 16:40 route 003 (CALEDONIAN ISLES): 18% at day 3, operated (timetable)
@@ -29,9 +33,5 @@ Confident calls that went the other way:
 - 2026-11-29 15:30 route 301 (ALFRED): 94% at day 1, cancelled_weather (notice)
 - 2026-11-29 13:40 route 301 (ALFRED): 93% at day 1, cancelled_weather (notice)
 - 2026-11-29 11:50 route 301 (ALFRED): 87% at day 1, cancelled_weather (notice)
-- 2026-11-29 10:00 route 301 (ALFRED): 80% at day 1, cancelled_weather (notice)
-- 2026-11-28 15:20 route 003 (CALEDONIAN ISLES): 86% at day 3, cancelled_other (notice)
-- 2026-11-28 13:55 route 003 (CALEDONIAN ISLES): 83% at day 3, cancelled_other (notice)
-- 2026-11-24 16:40 route 003 (CALEDONIAN ISLES): 75% at day 1, cancelled_weather (diversion_timetable)
 
 Skill is shown from 30 sailings per lead day. Brier: lower is better.
