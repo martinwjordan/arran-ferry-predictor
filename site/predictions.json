@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:07:40+00:00",
+ "generated_at": "2026-12-04T19:27:43+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -86,17 +86,6 @@
    "to": "Ardrossan",
    "sailings": [
     {
-     "date": "2026-12-04",
-     "time": "19:20",
-     "vessel": "CALEDONIAN ISLES",
-     "chance": 78,
-     "show": "percent",
-     "band": "Likely",
-     "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
-    },
-    {
      "date": "2026-12-05",
      "time": "08:20",
      "vessel": "CALEDONIAN ISLES",
@@ -145,6 +134,17 @@
      "time": "08:20",
      "vessel": "CALEDONIAN ISLES",
      "chance": 85,
+     "show": "percent",
+     "band": "Likely",
+     "calmac": null,
+     "livestock": "green",
+     "livestock_source": "estimate"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:05",
+     "vessel": "CALEDONIAN ISLES",
+     "chance": 86,
      "show": "percent",
      "band": "Likely",
      "calmac": null,
@@ -493,7 +493,7 @@
    "from": "Brodick",
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
-   "departed": false,
+   "departed": true,
    "calmac": null,
    "lead_day": 1,
    "lead_hours": 7.3,
