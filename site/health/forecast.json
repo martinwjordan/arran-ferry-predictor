@@ -1,17 +1,17 @@
 {
  "details": {
   "rows": {
-   "ecmwf_ifs": 630,
-   "ecmwf_ifs025": 630,
-   "gfs_seamless": 630,
-   "marine": 630,
-   "ukmo_uk_deterministic_2km": 245
+   "ecmwf_ifs": 615,
+   "ecmwf_ifs025": 0,
+   "gfs_seamless": 0,
+   "marine": 615,
+   "ukmo_uk_deterministic_2km": 230
   },
   "run_times": {
-   "ecmwf_ifs": "2026-12-04T06:00:00+00:00",
+   "ecmwf_ifs": "2026-12-04T12:00:00+00:00",
    "ecmwf_ifs025": "2026-12-04T06:00:00+00:00",
    "gfs_seamless": "2026-12-04T12:00:00+00:00",
-   "ukmo_uk_deterministic_2km": "2026-12-04T14:00:00+00:00"
+   "ukmo_uk_deterministic_2km": "2026-12-04T16:00:00+00:00"
   },
   "shared_grid_cells": {
    "ecmwf_ifs": [
@@ -19,29 +19,12 @@
      "ardrossan",
      "mid_ardrossan"
     ]
-   ],
-   "ecmwf_ifs025": [
-    [
-     "ardrossan",
-     "troon"
-    ],
-    [
-     "brodick",
-     "mid_ardrossan",
-     "mid_troon"
-    ]
-   ],
-   "gfs_seamless": [
-    [
-     "mid_ardrossan",
-     "mid_troon"
-    ]
    ]
   }
  },
  "job": "forecast",
  "last_error": "ForecastError: ecmwf_ifs: network error: _ssl.c:994: The handshake operation timed out",
  "last_failure": "2026-11-29T00:53:35+00:00",
- "last_success": "2026-12-04T18:53:30+00:00",
- "updated": "2026-12-04T18:53:30+00:00"
+ "last_success": "2026-12-04T21:15:07+00:00",
+ "updated": "2026-12-04T21:15:07+00:00"
 }
