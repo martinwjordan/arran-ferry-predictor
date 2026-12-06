@@ -1,19 +1,19 @@
 # Live scorecard
 
-Built 2026-12-05T23:47:42+00:00. Labels 2026-11-24 to 2026-12-03: 151 sailings labelled, 121 scored. 13 predictions left out because CalMac had already cancelled.
+Built 2026-12-06T00:07:53+00:00. Labels 2026-11-24 to 2026-12-04: 167 sailings labelled, 137 scored. 13 predictions left out because CalMac had already cancelled.
 
 | Lead day | Sailings | Ran | Mean chance | Brier | Assume sails | Climatology | Skill vs climatology | AUC |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 119 | 87% | 78% | 0.1061 | 0.1261 | 0.1147 | 0.075 | 0.797 |
-| 2 | 101 | 86% | 78% | 0.1072 | 0.1386 | 0.1237 | 0.134 | 0.772 |
-| 3 | 93 | 83% | 78% | 0.1273 | 0.172 | 0.1455 | 0.125 | 0.73 |
-| 4 | 79 | 80% | 79% | 0.1444 | 0.2025 | 0.1664 | 0.132 | 0.666 |
-| 5 | 12 | 83% | 79% | 0.1224 | 0.1667 | 0.1309 | – | 0.7 |
+| 1 | 135 | 89% | 80% | 0.0959 | 0.1111 | 0.1044 | 0.081 | 0.806 |
+| 2 | 117 | 88% | 80% | 0.095 | 0.1197 | 0.1105 | 0.141 | 0.78 |
+| 3 | 109 | 85% | 80% | 0.1122 | 0.1468 | 0.1281 | 0.124 | 0.741 |
+| 4 | 95 | 83% | 80% | 0.1239 | 0.1684 | 0.1429 | 0.133 | 0.678 |
+| 5 | 15 | 87% | 80% | 0.1041 | 0.1333 | 0.1103 | – | 0.692 |
 
 | Band | Sailings | Ran | Mean chance |
 |---|---|---|---|
-| Likely | 312 | 91% | 88% |
-| Uncertain | 59 | 66% | 54% |
+| Likely | 377 | 93% | 88% |
+| Uncertain | 61 | 67% | 55% |
 | Unlikely | 33 | 52% | 29% |
 
 Confident calls that went the other way:

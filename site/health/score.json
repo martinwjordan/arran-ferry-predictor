@@ -1,10 +1,10 @@
 {
  "details": {
-  "labelled": 151,
-  "labels_through": "2026-12-03",
-  "scored": 121
+  "labelled": 167,
+  "labels_through": "2026-12-04",
+  "scored": 137
  },
  "job": "score",
- "last_success": "2026-12-05T23:47:42+00:00",
- "updated": "2026-12-05T23:47:42+00:00"
+ "last_success": "2026-12-06T00:07:53+00:00",
+ "updated": "2026-12-06T00:07:53+00:00"
 }
