@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T14:27:32+00:00",
+ "generated_at": "2026-12-06T14:47:34+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -16,23 +16,23 @@
      "date": "2026-12-06",
      "time": "15:15",
      "vessel": "CALEDONIAN ISLES",
-     "chance": 86,
+     "chance": 0,
      "show": "percent",
-     "band": "Likely",
-     "calmac": "at_risk",
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-06",
      "time": "18:00",
      "vessel": "CALEDONIAN ISLES",
-     "chance": 85,
+     "chance": 0,
      "show": "percent",
-     "band": "Likely",
-     "calmac": "at_risk",
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-07",
@@ -89,12 +89,12 @@
      "date": "2026-12-06",
      "time": "16:40",
      "vessel": "CALEDONIAN ISLES",
-     "chance": 86,
+     "chance": 0,
      "show": "percent",
-     "band": "Likely",
-     "calmac": "at_risk",
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-06",
@@ -233,6 +233,17 @@
    "sailings": [
     {
      "date": "2026-12-06",
+     "time": "16:30",
+     "vessel": "ALFRED",
+     "chance": 98,
+     "show": "percent",
+     "band": "Likely",
+     "calmac": null,
+     "livestock": "green",
+     "livestock_source": "estimate"
+    },
+    {
+     "date": "2026-12-06",
      "time": "18:10",
      "vessel": "ALFRED",
      "chance": 98,
@@ -281,17 +292,6 @@
      "vessel": "ALFRED",
      "chance": 96,
      "show": "percent",
-     "band": "Likely",
-     "calmac": null,
-     "livestock": "green",
-     "livestock_source": "estimate"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "10:15",
-     "vessel": "ALFRED",
-     "chance": 92,
-     "show": "band",
      "band": "Likely",
      "calmac": null,
      "livestock": "green",
@@ -418,18 +418,18 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 9.2,
    "p_weather": 0.0157,
    "p_non_weather": 0.1279,
-   "p_runs": 0.8584,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Likely",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "CalMac has warned about this sailing; restrictions often come with that."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
    "missing_from_feed": false
   },
@@ -442,18 +442,18 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 10.7,
    "p_weather": 0.019,
    "p_non_weather": 0.1279,
-   "p_runs": 0.8555,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Likely",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "CalMac has warned about this sailing; restrictions often come with that."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
    "missing_from_feed": false
   },
@@ -466,18 +466,18 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 12.0,
    "p_weather": 0.0213,
    "p_non_weather": 0.1279,
-   "p_runs": 0.8535,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Likely",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "CalMac has warned about this sailing; restrictions often come with that."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
    "missing_from_feed": false
   },
@@ -1486,6 +1486,26 @@
    "missing_from_feed": false
   },
   {
+   "key": "301|Troon|2026-12-06T11:30:00+00:00",
+   "route": "301",
+   "date": "2026-12-06",
+   "depart": "11:30",
+   "from": "Troon",
+   "to": "Brodick",
+   "vessel": "ALFRED",
+   "departed": true,
+   "calmac": null,
+   "lead_day": null,
+   "lead_hours": null,
+   "p_weather": null,
+   "p_non_weather": null,
+   "p_runs": null,
+   "show": "percent",
+   "band": null,
+   "livestock": null,
+   "missing_from_feed": false
+  },
+  {
    "key": "301|Brodick|2026-12-06T11:50:00+00:00",
    "route": "301",
    "date": "2026-12-06",
@@ -1530,6 +1550,30 @@
    "missing_from_feed": false
   },
   {
+   "key": "301|Brodick|2026-12-06T13:50:00+00:00",
+   "route": "301",
+   "date": "2026-12-06",
+   "depart": "13:50",
+   "from": "Brodick",
+   "to": "Troon",
+   "vessel": "ALFRED",
+   "departed": true,
+   "calmac": null,
+   "lead_day": 1,
+   "lead_hours": 7.8,
+   "p_weather": 0.0017,
+   "p_non_weather": 0.0167,
+   "p_runs": 0.9816,
+   "show": "percent",
+   "band": "Likely",
+   "livestock": {
+    "light": "green",
+    "source": "estimate",
+    "why": "No sign of restrictions in the forecast."
+   },
+   "missing_from_feed": false
+  },
+  {
    "key": "301|Brodick|2026-12-06T15:30:00+00:00",
    "route": "301",
    "date": "2026-12-06",
@@ -1544,6 +1588,30 @@
    "p_weather": 0.0017,
    "p_non_weather": 0.0167,
    "p_runs": 0.9816,
+   "show": "percent",
+   "band": "Likely",
+   "livestock": {
+    "light": "green",
+    "source": "estimate",
+    "why": "No sign of restrictions in the forecast."
+   },
+   "missing_from_feed": false
+  },
+  {
+   "key": "301|Troon|2026-12-06T16:30:00+00:00",
+   "route": "301",
+   "date": "2026-12-06",
+   "depart": "16:30",
+   "from": "Troon",
+   "to": "Brodick",
+   "vessel": "ALFRED",
+   "departed": false,
+   "calmac": null,
+   "lead_day": 1,
+   "lead_hours": 10.5,
+   "p_weather": 0.0025,
+   "p_non_weather": 0.0167,
+   "p_runs": 0.9809,
    "show": "percent",
    "band": "Likely",
    "livestock": {
