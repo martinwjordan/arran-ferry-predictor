@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:27:39+00:00",
+ "generated_at": "2026-12-06T16:47:41+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -87,17 +87,6 @@
    "sailings": [
     {
      "date": "2026-12-06",
-     "time": "16:40",
-     "vessel": "CALEDONIAN ISLES",
-     "chance": 0,
-     "show": "percent",
-     "band": "Unlikely",
-     "calmac": "cancelled",
-     "livestock": "red",
-     "livestock_source": "calmac"
-    },
-    {
-     "date": "2026-12-06",
      "time": "19:20",
      "vessel": "CALEDONIAN ISLES",
      "chance": 85,
@@ -143,6 +132,17 @@
     {
      "date": "2026-12-07",
      "time": "16:40",
+     "vessel": "CALEDONIAN ISLES",
+     "chance": 85,
+     "show": "percent",
+     "band": "Likely",
+     "calmac": null,
+     "livestock": "green",
+     "livestock_source": "estimate"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "19:20",
      "vessel": "CALEDONIAN ISLES",
      "chance": 85,
      "show": "percent",
@@ -233,17 +233,6 @@
    "sailings": [
     {
      "date": "2026-12-06",
-     "time": "16:30",
-     "vessel": "ALFRED",
-     "chance": 98,
-     "show": "percent",
-     "band": "Likely",
-     "calmac": null,
-     "livestock": "green",
-     "livestock_source": "estimate"
-    },
-    {
-     "date": "2026-12-06",
      "time": "18:10",
      "vessel": "ALFRED",
      "chance": 98,
@@ -292,6 +281,17 @@
      "vessel": "ALFRED",
      "chance": 96,
      "show": "percent",
+     "band": "Likely",
+     "calmac": null,
+     "livestock": "green",
+     "livestock_source": "estimate"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "10:15",
+     "vessel": "ALFRED",
+     "chance": 92,
+     "show": "band",
      "band": "Likely",
      "calmac": null,
      "livestock": "green",
@@ -441,7 +441,7 @@
    "from": "Brodick",
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
-   "departed": false,
+   "departed": true,
    "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 10.7,
@@ -1605,7 +1605,7 @@
    "from": "Troon",
    "to": "Brodick",
    "vessel": "ALFRED",
-   "departed": false,
+   "departed": true,
    "calmac": null,
    "lead_day": 1,
    "lead_hours": 10.5,
