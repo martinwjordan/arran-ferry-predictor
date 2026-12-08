@@ -1,6 +1,6 @@
 # Live scorecard
 
-Built 2026-12-08T08:27:47+00:00. Labels 2026-11-24 to 2026-12-06: 198 sailings labelled, 165 scored. 13 predictions left out because CalMac had already cancelled.
+Built 2026-12-08T08:47:39+00:00. Labels 2026-11-24 to 2026-12-06: 198 sailings labelled, 165 scored. 13 predictions left out because CalMac had already cancelled.
 
 | Lead day | Sailings | Ran | Mean chance | Brier | Assume sails | Climatology | Skill vs climatology | AUC |
 |---|---|---|---|---|---|---|---|---|
