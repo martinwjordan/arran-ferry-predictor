@@ -1,14 +1,14 @@
 {
  "details": {
-  "requests": 0,
-  "rows": 0,
-  "target": "2026-12-07",
+  "requests": 2,
+  "rows": 1200,
+  "target": "2026-12-08",
   "through": {
-   "ecmwf_ifs025": "2026-12-07",
-   "gfs_seamless": "2026-12-07"
+   "ecmwf_ifs025": "2026-12-08",
+   "gfs_seamless": "2026-12-08"
   }
  },
  "job": "archive",
- "last_success": "2026-12-09T18:53:31+00:00",
- "updated": "2026-12-09T18:53:31+00:00"
+ "last_success": "2026-12-10T00:53:34+00:00",
+ "updated": "2026-12-10T00:53:34+00:00"
 }
