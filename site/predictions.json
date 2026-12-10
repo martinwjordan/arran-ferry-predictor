@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:27:46+00:00",
+ "generated_at": "2026-12-10T11:47:38+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -19,7 +19,7 @@
      "chance": 52,
      "show": "percent",
      "band": "Uncertain",
-     "calmac": "at_risk",
+     "calmac": null,
      "livestock": "amber",
      "livestock_source": "estimate"
     },
@@ -30,7 +30,7 @@
      "chance": 77,
      "show": "percent",
      "band": "Likely",
-     "calmac": "at_risk",
+     "calmac": null,
      "livestock": "amber",
      "livestock_source": "estimate"
     },
@@ -92,7 +92,7 @@
      "chance": 64,
      "show": "percent",
      "band": "Uncertain",
-     "calmac": "at_risk",
+     "calmac": null,
      "livestock": "amber",
      "livestock_source": "estimate"
     },
@@ -103,8 +103,8 @@
      "chance": 80,
      "show": "percent",
      "band": "Likely",
-     "calmac": "at_risk",
-     "livestock": "amber",
+     "calmac": null,
+     "livestock": "green",
      "livestock_source": "estimate"
     },
     {
@@ -114,8 +114,8 @@
      "chance": 83,
      "show": "percent",
      "band": "Likely",
-     "calmac": "at_risk",
-     "livestock": "amber",
+     "calmac": null,
+     "livestock": "green",
      "livestock_source": "estimate"
     },
     {
@@ -310,7 +310,7 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": true,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 7.0,
    "p_weather": 0.4535,
@@ -358,18 +358,18 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": true,
-   "calmac": "cancelled",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 9.8,
    "p_weather": 0.4822,
    "p_non_weather": 0.1279,
-   "p_runs": 0.0,
+   "p_runs": 0.4515,
    "show": "percent",
-   "band": "Unlikely",
+   "band": "Uncertain",
    "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "CalMac has cancelled this sailing."
+    "light": "amber",
+    "source": "estimate",
+    "why": "The sailing may not run, so restrictions are likely."
    },
    "missing_from_feed": false
   },
@@ -382,18 +382,18 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": true,
-   "calmac": "cancelled",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 11.1,
    "p_weather": 0.3963,
    "p_non_weather": 0.1279,
-   "p_runs": 0.0,
+   "p_runs": 0.5265,
    "show": "percent",
-   "band": "Unlikely",
+   "band": "Uncertain",
    "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "CalMac has cancelled this sailing."
+    "light": "amber",
+    "source": "estimate",
+    "why": "The sailing may not run, so restrictions are likely."
    },
    "missing_from_feed": false
   },
@@ -406,7 +406,7 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 12.5,
    "p_weather": 0.4093,
@@ -430,7 +430,7 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 13.9,
    "p_weather": 0.2629,
@@ -454,7 +454,7 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 15.3,
    "p_weather": 0.1135,
@@ -478,7 +478,7 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 16.7,
    "p_weather": 0.0882,
@@ -487,9 +487,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "amber",
+    "light": "green",
     "source": "estimate",
-    "why": "CalMac has warned about this sailing; restrictions often come with that."
+    "why": "No sign of restrictions in the forecast."
    },
    "missing_from_feed": false
   },
@@ -526,7 +526,7 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 19.3,
    "p_weather": 0.0449,
@@ -535,9 +535,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "amber",
+    "light": "green",
     "source": "estimate",
-    "why": "CalMac has warned about this sailing; restrictions often come with that."
+    "why": "No sign of restrictions in the forecast."
    },
    "missing_from_feed": false
   },
