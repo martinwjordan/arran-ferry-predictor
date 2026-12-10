@@ -1,6 +1,12 @@
 {
- "checked_at": "2026-12-10T15:27:42+00:00",
- "status": "ok",
- "checks": [],
+ "checked_at": "2026-12-10T15:47:41+00:00",
+ "status": "warn",
+ "checks": [
+  {
+   "id": "livestock_wording",
+   "status": "warn",
+   "message": "Livestock/timber wording not understood (Troon to Brodick): \"Due to an improvement in weather conditions, livestock and timber will only be carried on the 18:10 from Troon.\""
+  }
+ ],
  "quarantine_open": false
 }

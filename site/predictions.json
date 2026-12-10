@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:27:41+00:00",
+ "generated_at": "2026-12-10T15:47:40+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -166,8 +166,8 @@
      "show": "percent",
      "band": "Likely",
      "calmac": "at_risk",
-     "livestock": "red",
-     "livestock_source": "calmac"
+     "livestock": "amber",
+     "livestock_source": "estimate"
     },
     {
      "date": "2026-12-11",
@@ -177,8 +177,8 @@
      "show": "percent",
      "band": "Likely",
      "calmac": null,
-     "livestock": "red",
-     "livestock_source": "calmac"
+     "livestock": "green",
+     "livestock_source": "estimate"
     },
     {
      "date": "2026-12-11",
@@ -188,8 +188,8 @@
      "show": "percent",
      "band": "Likely",
      "calmac": null,
-     "livestock": "red",
-     "livestock_source": "calmac"
+     "livestock": "green",
+     "livestock_source": "estimate"
     },
     {
      "date": "2026-12-11",
@@ -199,8 +199,8 @@
      "show": "percent",
      "band": "Likely",
      "calmac": null,
-     "livestock": "red",
-     "livestock_source": "calmac"
+     "livestock": "green",
+     "livestock_source": "estimate"
     },
     {
      "date": "2026-12-12",
@@ -239,8 +239,8 @@
      "show": "percent",
      "band": "Likely",
      "calmac": "at_risk",
-     "livestock": "red",
-     "livestock_source": "calmac"
+     "livestock": "amber",
+     "livestock_source": "estimate"
     },
     {
      "date": "2026-12-11",
@@ -250,8 +250,8 @@
      "show": "percent",
      "band": "Likely",
      "calmac": null,
-     "livestock": "red",
-     "livestock_source": "calmac"
+     "livestock": "green",
+     "livestock_source": "estimate"
     },
     {
      "date": "2026-12-11",
@@ -261,8 +261,8 @@
      "show": "percent",
      "band": "Likely",
      "calmac": null,
-     "livestock": "red",
-     "livestock_source": "calmac"
+     "livestock": "green",
+     "livestock_source": "estimate"
     },
     {
      "date": "2026-12-11",
@@ -272,8 +272,8 @@
      "show": "percent",
      "band": "Likely",
      "calmac": null,
-     "livestock": "red",
-     "livestock_source": "calmac"
+     "livestock": "green",
+     "livestock_source": "estimate"
     },
     {
      "date": "2026-12-12",
@@ -1458,11 +1458,7 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
-   },
+   "livestock": null,
    "missing_from_feed": false
   },
   {
@@ -1482,11 +1478,7 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
-   },
+   "livestock": null,
    "missing_from_feed": false
   },
   {
@@ -1507,9 +1499,9 @@
    "show": "percent",
    "band": "Uncertain",
    "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
+    "light": "amber",
+    "source": "estimate",
+    "why": "The sailing may not run, so restrictions are likely."
    },
    "missing_from_feed": false
   },
@@ -1531,9 +1523,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
+    "light": "amber",
+    "source": "estimate",
+    "why": "Strong enough wind that CalMac may restrict livestock and timber."
    },
    "missing_from_feed": false
   },
@@ -1555,9 +1547,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
+    "light": "amber",
+    "source": "estimate",
+    "why": "Strong enough wind that CalMac may restrict livestock and timber."
    },
    "missing_from_feed": false
   },
@@ -1579,9 +1571,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
+    "light": "amber",
+    "source": "estimate",
+    "why": "CalMac has warned about this sailing; restrictions often come with that."
    },
    "missing_from_feed": false
   },
@@ -1603,9 +1595,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
+    "light": "green",
+    "source": "estimate",
+    "why": "No sign of restrictions in the forecast."
    },
    "missing_from_feed": false
   },
@@ -1627,9 +1619,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
+    "light": "green",
+    "source": "estimate",
+    "why": "No sign of restrictions in the forecast."
    },
    "missing_from_feed": false
   },
@@ -1651,9 +1643,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
+    "light": "green",
+    "source": "estimate",
+    "why": "No sign of restrictions in the forecast."
    },
    "missing_from_feed": false
   },
@@ -1675,9 +1667,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
+    "light": "green",
+    "source": "estimate",
+    "why": "No sign of restrictions in the forecast."
    },
    "missing_from_feed": false
   },
@@ -1699,9 +1691,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
+    "light": "green",
+    "source": "estimate",
+    "why": "No sign of restrictions in the forecast."
    },
    "missing_from_feed": false
   },
@@ -1723,9 +1715,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
+    "light": "green",
+    "source": "estimate",
+    "why": "No sign of restrictions in the forecast."
    },
    "missing_from_feed": false
   },
@@ -2115,7 +2107,9 @@
   }
  ],
  "sanity": {
-  "status": "ok",
-  "messages": []
+  "status": "warn",
+  "messages": [
+   "Livestock/timber wording not understood (Troon to Brodick): \"Due to an improvement in weather conditions, livestock and timber will only be carried on the 18:10 from Troon.\""
+  ]
  }
 }
