@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T09:47:54+00:00",
+ "generated_at": "2026-12-10T10:07:48+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -1473,7 +1473,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "No livestock or timber will not be carried on todays sailings."
+    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
    },
    "missing_from_feed": false
   },
@@ -1497,7 +1497,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "No livestock or timber will not be carried on todays sailings."
+    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
    },
    "missing_from_feed": false
   },
@@ -1521,7 +1521,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "No livestock or timber will not be carried on todays sailings."
+    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
    },
    "missing_from_feed": false
   },
@@ -1545,7 +1545,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "No livestock or timber will not be carried on todays sailings."
+    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
    },
    "missing_from_feed": false
   },
@@ -1569,7 +1569,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "No livestock or timber will not be carried on todays sailings."
+    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
    },
    "missing_from_feed": false
   },
@@ -1593,7 +1593,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "No livestock or timber will not be carried on todays sailings."
+    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
    },
    "missing_from_feed": false
   },
@@ -1617,7 +1617,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "No livestock or timber will not be carried on todays sailings."
+    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
    },
    "missing_from_feed": false
   },
@@ -1641,7 +1641,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "No livestock or timber will not be carried on todays sailings."
+    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
    },
    "missing_from_feed": false
   },
@@ -1665,7 +1665,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "No livestock or timber will not be carried on todays sailings."
+    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
    },
    "missing_from_feed": false
   },
@@ -1689,7 +1689,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "No livestock or timber will not be carried on todays sailings."
+    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
    },
    "missing_from_feed": false
   },
@@ -1713,7 +1713,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "No livestock or timber will not be carried on todays sailings."
+    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
    },
    "missing_from_feed": false
   },
@@ -1737,7 +1737,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "No livestock or timber will not be carried on todays sailings."
+    "why": "Livestock and timber will not be carried on this route today due to wind gusts of between 28 - 40mph."
    },
    "missing_from_feed": false
   },
