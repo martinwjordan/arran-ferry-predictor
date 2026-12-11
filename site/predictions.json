@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:07:42+00:00",
+ "generated_at": "2026-12-11T18:27:42+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -21,7 +21,7 @@
      "band": "Likely",
      "calmac": null,
      "livestock": "amber",
-     "livestock_source": "estimate"
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-12",
@@ -32,7 +32,7 @@
      "band": "Uncertain",
      "calmac": null,
      "livestock": "amber",
-     "livestock_source": "estimate"
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-12",
@@ -43,7 +43,7 @@
      "band": "Uncertain",
      "calmac": null,
      "livestock": "amber",
-     "livestock_source": "estimate"
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-12",
@@ -54,7 +54,7 @@
      "band": "Uncertain",
      "calmac": null,
      "livestock": "amber",
-     "livestock_source": "estimate"
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-12",
@@ -65,7 +65,7 @@
      "band": "Uncertain",
      "calmac": null,
      "livestock": "amber",
-     "livestock_source": "estimate"
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-13",
@@ -93,8 +93,8 @@
      "show": "percent",
      "band": "Likely",
      "calmac": null,
-     "livestock": "green",
-     "livestock_source": "estimate"
+     "livestock": "amber",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-12",
@@ -105,7 +105,7 @@
      "band": "Uncertain",
      "calmac": null,
      "livestock": "amber",
-     "livestock_source": "estimate"
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-12",
@@ -116,7 +116,7 @@
      "band": "Uncertain",
      "calmac": null,
      "livestock": "amber",
-     "livestock_source": "estimate"
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-12",
@@ -127,7 +127,7 @@
      "band": "Uncertain",
      "calmac": null,
      "livestock": "amber",
-     "livestock_source": "estimate"
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-12",
@@ -138,7 +138,7 @@
      "band": "Uncertain",
      "calmac": null,
      "livestock": "amber",
-     "livestock_source": "estimate"
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-13",
@@ -232,17 +232,6 @@
    "to": "Brodick",
    "sailings": [
     {
-     "date": "2026-12-11",
-     "time": "18:10",
-     "vessel": "ALFRED",
-     "chance": 98,
-     "show": "percent",
-     "band": "Likely",
-     "calmac": null,
-     "livestock": "green",
-     "livestock_source": "estimate"
-    },
-    {
      "date": "2026-12-12",
      "time": "10:15",
      "vessel": "ALFRED",
@@ -296,6 +285,17 @@
      "calmac": null,
      "livestock": "amber",
      "livestock_source": "estimate"
+    },
+    {
+     "date": "2026-12-14",
+     "time": "10:15",
+     "vessel": "ALFRED",
+     "chance": 91,
+     "show": "band",
+     "band": "Likely",
+     "calmac": null,
+     "livestock": "green",
+     "livestock_source": "estimate"
     }
    ]
   }
@@ -318,7 +318,11 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": null,
+   "livestock": {
+    "light": "amber",
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
+   },
    "missing_from_feed": false
   },
   {
@@ -338,7 +342,11 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": null,
+   "livestock": {
+    "light": "amber",
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
+   },
    "missing_from_feed": false
   },
   {
@@ -358,7 +366,11 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": null,
+   "livestock": {
+    "light": "amber",
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
+   },
    "missing_from_feed": false
   },
   {
@@ -378,7 +390,11 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": null,
+   "livestock": {
+    "light": "amber",
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
+   },
    "missing_from_feed": false
   },
   {
@@ -399,9 +415,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
-    "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "light": "amber",
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
    },
    "missing_from_feed": false
   },
@@ -423,9 +439,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
-    "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "light": "amber",
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
    },
    "missing_from_feed": false
   },
@@ -447,9 +463,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
-    "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "light": "amber",
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
    },
    "missing_from_feed": false
   },
@@ -471,9 +487,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
-    "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "light": "amber",
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
    },
    "missing_from_feed": false
   },
@@ -495,9 +511,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
-    "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "light": "amber",
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
    },
    "missing_from_feed": false
   },
@@ -519,9 +535,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
-    "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "light": "amber",
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
    },
    "missing_from_feed": false
   },
@@ -544,8 +560,8 @@
    "band": "Likely",
    "livestock": {
     "light": "amber",
-    "source": "estimate",
-    "why": "Strong enough wind that CalMac may restrict livestock and timber."
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
    },
    "missing_from_feed": false
   },
@@ -568,8 +584,8 @@
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
    },
    "missing_from_feed": false
   },
@@ -592,8 +608,8 @@
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
    },
    "missing_from_feed": false
   },
@@ -616,8 +632,8 @@
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
    },
    "missing_from_feed": false
   },
@@ -640,8 +656,8 @@
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
    },
    "missing_from_feed": false
   },
@@ -664,8 +680,8 @@
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
    },
    "missing_from_feed": false
   },
@@ -688,8 +704,8 @@
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
    },
    "missing_from_feed": false
   },
@@ -712,8 +728,8 @@
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
    },
    "missing_from_feed": false
   },
@@ -736,8 +752,8 @@
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "source": "calmac",
+    "why": "Livestock and timber will be carried on a case-by-case basis."
    },
    "missing_from_feed": false
   },
@@ -1557,7 +1573,7 @@
    "from": "Troon",
    "to": "Brodick",
    "vessel": "ALFRED",
-   "departed": false,
+   "departed": true,
    "calmac": null,
    "lead_day": 1,
    "lead_hours": 12.2,
