@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:27:43+00:00",
+ "generated_at": "2026-12-11T19:47:41+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -166,8 +166,8 @@
      "show": "percent",
      "band": "Likely",
      "calmac": null,
-     "livestock": "green",
-     "livestock_source": "estimate"
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-12",
@@ -177,8 +177,8 @@
      "show": "percent",
      "band": "Uncertain",
      "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-12",
@@ -188,8 +188,8 @@
      "show": "percent",
      "band": "Uncertain",
      "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-13",
@@ -239,8 +239,8 @@
      "show": "percent",
      "band": "Likely",
      "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-12",
@@ -250,8 +250,8 @@
      "show": "percent",
      "band": "Uncertain",
      "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-13",
@@ -1470,7 +1470,11 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": null,
+   "livestock": {
+    "light": "red",
+    "source": "calmac",
+    "why": "Timber and livestock will not be carried on any sailings due to expected sea conditions."
+   },
    "missing_from_feed": false
   },
   {
@@ -1490,7 +1494,11 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": null,
+   "livestock": {
+    "light": "red",
+    "source": "calmac",
+    "why": "Timber and livestock will not be carried on any sailings due to expected sea conditions."
+   },
    "missing_from_feed": false
   },
   {
@@ -1511,9 +1519,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
-    "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "light": "red",
+    "source": "calmac",
+    "why": "Timber and livestock will not be carried on any sailings due to expected sea conditions."
    },
    "missing_from_feed": false
   },
@@ -1535,9 +1543,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
-    "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "light": "red",
+    "source": "calmac",
+    "why": "Timber and livestock will not be carried on any sailings due to expected sea conditions."
    },
    "missing_from_feed": false
   },
@@ -1559,9 +1567,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
-    "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "light": "red",
+    "source": "calmac",
+    "why": "Timber and livestock will not be carried on any sailings due to expected sea conditions."
    },
    "missing_from_feed": false
   },
@@ -1583,9 +1591,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
-    "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "light": "red",
+    "source": "calmac",
+    "why": "Timber and livestock will not be carried on any sailings due to expected sea conditions."
    },
    "missing_from_feed": false
   },
@@ -1607,9 +1615,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
-    "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "light": "red",
+    "source": "calmac",
+    "why": "Timber and livestock will not be carried on any sailings due to expected sea conditions."
    },
    "missing_from_feed": false
   },
@@ -1631,9 +1639,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "Strong enough wind that CalMac may restrict livestock and timber."
+    "light": "red",
+    "source": "calmac",
+    "why": "Timber and livestock will not be carried on any sailings due to expected sea conditions."
    },
    "missing_from_feed": false
   },
@@ -1655,9 +1663,9 @@
    "show": "percent",
    "band": "Uncertain",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "Timber and livestock will not be carried on any sailings due to expected sea conditions."
    },
    "missing_from_feed": false
   },
@@ -1679,9 +1687,9 @@
    "show": "percent",
    "band": "Uncertain",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "Timber and livestock will not be carried on any sailings due to expected sea conditions."
    },
    "missing_from_feed": false
   },
@@ -1703,9 +1711,9 @@
    "show": "percent",
    "band": "Uncertain",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "Timber and livestock will not be carried on any sailings due to expected sea conditions."
    },
    "missing_from_feed": false
   },
