@@ -33,9 +33,10 @@
    ]
   }
  },
+ "error": "ForecastError: ukmo_uk_deterministic_2km: HTTP 429 Daily API request limit exceeded. Please try again tomorrow.; gfs_seamless: HTTP 429 Daily API request limit exceeded. Please try again tomorrow.",
  "job": "forecast",
- "last_error": "ForecastError: ecmwf_ifs: HTTP 429 Daily API request limit exceeded. Please try again tomorrow.; ukmo_uk_deterministic_2km: HTTP 429 Daily API request limit exceeded. Please try again tomorrow.; ecmwf_ifs025: HTTP 429 Daily API request limit exceeded. Please try again tomorrow.",
- "last_failure": "2026-12-11T15:53:42+00:00",
+ "last_error": "ForecastError: ukmo_uk_deterministic_2km: HTTP 429 Daily API request limit exceeded. Please try again tomorrow.; gfs_seamless: HTTP 429 Daily API request limit exceeded. Please try again tomorrow.",
+ "last_failure": "2026-12-12T12:53:39+00:00",
  "last_success": "2026-12-12T09:58:58+00:00",
- "updated": "2026-12-12T09:58:58+00:00"
+ "updated": "2026-12-12T12:53:39+00:00"
 }
