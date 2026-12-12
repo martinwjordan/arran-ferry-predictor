@@ -1,11 +1,11 @@
 {
- "checked_at": "2026-12-11T23:47:38+00:00",
+ "checked_at": "2026-12-12T00:07:51+00:00",
  "status": "warn",
  "checks": [
   {
-   "id": "livestock_wording",
+   "id": "forecast_fresh",
    "status": "warn",
-   "message": "Livestock/timber wording not understood (Troon to Brodick): \"Due to an improvement in weather conditions, livestock and timber will only be carried on the 18:10 from Troon.\""
+   "message": "The newest weather forecast is 18 hours old."
   }
  ],
  "quarantine_open": false
