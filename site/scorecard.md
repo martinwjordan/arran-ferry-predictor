@@ -1,23 +1,25 @@
 # Live scorecard
 
-Built 2026-12-13T23:47:45+00:00. Labels 2026-11-24 to 2026-12-11: 274 sailings labelled, 241 scored. 15 predictions left out because CalMac had already cancelled.
+Built 2026-12-14T00:07:50+00:00. Labels 2026-11-24 to 2026-12-12: 288 sailings labelled, 255 scored. 15 predictions left out because CalMac had already cancelled.
 
 | Lead day | Sailings | Ran | Mean chance | Brier | Assume sails | Climatology | Skill vs climatology | AUC |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 239 | 91% | 82% | 0.0787 | 0.0921 | 0.0892 | 0.118 | 0.805 |
-| 2 | 221 | 90% | 83% | 0.0792 | 0.095 | 0.0912 | 0.132 | 0.793 |
-| 3 | 213 | 89% | 83% | 0.0842 | 0.108 | 0.0995 | 0.154 | 0.77 |
-| 4 | 199 | 88% | 83% | 0.0944 | 0.1156 | 0.1045 | 0.097 | 0.717 |
-| 5 | 33 | 91% | 83% | 0.0837 | 0.0909 | 0.0849 | 0.013 | 0.611 |
+| 1 | 253 | 91% | 81% | 0.0813 | 0.0949 | 0.0907 | 0.103 | 0.806 |
+| 2 | 235 | 90% | 84% | 0.0808 | 0.0979 | 0.0927 | 0.128 | 0.801 |
+| 3 | 227 | 89% | 82% | 0.0856 | 0.1101 | 0.1005 | 0.148 | 0.778 |
+| 4 | 213 | 88% | 83% | 0.0942 | 0.1174 | 0.1052 | 0.104 | 0.735 |
+| 5 | 34 | 88% | 83% | 0.0949 | 0.1176 | 0.1016 | 0.066 | 0.692 |
 
 | Band | Sailings | Ran | Mean chance |
 |---|---|---|---|
-| Likely | 781 | 94% | 88% |
-| Uncertain | 91 | 68% | 58% |
+| Likely | 819 | 94% | 88% |
+| Uncertain | 110 | 67% | 59% |
 | Unlikely | 33 | 52% | 29% |
 
 Confident calls that went the other way:
 
+- 2026-12-12 18:00 route 003 (CALEDONIAN ISLES): 79% at day 2, cancelled_weather (notice)
+- 2026-12-12 16:40 route 003 (CALEDONIAN ISLES): 76% at day 2, cancelled_weather (notice)
 - 2026-12-10 11:05 route 003 (CALEDONIAN ISLES): 76% at day 2, cancelled_weather (notice)
 - 2026-12-10 09:45 route 003 (CALEDONIAN ISLES): 75% at day 2, cancelled_weather (notice)
 - 2026-12-10 08:20 route 003 (CALEDONIAN ISLES): 75% at day 2, cancelled_weather (notice)
@@ -31,7 +33,5 @@ Confident calls that went the other way:
 - 2026-12-01 07:00 route 003 (CALEDONIAN ISLES): 75% at day 4, cancelled_other (notice)
 - 2026-11-30 18:10 route 301 (ALFRED): 29% at day 3, operated (at_risk)
 - 2026-11-30 18:00 route 003 (CALEDONIAN ISLES): 24% at day 3, operated (timetable)
-- 2026-11-30 16:40 route 003 (CALEDONIAN ISLES): 18% at day 3, operated (timetable)
-- 2026-11-30 16:00 route 301 (ALFRED): 25% at day 3, operated (at_risk)
 
 Skill is shown from 30 sailings per lead day. Brier: lower is better.
