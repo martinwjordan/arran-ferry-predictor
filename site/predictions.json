@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T09:07:45+00:00",
+ "generated_at": "2026-12-14T09:27:43+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -321,7 +321,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "Due to swell conditions at Ardrossan, no timber or livestock will not be carried on the 08:20 or 11:05 sailings departing Brodick."
+    "why": "Timber and livestock will not be carried on the 11:05 sailing departing Brodick."
    },
    "missing_from_feed": false
   },
@@ -345,7 +345,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "Due to swell conditions at Ardrossan, no timber or livestock will not be carried on the 08:20 or 11:05 sailings departing Brodick."
+    "why": "Timber and livestock will not be carried on the 11:05 sailing departing Brodick."
    },
    "missing_from_feed": false
   },
@@ -369,7 +369,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "Due to swell conditions at Ardrossan, no timber or livestock will not be carried on the 08:20 or 11:05 sailings departing Brodick."
+    "why": "Timber and livestock will not be carried on the 11:05 sailing departing Brodick."
    },
    "missing_from_feed": false
   },
@@ -393,7 +393,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "Due to swell conditions at Ardrossan, no timber or livestock will not be carried on the 08:20 or 11:05 sailings departing Brodick."
+    "why": "Timber and livestock will not be carried on the 11:05 sailing departing Brodick."
    },
    "missing_from_feed": false
   },
@@ -417,7 +417,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "Due to swell conditions at Ardrossan, no timber or livestock will not be carried on the 08:20 or 11:05 sailings departing Brodick."
+    "why": "Timber and livestock will not be carried on the 11:05 sailing departing Brodick."
    },
    "missing_from_feed": false
   },
@@ -441,7 +441,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "Due to swell conditions at Ardrossan, no timber or livestock will not be carried on the 08:20 or 11:05 sailings departing Brodick."
+    "why": "Timber and livestock will not be carried on the 11:05 sailing departing Brodick."
    },
    "missing_from_feed": false
   },
@@ -465,7 +465,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "Due to swell conditions at Ardrossan, no timber or livestock will not be carried on the 08:20 or 11:05 sailings departing Brodick."
+    "why": "Timber and livestock will not be carried on the 11:05 sailing departing Brodick."
    },
    "missing_from_feed": false
   },
@@ -489,7 +489,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "Due to swell conditions at Ardrossan, no timber or livestock will not be carried on the 08:20 or 11:05 sailings departing Brodick."
+    "why": "Timber and livestock will not be carried on the 11:05 sailing departing Brodick."
    },
    "missing_from_feed": false
   },
@@ -513,7 +513,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "Due to swell conditions at Ardrossan, no timber or livestock will not be carried on the 08:20 or 11:05 sailings departing Brodick."
+    "why": "Timber and livestock will not be carried on the 11:05 sailing departing Brodick."
    },
    "missing_from_feed": false
   },
@@ -537,7 +537,7 @@
    "livestock": {
     "light": "red",
     "source": "calmac",
-    "why": "Due to swell conditions at Ardrossan, no timber or livestock will not be carried on the 08:20 or 11:05 sailings departing Brodick."
+    "why": "Timber and livestock will not be carried on the 11:05 sailing departing Brodick."
    },
    "missing_from_feed": false
   },
