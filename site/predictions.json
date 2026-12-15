@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T19:47:40+00:00",
+ "generated_at": "2026-12-15T20:07:57+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -30,8 +30,8 @@
      "chance": 84,
      "show": "percent",
      "band": "Likely",
-     "calmac": null,
-     "livestock": "green",
+     "calmac": "at_risk",
+     "livestock": "amber",
      "livestock_source": "estimate"
     },
     {
@@ -41,8 +41,8 @@
      "chance": 82,
      "show": "percent",
      "band": "Likely",
-     "calmac": null,
-     "livestock": "green",
+     "calmac": "at_risk",
+     "livestock": "amber",
      "livestock_source": "estimate"
     },
     {
@@ -52,8 +52,8 @@
      "chance": 82,
      "show": "percent",
      "band": "Likely",
-     "calmac": null,
-     "livestock": "green",
+     "calmac": "at_risk",
+     "livestock": "amber",
      "livestock_source": "estimate"
     },
     {
@@ -63,8 +63,8 @@
      "chance": 81,
      "show": "percent",
      "band": "Likely",
-     "calmac": null,
-     "livestock": "green",
+     "calmac": "at_risk",
+     "livestock": "amber",
      "livestock_source": "estimate"
     },
     {
@@ -92,8 +92,8 @@
      "chance": 85,
      "show": "percent",
      "band": "Likely",
-     "calmac": null,
-     "livestock": "green",
+     "calmac": "at_risk",
+     "livestock": "amber",
      "livestock_source": "estimate"
     },
     {
@@ -103,8 +103,8 @@
      "chance": 82,
      "show": "percent",
      "band": "Likely",
-     "calmac": null,
-     "livestock": "green",
+     "calmac": "at_risk",
+     "livestock": "amber",
      "livestock_source": "estimate"
     },
     {
@@ -114,8 +114,8 @@
      "chance": 82,
      "show": "percent",
      "band": "Likely",
-     "calmac": null,
-     "livestock": "green",
+     "calmac": "at_risk",
+     "livestock": "amber",
      "livestock_source": "estimate"
     },
     {
@@ -125,8 +125,8 @@
      "chance": 81,
      "show": "percent",
      "band": "Likely",
-     "calmac": null,
-     "livestock": "green",
+     "calmac": "at_risk",
+     "livestock": "amber",
      "livestock_source": "estimate"
     },
     {
@@ -136,8 +136,8 @@
      "chance": 81,
      "show": "percent",
      "band": "Likely",
-     "calmac": null,
-     "livestock": "green",
+     "calmac": "at_risk",
+     "livestock": "amber",
      "livestock_source": "estimate"
     },
     {
@@ -542,7 +542,7 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "at_risk",
    "lead_day": 1,
    "lead_hours": 20.3,
    "p_weather": 0.0288,
@@ -551,9 +551,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
+    "light": "amber",
     "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "why": "CalMac has warned about this sailing; restrictions often come with that."
    },
    "missing_from_feed": false
   },
@@ -566,7 +566,7 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "at_risk",
    "lead_day": 1,
    "lead_hours": 21.8,
    "p_weather": 0.0312,
@@ -575,9 +575,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
+    "light": "amber",
     "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "why": "CalMac has warned about this sailing; restrictions often come with that."
    },
    "missing_from_feed": false
   },
@@ -590,7 +590,7 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "at_risk",
    "lead_day": 1,
    "lead_hours": 23.1,
    "p_weather": 0.0567,
@@ -599,9 +599,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
+    "light": "amber",
     "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "why": "CalMac has warned about this sailing; restrictions often come with that."
    },
    "missing_from_feed": false
   },
@@ -614,7 +614,7 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "at_risk",
    "lead_day": 1,
    "lead_hours": 24.5,
    "p_weather": 0.0573,
@@ -623,9 +623,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
+    "light": "amber",
     "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "why": "CalMac has warned about this sailing; restrictions often come with that."
    },
    "missing_from_feed": false
   },
@@ -638,7 +638,7 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "at_risk",
    "lead_day": 1,
    "lead_hours": 25.9,
    "p_weather": 0.0552,
@@ -647,9 +647,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
+    "light": "amber",
     "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "why": "CalMac has warned about this sailing; restrictions often come with that."
    },
    "missing_from_feed": false
   },
@@ -662,7 +662,7 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "at_risk",
    "lead_day": 1,
    "lead_hours": 27.3,
    "p_weather": 0.0566,
@@ -671,9 +671,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
+    "light": "amber",
     "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "why": "CalMac has warned about this sailing; restrictions often come with that."
    },
    "missing_from_feed": false
   },
@@ -686,7 +686,7 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "at_risk",
    "lead_day": 1,
    "lead_hours": 28.7,
    "p_weather": 0.0732,
@@ -695,9 +695,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
+    "light": "amber",
     "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "why": "CalMac has warned about this sailing; restrictions often come with that."
    },
    "missing_from_feed": false
   },
@@ -710,7 +710,7 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "at_risk",
    "lead_day": 1,
    "lead_hours": 30.0,
    "p_weather": 0.071,
@@ -719,9 +719,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
+    "light": "amber",
     "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "why": "CalMac has warned about this sailing; restrictions often come with that."
    },
    "missing_from_feed": false
   },
@@ -734,7 +734,7 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "at_risk",
    "lead_day": 1,
    "lead_hours": 31.3,
    "p_weather": 0.0663,
@@ -743,9 +743,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
+    "light": "amber",
     "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "why": "CalMac has warned about this sailing; restrictions often come with that."
    },
    "missing_from_feed": false
   },
