@@ -1,7 +1,7 @@
 {
  "003|Ardrossan|2026-12-17T07:00:00+00:00": {
   "arrival_at": "2026-12-17T07:55:00+00:00",
-  "calmac_id": 62944417,
+  "calmac_id": 62978151,
   "departure_at": "2026-12-17T07:00:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -13,7 +13,7 @@
  },
  "003|Ardrossan|2026-12-17T09:45:00+00:00": {
   "arrival_at": "2026-12-17T10:40:00+00:00",
-  "calmac_id": 62944427,
+  "calmac_id": 62978153,
   "departure_at": "2026-12-17T09:45:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -25,7 +25,7 @@
  },
  "003|Ardrossan|2026-12-17T12:30:00+00:00": {
   "arrival_at": "2026-12-17T13:25:00+00:00",
-  "calmac_id": 62944425,
+  "calmac_id": 62978156,
   "departure_at": "2026-12-17T12:30:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -37,7 +37,7 @@
  },
  "003|Ardrossan|2026-12-17T15:20:00+00:00": {
   "arrival_at": "2026-12-17T16:15:00+00:00",
-  "calmac_id": 62944424,
+  "calmac_id": 62978163,
   "departure_at": "2026-12-17T15:20:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -49,7 +49,7 @@
  },
  "003|Ardrossan|2026-12-17T18:00:00+00:00": {
   "arrival_at": "2026-12-17T18:55:00+00:00",
-  "calmac_id": 62944433,
+  "calmac_id": 62978161,
   "departure_at": "2026-12-17T18:00:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -59,21 +59,9 @@
   "sailing_date": "2026-12-17",
   "status": "SCHEDULED"
  },
- "003|Ardrossan|2026-12-18T07:00:00+00:00": {
-  "arrival_at": "2026-12-18T07:55:00+00:00",
-  "calmac_id": 62944432,
-  "departure_at": "2026-12-18T07:00:00+00:00",
-  "destination": "Brodick",
-  "origin": "Ardrossan",
-  "rescheduled_arrival_at": null,
-  "rescheduled_departure_at": null,
-  "route_code": "003",
-  "sailing_date": "2026-12-18",
-  "status": "SCHEDULED"
- },
  "003|Ardrossan|2026-12-18T09:45:00+00:00": {
   "arrival_at": "2026-12-18T10:40:00+00:00",
-  "calmac_id": 62944436,
+  "calmac_id": 62978166,
   "departure_at": "2026-12-18T09:45:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -85,7 +73,7 @@
  },
  "003|Ardrossan|2026-12-18T12:30:00+00:00": {
   "arrival_at": "2026-12-18T13:25:00+00:00",
-  "calmac_id": 62944445,
+  "calmac_id": 62978157,
   "departure_at": "2026-12-18T12:30:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -97,7 +85,7 @@
  },
  "003|Ardrossan|2026-12-18T15:20:00+00:00": {
   "arrival_at": "2026-12-18T16:15:00+00:00",
-  "calmac_id": 62944437,
+  "calmac_id": 62978159,
   "departure_at": "2026-12-18T15:20:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -109,7 +97,7 @@
  },
  "003|Ardrossan|2026-12-18T18:00:00+00:00": {
   "arrival_at": "2026-12-18T18:55:00+00:00",
-  "calmac_id": 62944441,
+  "calmac_id": 62978158,
   "departure_at": "2026-12-18T18:00:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -121,7 +109,7 @@
  },
  "003|Ardrossan|2026-12-19T07:00:00+00:00": {
   "arrival_at": "2026-12-19T07:55:00+00:00",
-  "calmac_id": 62944429,
+  "calmac_id": 62978172,
   "departure_at": "2026-12-19T07:00:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -133,7 +121,7 @@
  },
  "003|Ardrossan|2026-12-19T09:45:00+00:00": {
   "arrival_at": "2026-12-19T10:40:00+00:00",
-  "calmac_id": 62944456,
+  "calmac_id": 62978165,
   "departure_at": "2026-12-19T09:45:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -145,7 +133,7 @@
  },
  "003|Ardrossan|2026-12-19T12:30:00+00:00": {
   "arrival_at": "2026-12-19T13:25:00+00:00",
-  "calmac_id": 62944443,
+  "calmac_id": 62978170,
   "departure_at": "2026-12-19T12:30:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -157,7 +145,7 @@
  },
  "003|Ardrossan|2026-12-19T15:20:00+00:00": {
   "arrival_at": "2026-12-19T16:15:00+00:00",
-  "calmac_id": 62944570,
+  "calmac_id": 62978176,
   "departure_at": "2026-12-19T15:20:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -169,7 +157,7 @@
  },
  "003|Ardrossan|2026-12-19T18:00:00+00:00": {
   "arrival_at": "2026-12-19T18:55:00+00:00",
-  "calmac_id": 62944568,
+  "calmac_id": 62978189,
   "departure_at": "2026-12-19T18:00:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -181,7 +169,7 @@
  },
  "003|Ardrossan|2026-12-20T09:45:00+00:00": {
   "arrival_at": "2026-12-20T10:40:00+00:00",
-  "calmac_id": 62944618,
+  "calmac_id": 62978191,
   "departure_at": "2026-12-20T09:45:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -193,7 +181,7 @@
  },
  "003|Ardrossan|2026-12-20T12:30:00+00:00": {
   "arrival_at": "2026-12-20T13:25:00+00:00",
-  "calmac_id": 62944581,
+  "calmac_id": 62978201,
   "departure_at": "2026-12-20T12:30:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -205,7 +193,7 @@
  },
  "003|Ardrossan|2026-12-20T15:15:00+00:00": {
   "arrival_at": "2026-12-20T16:10:00+00:00",
-  "calmac_id": 62944582,
+  "calmac_id": 62978209,
   "departure_at": "2026-12-20T15:15:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -217,7 +205,7 @@
  },
  "003|Ardrossan|2026-12-20T18:00:00+00:00": {
   "arrival_at": "2026-12-20T18:55:00+00:00",
-  "calmac_id": 62944576,
+  "calmac_id": 62978195,
   "departure_at": "2026-12-20T18:00:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -229,7 +217,7 @@
  },
  "003|Ardrossan|2026-12-21T07:00:00+00:00": {
   "arrival_at": "2026-12-21T07:55:00+00:00",
-  "calmac_id": 62944596,
+  "calmac_id": 62978215,
   "departure_at": "2026-12-21T07:00:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -241,7 +229,7 @@
  },
  "003|Ardrossan|2026-12-21T09:45:00+00:00": {
   "arrival_at": "2026-12-21T10:40:00+00:00",
-  "calmac_id": 62944585,
+  "calmac_id": 62978204,
   "departure_at": "2026-12-21T09:45:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -253,7 +241,7 @@
  },
  "003|Ardrossan|2026-12-21T12:30:00+00:00": {
   "arrival_at": "2026-12-21T13:25:00+00:00",
-  "calmac_id": 62944609,
+  "calmac_id": 62978216,
   "departure_at": "2026-12-21T12:30:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -265,7 +253,7 @@
  },
  "003|Ardrossan|2026-12-21T15:20:00+00:00": {
   "arrival_at": "2026-12-21T16:15:00+00:00",
-  "calmac_id": 62944601,
+  "calmac_id": 62978210,
   "departure_at": "2026-12-21T15:20:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -277,7 +265,7 @@
  },
  "003|Ardrossan|2026-12-21T18:00:00+00:00": {
   "arrival_at": "2026-12-21T18:55:00+00:00",
-  "calmac_id": 62944588,
+  "calmac_id": 62978211,
   "departure_at": "2026-12-21T18:00:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -289,7 +277,7 @@
  },
  "003|Ardrossan|2026-12-22T07:00:00+00:00": {
   "arrival_at": "2026-12-22T07:55:00+00:00",
-  "calmac_id": 62944584,
+  "calmac_id": 62978217,
   "departure_at": "2026-12-22T07:00:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -301,7 +289,7 @@
  },
  "003|Ardrossan|2026-12-22T09:45:00+00:00": {
   "arrival_at": "2026-12-22T10:40:00+00:00",
-  "calmac_id": 62944736,
+  "calmac_id": 62978221,
   "departure_at": "2026-12-22T09:45:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -313,7 +301,7 @@
  },
  "003|Ardrossan|2026-12-22T12:30:00+00:00": {
   "arrival_at": "2026-12-22T13:25:00+00:00",
-  "calmac_id": 62944739,
+  "calmac_id": 62978244,
   "departure_at": "2026-12-22T12:30:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -325,7 +313,7 @@
  },
  "003|Ardrossan|2026-12-22T15:20:00+00:00": {
   "arrival_at": "2026-12-22T16:15:00+00:00",
-  "calmac_id": 62944738,
+  "calmac_id": 62978249,
   "departure_at": "2026-12-22T15:20:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -337,7 +325,7 @@
  },
  "003|Ardrossan|2026-12-22T18:00:00+00:00": {
   "arrival_at": "2026-12-22T18:55:00+00:00",
-  "calmac_id": 62944756,
+  "calmac_id": 62978253,
   "departure_at": "2026-12-22T18:00:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -349,7 +337,7 @@
  },
  "003|Ardrossan|2026-12-23T07:00:00+00:00": {
   "arrival_at": "2026-12-23T07:55:00+00:00",
-  "calmac_id": 62944742,
+  "calmac_id": 62978248,
   "departure_at": "2026-12-23T07:00:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -361,7 +349,7 @@
  },
  "003|Ardrossan|2026-12-23T09:45:00+00:00": {
   "arrival_at": "2026-12-23T10:40:00+00:00",
-  "calmac_id": 62944740,
+  "calmac_id": 62978242,
   "departure_at": "2026-12-23T09:45:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -373,7 +361,7 @@
  },
  "003|Ardrossan|2026-12-23T12:30:00+00:00": {
   "arrival_at": "2026-12-23T13:25:00+00:00",
-  "calmac_id": 62944747,
+  "calmac_id": 62978265,
   "departure_at": "2026-12-23T12:30:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -385,7 +373,7 @@
  },
  "003|Ardrossan|2026-12-23T15:20:00+00:00": {
   "arrival_at": "2026-12-23T16:15:00+00:00",
-  "calmac_id": 62944745,
+  "calmac_id": 62978276,
   "departure_at": "2026-12-23T15:20:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -397,7 +385,7 @@
  },
  "003|Ardrossan|2026-12-23T18:00:00+00:00": {
   "arrival_at": "2026-12-23T18:55:00+00:00",
-  "calmac_id": 62944748,
+  "calmac_id": 62978260,
   "departure_at": "2026-12-23T18:00:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -409,7 +397,7 @@
  },
  "003|Ardrossan|2026-12-24T07:00:00+00:00": {
   "arrival_at": "2026-12-24T07:55:00+00:00",
-  "calmac_id": 62944760,
+  "calmac_id": 62978271,
   "departure_at": "2026-12-24T07:00:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -421,7 +409,7 @@
  },
  "003|Ardrossan|2026-12-24T09:45:00+00:00": {
   "arrival_at": "2026-12-24T10:40:00+00:00",
-  "calmac_id": 62944763,
+  "calmac_id": 62978257,
   "departure_at": "2026-12-24T09:45:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -433,7 +421,7 @@
  },
  "003|Ardrossan|2026-12-24T12:30:00+00:00": {
   "arrival_at": "2026-12-24T13:25:00+00:00",
-  "calmac_id": 62944762,
+  "calmac_id": 62978263,
   "departure_at": "2026-12-24T12:30:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -445,7 +433,7 @@
  },
  "003|Ardrossan|2026-12-24T15:20:00+00:00": {
   "arrival_at": "2026-12-24T16:15:00+00:00",
-  "calmac_id": 62944764,
+  "calmac_id": 62978259,
   "departure_at": "2026-12-24T15:20:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -457,7 +445,7 @@
  },
  "003|Ardrossan|2026-12-24T18:00:00+00:00": {
   "arrival_at": "2026-12-24T18:55:00+00:00",
-  "calmac_id": 62944887,
+  "calmac_id": 62978269,
   "departure_at": "2026-12-24T18:00:00+00:00",
   "destination": "Brodick",
   "origin": "Ardrossan",
@@ -469,7 +457,7 @@
  },
  "003|Brodick|2026-12-17T08:20:00+00:00": {
   "arrival_at": "2026-12-17T09:15:00+00:00",
-  "calmac_id": 62944422,
+  "calmac_id": 62978150,
   "departure_at": "2026-12-17T08:20:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -481,7 +469,7 @@
  },
  "003|Brodick|2026-12-17T11:05:00+00:00": {
   "arrival_at": "2026-12-17T12:00:00+00:00",
-  "calmac_id": 62944426,
+  "calmac_id": 62978155,
   "departure_at": "2026-12-17T11:05:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -493,7 +481,7 @@
  },
  "003|Brodick|2026-12-17T13:55:00+00:00": {
   "arrival_at": "2026-12-17T14:50:00+00:00",
-  "calmac_id": 62944430,
+  "calmac_id": 62978139,
   "departure_at": "2026-12-17T13:55:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -505,20 +493,8 @@
  },
  "003|Brodick|2026-12-17T16:40:00+00:00": {
   "arrival_at": "2026-12-17T17:35:00+00:00",
-  "calmac_id": 62944431,
+  "calmac_id": 62978146,
   "departure_at": "2026-12-17T16:40:00+00:00",
-  "destination": "Ardrossan",
-  "origin": "Brodick",
-  "rescheduled_arrival_at": null,
-  "rescheduled_departure_at": null,
-  "route_code": "003",
-  "sailing_date": "2026-12-17",
-  "status": "SCHEDULED"
- },
- "003|Brodick|2026-12-17T19:20:00+00:00": {
-  "arrival_at": "2026-12-17T20:15:00+00:00",
-  "calmac_id": 62944439,
-  "departure_at": "2026-12-17T19:20:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
   "rescheduled_arrival_at": null,
@@ -529,7 +505,7 @@
  },
  "003|Brodick|2026-12-18T08:20:00+00:00": {
   "arrival_at": "2026-12-18T09:15:00+00:00",
-  "calmac_id": 62944444,
+  "calmac_id": 62978144,
   "departure_at": "2026-12-18T08:20:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -541,7 +517,7 @@
  },
  "003|Brodick|2026-12-18T11:05:00+00:00": {
   "arrival_at": "2026-12-18T12:00:00+00:00",
-  "calmac_id": 62944428,
+  "calmac_id": 62978148,
   "departure_at": "2026-12-18T11:05:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -553,7 +529,7 @@
  },
  "003|Brodick|2026-12-18T13:55:00+00:00": {
   "arrival_at": "2026-12-18T14:50:00+00:00",
-  "calmac_id": 62944434,
+  "calmac_id": 62978154,
   "departure_at": "2026-12-18T13:55:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -565,7 +541,7 @@
  },
  "003|Brodick|2026-12-18T16:40:00+00:00": {
   "arrival_at": "2026-12-18T17:35:00+00:00",
-  "calmac_id": 62944435,
+  "calmac_id": 62978160,
   "departure_at": "2026-12-18T16:40:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -577,7 +553,7 @@
  },
  "003|Brodick|2026-12-18T19:20:00+00:00": {
   "arrival_at": "2026-12-18T20:15:00+00:00",
-  "calmac_id": 62944438,
+  "calmac_id": 62978164,
   "departure_at": "2026-12-18T19:20:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -589,7 +565,7 @@
  },
  "003|Brodick|2026-12-19T08:20:00+00:00": {
   "arrival_at": "2026-12-19T09:15:00+00:00",
-  "calmac_id": 62944440,
+  "calmac_id": 62978162,
   "departure_at": "2026-12-19T08:20:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -601,7 +577,7 @@
  },
  "003|Brodick|2026-12-19T11:05:00+00:00": {
   "arrival_at": "2026-12-19T12:00:00+00:00",
-  "calmac_id": 62944457,
+  "calmac_id": 62978169,
   "departure_at": "2026-12-19T11:05:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -613,7 +589,7 @@
  },
  "003|Brodick|2026-12-19T13:55:00+00:00": {
   "arrival_at": "2026-12-19T14:50:00+00:00",
-  "calmac_id": 62944563,
+  "calmac_id": 62978167,
   "departure_at": "2026-12-19T13:55:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -625,7 +601,7 @@
  },
  "003|Brodick|2026-12-19T16:40:00+00:00": {
   "arrival_at": "2026-12-19T17:35:00+00:00",
-  "calmac_id": 62944566,
+  "calmac_id": 62978194,
   "departure_at": "2026-12-19T16:40:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -637,7 +613,7 @@
  },
  "003|Brodick|2026-12-20T08:20:00+00:00": {
   "arrival_at": "2026-12-20T09:15:00+00:00",
-  "calmac_id": 62944604,
+  "calmac_id": 62978198,
   "departure_at": "2026-12-20T08:20:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -649,7 +625,7 @@
  },
  "003|Brodick|2026-12-20T11:05:00+00:00": {
   "arrival_at": "2026-12-20T12:00:00+00:00",
-  "calmac_id": 62944574,
+  "calmac_id": 62978196,
   "departure_at": "2026-12-20T11:05:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -661,7 +637,7 @@
  },
  "003|Brodick|2026-12-20T13:50:00+00:00": {
   "arrival_at": "2026-12-20T14:45:00+00:00",
-  "calmac_id": 62944575,
+  "calmac_id": 62978197,
   "departure_at": "2026-12-20T13:50:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -673,7 +649,7 @@
  },
  "003|Brodick|2026-12-20T16:40:00+00:00": {
   "arrival_at": "2026-12-20T17:35:00+00:00",
-  "calmac_id": 62944625,
+  "calmac_id": 62978207,
   "departure_at": "2026-12-20T16:40:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -685,7 +661,7 @@
  },
  "003|Brodick|2026-12-20T19:20:00+00:00": {
   "arrival_at": "2026-12-20T20:15:00+00:00",
-  "calmac_id": 62944577,
+  "calmac_id": 62978200,
   "departure_at": "2026-12-20T19:20:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -697,7 +673,7 @@
  },
  "003|Brodick|2026-12-21T08:20:00+00:00": {
   "arrival_at": "2026-12-21T09:15:00+00:00",
-  "calmac_id": 62944578,
+  "calmac_id": 62978202,
   "departure_at": "2026-12-21T08:20:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -709,7 +685,7 @@
  },
  "003|Brodick|2026-12-21T11:05:00+00:00": {
   "arrival_at": "2026-12-21T12:00:00+00:00",
-  "calmac_id": 62944580,
+  "calmac_id": 62978212,
   "departure_at": "2026-12-21T11:05:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -721,7 +697,7 @@
  },
  "003|Brodick|2026-12-21T13:55:00+00:00": {
   "arrival_at": "2026-12-21T14:50:00+00:00",
-  "calmac_id": 62944617,
+  "calmac_id": 62978214,
   "departure_at": "2026-12-21T13:55:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -733,7 +709,7 @@
  },
  "003|Brodick|2026-12-21T16:40:00+00:00": {
   "arrival_at": "2026-12-21T17:35:00+00:00",
-  "calmac_id": 62944587,
+  "calmac_id": 62978218,
   "departure_at": "2026-12-21T16:40:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -745,7 +721,7 @@
  },
  "003|Brodick|2026-12-21T19:20:00+00:00": {
   "arrival_at": "2026-12-21T20:15:00+00:00",
-  "calmac_id": 62944586,
+  "calmac_id": 62978208,
   "departure_at": "2026-12-21T19:20:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -757,7 +733,7 @@
  },
  "003|Brodick|2026-12-22T08:20:00+00:00": {
   "arrival_at": "2026-12-22T09:15:00+00:00",
-  "calmac_id": 62944603,
+  "calmac_id": 62978224,
   "departure_at": "2026-12-22T08:20:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -769,7 +745,7 @@
  },
  "003|Brodick|2026-12-22T11:05:00+00:00": {
   "arrival_at": "2026-12-22T12:00:00+00:00",
-  "calmac_id": 62944751,
+  "calmac_id": 62978222,
   "departure_at": "2026-12-22T11:05:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -781,7 +757,7 @@
  },
  "003|Brodick|2026-12-22T13:55:00+00:00": {
   "arrival_at": "2026-12-22T14:50:00+00:00",
-  "calmac_id": 62944741,
+  "calmac_id": 62978255,
   "departure_at": "2026-12-22T13:55:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -793,7 +769,7 @@
  },
  "003|Brodick|2026-12-22T16:40:00+00:00": {
   "arrival_at": "2026-12-22T17:35:00+00:00",
-  "calmac_id": 62944743,
+  "calmac_id": 62978252,
   "departure_at": "2026-12-22T16:40:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -805,7 +781,7 @@
  },
  "003|Brodick|2026-12-22T19:20:00+00:00": {
   "arrival_at": "2026-12-22T20:15:00+00:00",
-  "calmac_id": 62944757,
+  "calmac_id": 62978241,
   "departure_at": "2026-12-22T19:20:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -817,7 +793,7 @@
  },
  "003|Brodick|2026-12-23T08:20:00+00:00": {
   "arrival_at": "2026-12-23T09:15:00+00:00",
-  "calmac_id": 62944765,
+  "calmac_id": 62978250,
   "departure_at": "2026-12-23T08:20:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -829,7 +805,7 @@
  },
  "003|Brodick|2026-12-23T11:05:00+00:00": {
   "arrival_at": "2026-12-23T12:00:00+00:00",
-  "calmac_id": 62944766,
+  "calmac_id": 62978266,
   "departure_at": "2026-12-23T11:05:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -841,7 +817,7 @@
  },
  "003|Brodick|2026-12-23T13:55:00+00:00": {
   "arrival_at": "2026-12-23T14:50:00+00:00",
-  "calmac_id": 62944744,
+  "calmac_id": 62978270,
   "departure_at": "2026-12-23T13:55:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -853,7 +829,7 @@
  },
  "003|Brodick|2026-12-23T16:40:00+00:00": {
   "arrival_at": "2026-12-23T17:35:00+00:00",
-  "calmac_id": 62944752,
+  "calmac_id": 62978245,
   "departure_at": "2026-12-23T16:40:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -865,7 +841,7 @@
  },
  "003|Brodick|2026-12-23T19:20:00+00:00": {
   "arrival_at": "2026-12-23T20:15:00+00:00",
-  "calmac_id": 62944758,
+  "calmac_id": 62978258,
   "departure_at": "2026-12-23T19:20:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -877,7 +853,7 @@
  },
  "003|Brodick|2026-12-24T08:20:00+00:00": {
   "arrival_at": "2026-12-24T09:15:00+00:00",
-  "calmac_id": 62944754,
+  "calmac_id": 62978251,
   "departure_at": "2026-12-24T08:20:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -889,7 +865,7 @@
  },
  "003|Brodick|2026-12-24T11:05:00+00:00": {
   "arrival_at": "2026-12-24T12:00:00+00:00",
-  "calmac_id": 62944771,
+  "calmac_id": 62978261,
   "departure_at": "2026-12-24T11:05:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -901,7 +877,7 @@
  },
  "003|Brodick|2026-12-24T13:55:00+00:00": {
   "arrival_at": "2026-12-24T14:50:00+00:00",
-  "calmac_id": 62944769,
+  "calmac_id": 62978272,
   "departure_at": "2026-12-24T13:55:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -913,7 +889,7 @@
  },
  "003|Brodick|2026-12-24T16:40:00+00:00": {
   "arrival_at": "2026-12-24T17:35:00+00:00",
-  "calmac_id": 62944901,
+  "calmac_id": 62978274,
   "departure_at": "2026-12-24T16:40:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -925,7 +901,7 @@
  },
  "003|Brodick|2026-12-24T19:20:00+00:00": {
   "arrival_at": "2026-12-24T20:15:00+00:00",
-  "calmac_id": 62944881,
+  "calmac_id": 62978300,
   "departure_at": "2026-12-24T19:20:00+00:00",
   "destination": "Ardrossan",
   "origin": "Brodick",
@@ -937,32 +913,8 @@
  },
  "301|Brodick|2026-12-17T07:30:00+00:00": {
   "arrival_at": "2026-12-17T08:50:00+00:00",
-  "calmac_id": 62938784,
+  "calmac_id": 62976541,
   "departure_at": "2026-12-17T07:30:00+00:00",
-  "destination": "Troon",
-  "origin": "Brodick",
-  "rescheduled_arrival_at": null,
-  "rescheduled_departure_at": null,
-  "route_code": "301",
-  "sailing_date": "2026-12-17",
-  "status": "SCHEDULED"
- },
- "301|Brodick|2026-12-17T12:05:00+00:00": {
-  "arrival_at": "2026-12-17T13:25:00+00:00",
-  "calmac_id": 62938872,
-  "departure_at": "2026-12-17T12:05:00+00:00",
-  "destination": "Troon",
-  "origin": "Brodick",
-  "rescheduled_arrival_at": null,
-  "rescheduled_departure_at": null,
-  "route_code": "301",
-  "sailing_date": "2026-12-17",
-  "status": "SCHEDULED"
- },
- "301|Brodick|2026-12-17T16:00:00+00:00": {
-  "arrival_at": "2026-12-17T17:20:00+00:00",
-  "calmac_id": 62938787,
-  "departure_at": "2026-12-17T16:00:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
   "rescheduled_arrival_at": null,
@@ -973,7 +925,7 @@
  },
  "301|Brodick|2026-12-18T07:30:00+00:00": {
   "arrival_at": "2026-12-18T08:50:00+00:00",
-  "calmac_id": 62938790,
+  "calmac_id": 62976544,
   "departure_at": "2026-12-18T07:30:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -985,7 +937,7 @@
  },
  "301|Brodick|2026-12-18T12:05:00+00:00": {
   "arrival_at": "2026-12-18T13:25:00+00:00",
-  "calmac_id": 62938877,
+  "calmac_id": 62976542,
   "departure_at": "2026-12-18T12:05:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -997,7 +949,7 @@
  },
  "301|Brodick|2026-12-18T16:00:00+00:00": {
   "arrival_at": "2026-12-18T17:20:00+00:00",
-  "calmac_id": 62938791,
+  "calmac_id": 62976564,
   "departure_at": "2026-12-18T16:00:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -1009,7 +961,7 @@
  },
  "301|Brodick|2026-12-19T07:30:00+00:00": {
   "arrival_at": "2026-12-19T08:50:00+00:00",
-  "calmac_id": 62938792,
+  "calmac_id": 62976550,
   "departure_at": "2026-12-19T07:30:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -1021,7 +973,7 @@
  },
  "301|Brodick|2026-12-19T12:05:00+00:00": {
   "arrival_at": "2026-12-19T13:25:00+00:00",
-  "calmac_id": 62938871,
+  "calmac_id": 62976557,
   "departure_at": "2026-12-19T12:05:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -1033,7 +985,7 @@
  },
  "301|Brodick|2026-12-19T16:00:00+00:00": {
   "arrival_at": "2026-12-19T17:20:00+00:00",
-  "calmac_id": 62938869,
+  "calmac_id": 62976556,
   "departure_at": "2026-12-19T16:00:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -1045,7 +997,7 @@
  },
  "301|Brodick|2026-12-20T11:50:00+00:00": {
   "arrival_at": "2026-12-20T13:10:00+00:00",
-  "calmac_id": 62938795,
+  "calmac_id": 62976568,
   "departure_at": "2026-12-20T11:50:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -1057,7 +1009,7 @@
  },
  "301|Brodick|2026-12-20T15:30:00+00:00": {
   "arrival_at": "2026-12-20T16:50:00+00:00",
-  "calmac_id": 62938798,
+  "calmac_id": 62976562,
   "departure_at": "2026-12-20T15:30:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -1069,7 +1021,7 @@
  },
  "301|Brodick|2026-12-21T07:30:00+00:00": {
   "arrival_at": "2026-12-21T08:50:00+00:00",
-  "calmac_id": 62938873,
+  "calmac_id": 62976571,
   "departure_at": "2026-12-21T07:30:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -1081,7 +1033,7 @@
  },
  "301|Brodick|2026-12-21T12:05:00+00:00": {
   "arrival_at": "2026-12-21T13:25:00+00:00",
-  "calmac_id": 62938803,
+  "calmac_id": 62976575,
   "departure_at": "2026-12-21T12:05:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -1093,7 +1045,7 @@
  },
  "301|Brodick|2026-12-21T16:00:00+00:00": {
   "arrival_at": "2026-12-21T17:20:00+00:00",
-  "calmac_id": 62938841,
+  "calmac_id": 62976573,
   "departure_at": "2026-12-21T16:00:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -1105,7 +1057,7 @@
  },
  "301|Brodick|2026-12-22T07:30:00+00:00": {
   "arrival_at": "2026-12-22T08:50:00+00:00",
-  "calmac_id": 62938843,
+  "calmac_id": 62976599,
   "departure_at": "2026-12-22T07:30:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -1117,7 +1069,7 @@
  },
  "301|Brodick|2026-12-22T12:05:00+00:00": {
   "arrival_at": "2026-12-22T13:25:00+00:00",
-  "calmac_id": 62938847,
+  "calmac_id": 62976605,
   "departure_at": "2026-12-22T12:05:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -1129,7 +1081,7 @@
  },
  "301|Brodick|2026-12-23T12:05:00+00:00": {
   "arrival_at": "2026-12-23T13:25:00+00:00",
-  "calmac_id": 62938845,
+  "calmac_id": 62976623,
   "departure_at": "2026-12-23T12:05:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -1141,7 +1093,7 @@
  },
  "301|Brodick|2026-12-23T16:00:00+00:00": {
   "arrival_at": "2026-12-23T17:20:00+00:00",
-  "calmac_id": 62938850,
+  "calmac_id": 62976602,
   "departure_at": "2026-12-23T16:00:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -1153,7 +1105,7 @@
  },
  "301|Brodick|2026-12-24T07:30:00+00:00": {
   "arrival_at": "2026-12-24T08:50:00+00:00",
-  "calmac_id": 62938852,
+  "calmac_id": 62976608,
   "departure_at": "2026-12-24T07:30:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -1165,7 +1117,7 @@
  },
  "301|Brodick|2026-12-24T12:05:00+00:00": {
   "arrival_at": "2026-12-24T13:25:00+00:00",
-  "calmac_id": 62938855,
+  "calmac_id": 62976604,
   "departure_at": "2026-12-24T12:05:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -1177,7 +1129,7 @@
  },
  "301|Brodick|2026-12-24T16:00:00+00:00": {
   "arrival_at": "2026-12-24T17:20:00+00:00",
-  "calmac_id": 62938854,
+  "calmac_id": 62976618,
   "departure_at": "2026-12-24T16:00:00+00:00",
   "destination": "Troon",
   "origin": "Brodick",
@@ -1189,32 +1141,8 @@
  },
  "301|Troon|2026-12-17T10:15:00+00:00": {
   "arrival_at": "2026-12-17T11:35:00+00:00",
-  "calmac_id": 62938786,
+  "calmac_id": 62976563,
   "departure_at": "2026-12-17T10:15:00+00:00",
-  "destination": "Brodick",
-  "origin": "Troon",
-  "rescheduled_arrival_at": null,
-  "rescheduled_departure_at": null,
-  "route_code": "301",
-  "sailing_date": "2026-12-17",
-  "status": "SCHEDULED"
- },
- "301|Troon|2026-12-17T14:10:00+00:00": {
-  "arrival_at": "2026-12-17T15:30:00+00:00",
-  "calmac_id": 62938788,
-  "departure_at": "2026-12-17T14:10:00+00:00",
-  "destination": "Brodick",
-  "origin": "Troon",
-  "rescheduled_arrival_at": null,
-  "rescheduled_departure_at": null,
-  "route_code": "301",
-  "sailing_date": "2026-12-17",
-  "status": "SCHEDULED"
- },
- "301|Troon|2026-12-17T18:10:00+00:00": {
-  "arrival_at": "2026-12-17T19:30:00+00:00",
-  "calmac_id": 62938892,
-  "departure_at": "2026-12-17T18:10:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
   "rescheduled_arrival_at": null,
@@ -1225,7 +1153,7 @@
  },
  "301|Troon|2026-12-18T10:15:00+00:00": {
   "arrival_at": "2026-12-18T11:35:00+00:00",
-  "calmac_id": 62938789,
+  "calmac_id": 62976543,
   "departure_at": "2026-12-18T10:15:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
@@ -1237,7 +1165,7 @@
  },
  "301|Troon|2026-12-18T14:10:00+00:00": {
   "arrival_at": "2026-12-18T15:30:00+00:00",
-  "calmac_id": 62938893,
+  "calmac_id": 62976551,
   "departure_at": "2026-12-18T14:10:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
@@ -1249,7 +1177,7 @@
  },
  "301|Troon|2026-12-18T18:10:00+00:00": {
   "arrival_at": "2026-12-18T19:30:00+00:00",
-  "calmac_id": 62938867,
+  "calmac_id": 62976547,
   "departure_at": "2026-12-18T18:10:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
@@ -1261,7 +1189,7 @@
  },
  "301|Troon|2026-12-19T10:15:00+00:00": {
   "arrival_at": "2026-12-19T11:35:00+00:00",
-  "calmac_id": 62938793,
+  "calmac_id": 62976552,
   "departure_at": "2026-12-19T10:15:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
@@ -1273,7 +1201,7 @@
  },
  "301|Troon|2026-12-19T14:10:00+00:00": {
   "arrival_at": "2026-12-19T15:30:00+00:00",
-  "calmac_id": 62938794,
+  "calmac_id": 62976548,
   "departure_at": "2026-12-19T14:10:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
@@ -1285,7 +1213,7 @@
  },
  "301|Troon|2026-12-20T10:00:00+00:00": {
   "arrival_at": "2026-12-20T11:20:00+00:00",
-  "calmac_id": 62938796,
+  "calmac_id": 62976561,
   "departure_at": "2026-12-20T10:00:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
@@ -1297,7 +1225,7 @@
  },
  "301|Troon|2026-12-20T13:40:00+00:00": {
   "arrival_at": "2026-12-20T15:00:00+00:00",
-  "calmac_id": 62938865,
+  "calmac_id": 62976570,
   "departure_at": "2026-12-20T13:40:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
@@ -1309,7 +1237,7 @@
  },
  "301|Troon|2026-12-20T18:10:00+00:00": {
   "arrival_at": "2026-12-20T19:30:00+00:00",
-  "calmac_id": 62938797,
+  "calmac_id": 62976569,
   "departure_at": "2026-12-20T18:10:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
@@ -1321,7 +1249,7 @@
  },
  "301|Troon|2026-12-21T10:15:00+00:00": {
   "arrival_at": "2026-12-21T11:35:00+00:00",
-  "calmac_id": 62938799,
+  "calmac_id": 62976572,
   "departure_at": "2026-12-21T10:15:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
@@ -1333,7 +1261,7 @@
  },
  "301|Troon|2026-12-21T14:10:00+00:00": {
   "arrival_at": "2026-12-21T15:30:00+00:00",
-  "calmac_id": 62938836,
+  "calmac_id": 62976579,
   "departure_at": "2026-12-21T14:10:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
@@ -1345,7 +1273,7 @@
  },
  "301|Troon|2026-12-21T18:10:00+00:00": {
   "arrival_at": "2026-12-21T19:30:00+00:00",
-  "calmac_id": 62938842,
+  "calmac_id": 62976581,
   "departure_at": "2026-12-21T18:10:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
@@ -1357,7 +1285,7 @@
  },
  "301|Troon|2026-12-22T10:15:00+00:00": {
   "arrival_at": "2026-12-22T11:35:00+00:00",
-  "calmac_id": 62938844,
+  "calmac_id": 62976600,
   "departure_at": "2026-12-22T10:15:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
@@ -1369,7 +1297,7 @@
  },
  "301|Troon|2026-12-23T10:15:00+00:00": {
   "arrival_at": "2026-12-23T11:35:00+00:00",
-  "calmac_id": 62938846,
+  "calmac_id": 62976613,
   "departure_at": "2026-12-23T10:15:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
@@ -1381,7 +1309,7 @@
  },
  "301|Troon|2026-12-23T14:10:00+00:00": {
   "arrival_at": "2026-12-23T15:30:00+00:00",
-  "calmac_id": 62938849,
+  "calmac_id": 62976632,
   "departure_at": "2026-12-23T14:10:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
@@ -1393,7 +1321,7 @@
  },
  "301|Troon|2026-12-23T18:10:00+00:00": {
   "arrival_at": "2026-12-23T19:30:00+00:00",
-  "calmac_id": 62938848,
+  "calmac_id": 62976601,
   "departure_at": "2026-12-23T18:10:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
@@ -1405,7 +1333,7 @@
  },
  "301|Troon|2026-12-24T10:15:00+00:00": {
   "arrival_at": "2026-12-24T11:35:00+00:00",
-  "calmac_id": 62938851,
+  "calmac_id": 62976615,
   "departure_at": "2026-12-24T10:15:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
@@ -1417,7 +1345,7 @@
  },
  "301|Troon|2026-12-24T14:10:00+00:00": {
   "arrival_at": "2026-12-24T15:30:00+00:00",
-  "calmac_id": 62938853,
+  "calmac_id": 62976606,
   "departure_at": "2026-12-24T14:10:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
@@ -1429,7 +1357,7 @@
  },
  "301|Troon|2026-12-24T18:10:00+00:00": {
   "arrival_at": "2026-12-24T19:30:00+00:00",
-  "calmac_id": 62938856,
+  "calmac_id": 62976621,
   "departure_at": "2026-12-24T18:10:00+00:00",
   "destination": "Brodick",
   "origin": "Troon",
