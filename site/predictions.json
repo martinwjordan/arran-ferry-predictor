@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:07:47+00:00",
+ "generated_at": "2026-12-22T11:27:50+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -49,12 +49,12 @@
      "date": "2026-12-23",
      "time": "07:00",
      "vessel": "CALEDONIAN ISLES",
-     "chance": 53,
+     "chance": 0,
      "show": "percent",
-     "band": "Uncertain",
-     "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-23",
@@ -550,18 +550,18 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 31.0,
    "p_weather": 0.3898,
    "p_non_weather": 0.1279,
-   "p_runs": 0.5321,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
    "missing_from_feed": false
   },
