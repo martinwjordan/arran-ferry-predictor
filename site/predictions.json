@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:47:52+00:00",
+ "generated_at": "2026-12-22T20:07:43+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -318,7 +318,11 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": null,
+   "livestock": {
+    "light": "red",
+    "source": "calmac",
+    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+   },
    "missing_from_feed": false
   },
   {
@@ -338,7 +342,11 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": null,
+   "livestock": {
+    "light": "red",
+    "source": "calmac",
+    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+   },
    "missing_from_feed": false
   },
   {
@@ -358,7 +366,11 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": null,
+   "livestock": {
+    "light": "red",
+    "source": "calmac",
+    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+   },
    "missing_from_feed": false
   },
   {
@@ -378,7 +390,11 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": null,
+   "livestock": {
+    "light": "red",
+    "source": "calmac",
+    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+   },
    "missing_from_feed": false
   },
   {
@@ -398,7 +414,11 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": null,
+   "livestock": {
+    "light": "red",
+    "source": "calmac",
+    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+   },
    "missing_from_feed": false
   },
   {
@@ -418,7 +438,11 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": null,
+   "livestock": {
+    "light": "red",
+    "source": "calmac",
+    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+   },
    "missing_from_feed": false
   },
   {
@@ -438,7 +462,11 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": null,
+   "livestock": {
+    "light": "red",
+    "source": "calmac",
+    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+   },
    "missing_from_feed": false
   },
   {
@@ -458,7 +486,11 @@
    "p_runs": null,
    "show": "percent",
    "band": null,
-   "livestock": null,
+   "livestock": {
+    "light": "red",
+    "source": "calmac",
+    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+   },
    "missing_from_feed": false
   },
   {
@@ -479,9 +511,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
-    "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "light": "red",
+    "source": "calmac",
+    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
    },
    "missing_from_feed": false
   },
@@ -503,9 +535,9 @@
    "show": "percent",
    "band": "Likely",
    "livestock": {
-    "light": "green",
-    "source": "estimate",
-    "why": "No sign of restrictions in the forecast."
+    "light": "red",
+    "source": "calmac",
+    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
    },
    "missing_from_feed": false
   },
