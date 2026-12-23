@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:27:47+00:00",
+ "generated_at": "2026-12-23T09:47:50+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -14,25 +14,14 @@
    "sailings": [
     {
      "date": "2026-12-23",
-     "time": "09:45",
-     "vessel": "CALEDONIAN ISLES",
-     "chance": 5,
-     "show": "percent",
-     "band": "Unlikely",
-     "calmac": "at_risk",
-     "livestock": "red",
-     "livestock_source": "calmac"
-    },
-    {
-     "date": "2026-12-23",
      "time": "12:30",
      "vessel": "CALEDONIAN ISLES",
      "chance": 4,
      "show": "percent",
      "band": "Unlikely",
-     "calmac": "at_risk",
+     "calmac": null,
      "livestock": "red",
-     "livestock_source": "calmac"
+     "livestock_source": "estimate"
     },
     {
      "date": "2026-12-23",
@@ -41,9 +30,9 @@
      "chance": 2,
      "show": "percent",
      "band": "Unlikely",
-     "calmac": "at_risk",
+     "calmac": null,
      "livestock": "red",
-     "livestock_source": "calmac"
+     "livestock_source": "estimate"
     },
     {
      "date": "2026-12-23",
@@ -52,9 +41,9 @@
      "chance": 14,
      "show": "percent",
      "band": "Unlikely",
-     "calmac": "at_risk",
+     "calmac": null,
      "livestock": "red",
-     "livestock_source": "calmac"
+     "livestock_source": "estimate"
     },
     {
      "date": "2026-12-24",
@@ -77,6 +66,17 @@
      "calmac": null,
      "livestock": "amber",
      "livestock_source": "estimate"
+    },
+    {
+     "date": "2026-12-24",
+     "time": "12:30",
+     "vessel": "CALEDONIAN ISLES",
+     "chance": 62,
+     "show": "percent",
+     "band": "Uncertain",
+     "calmac": null,
+     "livestock": "amber",
+     "livestock_source": "estimate"
     }
    ]
   },
@@ -92,9 +92,9 @@
      "chance": 4,
      "show": "percent",
      "band": "Unlikely",
-     "calmac": "at_risk",
+     "calmac": null,
      "livestock": "red",
-     "livestock_source": "calmac"
+     "livestock_source": "estimate"
     },
     {
      "date": "2026-12-23",
@@ -103,9 +103,9 @@
      "chance": 4,
      "show": "percent",
      "band": "Unlikely",
-     "calmac": "at_risk",
+     "calmac": null,
      "livestock": "red",
-     "livestock_source": "calmac"
+     "livestock_source": "estimate"
     },
     {
      "date": "2026-12-23",
@@ -114,9 +114,9 @@
      "chance": 5,
      "show": "percent",
      "band": "Unlikely",
-     "calmac": "at_risk",
+     "calmac": null,
      "livestock": "red",
-     "livestock_source": "calmac"
+     "livestock_source": "estimate"
     },
     {
      "date": "2026-12-23",
@@ -125,9 +125,9 @@
      "chance": 49,
      "show": "percent",
      "band": "Uncertain",
-     "calmac": "at_risk",
-     "livestock": "red",
-     "livestock_source": "calmac"
+     "calmac": null,
+     "livestock": "amber",
+     "livestock_source": "estimate"
     },
     {
      "date": "2026-12-24",
@@ -310,7 +310,7 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": true,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 7.0,
    "p_weather": 0.7154,
@@ -320,8 +320,8 @@
    "band": "Unlikely",
    "livestock": {
     "light": "red",
-    "source": "calmac",
-    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+    "source": "estimate",
+    "why": "The sailing itself is unlikely to run."
    },
    "missing_from_feed": false
   },
@@ -334,7 +334,7 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": true,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 8.3,
    "p_weather": 0.6759,
@@ -344,8 +344,8 @@
    "band": "Unlikely",
    "livestock": {
     "light": "red",
-    "source": "calmac",
-    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+    "source": "estimate",
+    "why": "The sailing itself is unlikely to run."
    },
    "missing_from_feed": false
   },
@@ -357,8 +357,8 @@
    "from": "Ardrossan",
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
-   "departed": false,
-   "calmac": "at_risk",
+   "departed": true,
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 9.8,
    "p_weather": 0.9473,
@@ -368,8 +368,8 @@
    "band": "Unlikely",
    "livestock": {
     "light": "red",
-    "source": "calmac",
-    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+    "source": "estimate",
+    "why": "The sailing itself is unlikely to run."
    },
    "missing_from_feed": false
   },
@@ -382,7 +382,7 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 11.1,
    "p_weather": 0.9486,
@@ -392,8 +392,8 @@
    "band": "Unlikely",
    "livestock": {
     "light": "red",
-    "source": "calmac",
-    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+    "source": "estimate",
+    "why": "The sailing itself is unlikely to run."
    },
    "missing_from_feed": false
   },
@@ -406,7 +406,7 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 12.5,
    "p_weather": 0.9569,
@@ -416,8 +416,8 @@
    "band": "Unlikely",
    "livestock": {
     "light": "red",
-    "source": "calmac",
-    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+    "source": "estimate",
+    "why": "The sailing itself is unlikely to run."
    },
    "missing_from_feed": false
   },
@@ -430,7 +430,7 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 13.9,
    "p_weather": 0.9501,
@@ -440,8 +440,8 @@
    "band": "Unlikely",
    "livestock": {
     "light": "red",
-    "source": "calmac",
-    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+    "source": "estimate",
+    "why": "The sailing itself is unlikely to run."
    },
    "missing_from_feed": false
   },
@@ -454,7 +454,7 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 15.3,
    "p_weather": 0.9729,
@@ -464,8 +464,8 @@
    "band": "Unlikely",
    "livestock": {
     "light": "red",
-    "source": "calmac",
-    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+    "source": "estimate",
+    "why": "The sailing itself is unlikely to run."
    },
    "missing_from_feed": false
   },
@@ -478,7 +478,7 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 16.7,
    "p_weather": 0.9438,
@@ -488,8 +488,8 @@
    "band": "Unlikely",
    "livestock": {
     "light": "red",
-    "source": "calmac",
-    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+    "source": "estimate",
+    "why": "The sailing itself is unlikely to run."
    },
    "missing_from_feed": false
   },
@@ -502,7 +502,7 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 18.0,
    "p_weather": 0.8374,
@@ -512,8 +512,8 @@
    "band": "Unlikely",
    "livestock": {
     "light": "red",
-    "source": "calmac",
-    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+    "source": "estimate",
+    "why": "The sailing itself is unlikely to run."
    },
    "missing_from_feed": false
   },
@@ -526,7 +526,7 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 19.3,
    "p_weather": 0.4421,
@@ -535,9 +535,9 @@
    "show": "percent",
    "band": "Uncertain",
    "livestock": {
-    "light": "red",
-    "source": "calmac",
-    "why": "No livestock and Timber will be carried out on this sailing and all commercial vehicles will be lashed on deck."
+    "light": "amber",
+    "source": "estimate",
+    "why": "The sailing may not run, so restrictions are likely."
    },
    "missing_from_feed": false
   },
