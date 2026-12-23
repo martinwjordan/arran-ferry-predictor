@@ -1,6 +1,6 @@
 {
  "details": {
-  "archived": 37,
+  "archived": 0,
   "model_as_of": "2026-12-01",
   "runs": {
    "ecmwf_ifs025": "2026-12-23T06:00:00+00:00",
@@ -10,6 +10,6 @@
   "with_chance": 41
  },
  "job": "predict",
- "last_success": "2026-12-23T19:07:44+00:00",
- "updated": "2026-12-23T19:07:44+00:00"
+ "last_success": "2026-12-23T19:27:47+00:00",
+ "updated": "2026-12-23T19:27:47+00:00"
 }
