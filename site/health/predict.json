@@ -1,15 +1,15 @@
 {
  "details": {
-  "archived": 37,
+  "archived": 0,
   "model_as_of": "2026-12-01",
   "runs": {
    "ecmwf_ifs025": "2026-12-22T12:00:00+00:00",
    "gfs_seamless": "2026-12-22T18:00:00+00:00"
   },
-  "sailings": 53,
-  "with_chance": 37
+  "sailings": 51,
+  "with_chance": 51
  },
  "job": "predict",
- "last_success": "2026-12-22T23:47:44+00:00",
- "updated": "2026-12-22T23:47:44+00:00"
+ "last_success": "2026-12-23T00:07:46+00:00",
+ "updated": "2026-12-23T00:07:46+00:00"
 }
