@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T10:07:48+00:00",
+ "generated_at": "2026-12-23T10:27:54+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -233,17 +233,6 @@
    "sailings": [
     {
      "date": "2026-12-23",
-     "time": "10:15",
-     "vessel": "ALFRED",
-     "chance": 5,
-     "show": "percent",
-     "band": "Unlikely",
-     "calmac": null,
-     "livestock": "red",
-     "livestock_source": "calmac"
-    },
-    {
-     "date": "2026-12-23",
      "time": "14:10",
      "vessel": "ALFRED",
      "chance": 2,
@@ -292,6 +281,17 @@
      "vessel": "ALFRED",
      "chance": 60,
      "show": "percent",
+     "band": "Uncertain",
+     "calmac": null,
+     "livestock": "amber",
+     "livestock_source": "estimate"
+    },
+    {
+     "date": "2026-12-26",
+     "time": "13:45",
+     "vessel": "ALFRED",
+     "chance": 61,
+     "show": "band",
      "band": "Uncertain",
      "calmac": null,
      "livestock": "amber",
@@ -1077,7 +1077,7 @@
    "from": "Troon",
    "to": "Brodick",
    "vessel": "ALFRED",
-   "departed": false,
+   "departed": true,
    "calmac": null,
    "lead_day": 1,
    "lead_hours": 10.2,
