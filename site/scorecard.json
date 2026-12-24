@@ -1,76 +1,76 @@
 {
- "generated_at": "2026-12-23T23:47:47+00:00",
+ "generated_at": "2026-12-24T00:08:06+00:00",
  "labels_from": "2026-11-24",
- "labels_through": "2026-12-21",
- "labelled_sailings": 422,
- "scored_sailings": 389,
+ "labels_through": "2026-12-22",
+ "labelled_sailings": 438,
+ "scored_sailings": 402,
  "left_out_calmac_already_cancelled": 17,
  "by_lead": {
   "1": {
-   "sailings": 387,
-   "ran": 0.9276,
-   "mean_chance": 0.8068,
-   "brier": 0.0767,
-   "brier_assume_sails": 0.0724,
-   "brier_climatology": 0.0763,
-   "skill_vs_assume_sails": -0.06,
-   "skill_vs_climatology": -0.005,
+   "sailings": 400,
+   "ran": 0.93,
+   "mean_chance": 0.8087,
+   "brier": 0.0749,
+   "brier_assume_sails": 0.07,
+   "brier_climatology": 0.0748,
+   "skill_vs_assume_sails": -0.07,
+   "skill_vs_climatology": -0.001,
    "auc": 0.803
   },
   "2": {
-   "sailings": 369,
-   "ran": 0.9268,
-   "mean_chance": 0.8223,
-   "brier": 0.0732,
-   "brier_assume_sails": 0.0732,
-   "brier_climatology": 0.0768,
-   "skill_vs_assume_sails": -0.0,
-   "skill_vs_climatology": 0.047,
-   "auc": 0.793
+   "sailings": 382,
+   "ran": 0.9293,
+   "mean_chance": 0.8237,
+   "brier": 0.0714,
+   "brier_assume_sails": 0.0707,
+   "brier_climatology": 0.0752,
+   "skill_vs_assume_sails": -0.011,
+   "skill_vs_climatology": 0.051,
+   "auc": 0.794
   },
   "3": {
-   "sailings": 361,
-   "ran": 0.9197,
-   "mean_chance": 0.8176,
-   "brier": 0.0771,
-   "brier_assume_sails": 0.0803,
-   "brier_climatology": 0.0813,
-   "skill_vs_assume_sails": 0.04,
-   "skill_vs_climatology": 0.052,
-   "auc": 0.761
+   "sailings": 374,
+   "ran": 0.9225,
+   "mean_chance": 0.8175,
+   "brier": 0.0758,
+   "brier_assume_sails": 0.0775,
+   "brier_climatology": 0.0796,
+   "skill_vs_assume_sails": 0.023,
+   "skill_vs_climatology": 0.048,
+   "auc": 0.758
   },
   "4": {
-   "sailings": 347,
-   "ran": 0.9164,
-   "mean_chance": 0.8314,
-   "brier": 0.078,
-   "brier_assume_sails": 0.0836,
-   "brier_climatology": 0.0834,
-   "skill_vs_assume_sails": 0.066,
-   "skill_vs_climatology": 0.064,
-   "auc": 0.713
+   "sailings": 360,
+   "ran": 0.9194,
+   "mean_chance": 0.831,
+   "brier": 0.0765,
+   "brier_assume_sails": 0.0806,
+   "brier_climatology": 0.0815,
+   "skill_vs_assume_sails": 0.05,
+   "skill_vs_climatology": 0.061,
+   "auc": 0.708
   },
   "5": {
-   "sailings": 62,
-   "ran": 0.9032,
+   "sailings": 64,
+   "ran": 0.9062,
    "mean_chance": 0.8243,
-   "brier": 0.0904,
-   "brier_assume_sails": 0.0968,
-   "brier_climatology": 0.0912,
-   "skill_vs_assume_sails": 0.066,
-   "skill_vs_climatology": 0.009,
-   "auc": 0.613
+   "brier": 0.0886,
+   "brier_assume_sails": 0.0938,
+   "brier_climatology": 0.0895,
+   "skill_vs_assume_sails": 0.055,
+   "skill_vs_climatology": 0.011,
+   "auc": 0.609
   }
  },
  "bands": {
   "Likely": {
-   "sailings": 1302,
-   "ran": 0.957,
-   "mean_chance": 0.87
+   "sailings": 1355,
+   "ran": 0.959,
+   "mean_chance": 0.869
   },
   "Uncertain": {
-   "sailings": 169,
-   "ran": 0.757,
+   "sailings": 170,
+   "ran": 0.759,
    "mean_chance": 0.61
   },
   "Unlikely": {
@@ -82,71 +82,71 @@
  "confident_only": {
   "by_lead": {
    "1": {
-    "sailings": 314,
-    "ran": 0.9268,
-    "mean_chance": 0.8208,
-    "brier": 0.066,
-    "brier_assume_sails": 0.0732,
-    "brier_climatology": 0.0767,
-    "skill_vs_assume_sails": 0.099,
-    "skill_vs_climatology": 0.139,
-    "auc": 0.851
+    "sailings": 327,
+    "ran": 0.9297,
+    "mean_chance": 0.8225,
+    "brier": 0.0643,
+    "brier_assume_sails": 0.0703,
+    "brier_climatology": 0.0749,
+    "skill_vs_assume_sails": 0.087,
+    "skill_vs_climatology": 0.142,
+    "auc": 0.853
    },
    "2": {
-    "sailings": 297,
-    "ran": 0.9259,
-    "mean_chance": 0.8328,
-    "brier": 0.067,
-    "brier_assume_sails": 0.0741,
-    "brier_climatology": 0.0773,
-    "skill_vs_assume_sails": 0.096,
-    "skill_vs_climatology": 0.133,
+    "sailings": 310,
+    "ran": 0.929,
+    "mean_chance": 0.8341,
+    "brier": 0.0651,
+    "brier_assume_sails": 0.071,
+    "brier_climatology": 0.0753,
+    "skill_vs_assume_sails": 0.083,
+    "skill_vs_climatology": 0.136,
     "auc": 0.833
    },
    "3": {
-    "sailings": 299,
-    "ran": 0.9197,
-    "mean_chance": 0.8276,
-    "brier": 0.0689,
-    "brier_assume_sails": 0.0803,
-    "brier_climatology": 0.0811,
-    "skill_vs_assume_sails": 0.142,
-    "skill_vs_climatology": 0.15,
-    "auc": 0.801
+    "sailings": 312,
+    "ran": 0.9231,
+    "mean_chance": 0.827,
+    "brier": 0.0676,
+    "brier_assume_sails": 0.0769,
+    "brier_climatology": 0.079,
+    "skill_vs_assume_sails": 0.121,
+    "skill_vs_climatology": 0.144,
+    "auc": 0.797
    },
    "4": {
-    "sailings": 290,
-    "ran": 0.9172,
-    "mean_chance": 0.8391,
-    "brier": 0.0721,
-    "brier_assume_sails": 0.0828,
-    "brier_climatology": 0.0823,
-    "skill_vs_assume_sails": 0.129,
-    "skill_vs_climatology": 0.125,
-    "auc": 0.759
+    "sailings": 303,
+    "ran": 0.9208,
+    "mean_chance": 0.8384,
+    "brier": 0.0705,
+    "brier_assume_sails": 0.0792,
+    "brier_climatology": 0.0801,
+    "skill_vs_assume_sails": 0.11,
+    "skill_vs_climatology": 0.12,
+    "auc": 0.753
    },
    "5": {
-    "sailings": 48,
-    "ran": 0.9167,
-    "mean_chance": 0.8268,
-    "brier": 0.072,
-    "brier_assume_sails": 0.0833,
-    "brier_climatology": 0.0799,
-    "skill_vs_assume_sails": 0.136,
+    "sailings": 50,
+    "ran": 0.92,
+    "mean_chance": 0.8266,
+    "brier": 0.0704,
+    "brier_assume_sails": 0.08,
+    "brier_climatology": 0.0782,
+    "skill_vs_assume_sails": 0.121,
     "skill_vs_climatology": 0.1,
-    "auc": 0.818
+    "auc": 0.815
    }
   },
   "bands": {
    "Likely": {
-    "sailings": 1095,
-    "ran": 0.963,
-    "mean_chance": 0.873
+    "sailings": 1148,
+    "ran": 0.964,
+    "mean_chance": 0.872
    },
    "Uncertain": {
-    "sailings": 114,
-    "ran": 0.667,
-    "mean_chance": 0.6
+    "sailings": 115,
+    "ran": 0.67,
+    "mean_chance": 0.601
    },
    "Unlikely": {
     "sailings": 39,
