@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T07:27:47+00:00",
+ "generated_at": "2026-12-24T07:48:00+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -160,17 +160,6 @@
    "sailings": [
     {
      "date": "2026-12-24",
-     "time": "07:30",
-     "vessel": "ALFRED",
-     "chance": 91,
-     "show": "percent",
-     "band": "Likely",
-     "calmac": null,
-     "livestock": "green",
-     "livestock_source": "estimate"
-    },
-    {
-     "date": "2026-12-24",
      "time": "12:05",
      "vessel": "ALFRED",
      "chance": 65,
@@ -218,6 +207,17 @@
      "time": "11:50",
      "vessel": "ALFRED",
      "chance": 61,
+     "show": "band",
+     "band": "Uncertain",
+     "calmac": null,
+     "livestock": "amber",
+     "livestock_source": "estimate"
+    },
+    {
+     "date": "2026-12-27",
+     "time": "15:30",
+     "vessel": "ALFRED",
+     "chance": 53,
      "show": "band",
      "band": "Uncertain",
      "calmac": null,
@@ -1077,7 +1077,7 @@
    "from": "Brodick",
    "to": "Troon",
    "vessel": "ALFRED",
-   "departed": false,
+   "departed": true,
    "calmac": null,
    "lead_day": 1,
    "lead_hours": 7.5,
@@ -1139,7 +1139,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "301|Troon|2026-12-24T14:10:00+00:00",
@@ -1551,7 +1551,9 @@
   }
  ],
  "sanity": {
-  "status": "ok",
-  "messages": []
+  "status": "fail",
+  "messages": [
+   "CalMac's timetable feed is returning no sailings (Ardrossan to Brodick); showing the last known timetable."
+  ]
  }
 }

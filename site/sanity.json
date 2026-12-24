@@ -1,6 +1,12 @@
 {
- "checked_at": "2026-12-24T07:27:48+00:00",
- "status": "ok",
- "checks": [],
- "quarantine_open": false
+ "checked_at": "2026-12-24T07:48:01+00:00",
+ "status": "fail",
+ "checks": [
+  {
+   "id": "feed_empty",
+   "status": "fail",
+   "message": "CalMac's timetable feed is returning no sailings (Ardrossan to Brodick); showing the last known timetable."
+  }
+ ],
+ "quarantine_open": true
 }

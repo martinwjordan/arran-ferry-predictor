@@ -8,5 +8,10 @@
   "end": "2026-12-03T14:47:39.734439+00:00",
   "reason": "CalMac's timetable feed is returning no sailings (Ardrossan to Brodick, Troon to Brodick); showing the last known timetable.",
   "start": "2026-12-03T07:47:36.529995+00:00"
+ },
+ {
+  "end": null,
+  "reason": "CalMac's timetable feed is returning no sailings (Ardrossan to Brodick); showing the last known timetable.",
+  "start": "2026-12-24T07:48:01.965165+00:00"
  }
 ]
