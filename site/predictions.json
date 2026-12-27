@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T23:47:46+00:00",
+ "generated_at": "2026-12-27T00:08:02+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -218,7 +218,7 @@
      "time": "07:30",
      "vessel": "ALFRED",
      "chance": 62,
-     "show": "band",
+     "show": "percent",
      "band": "Uncertain",
      "calmac": null,
      "livestock": "amber",
@@ -302,66 +302,6 @@
  ],
  "sailings": [
   {
-   "key": "003|Ardrossan|2026-12-26T12:30:00+00:00",
-   "route": "003",
-   "date": "2026-12-26",
-   "depart": "12:30",
-   "from": "Ardrossan",
-   "to": "Brodick",
-   "vessel": "CALEDONIAN ISLES",
-   "departed": true,
-   "calmac": null,
-   "lead_day": null,
-   "lead_hours": null,
-   "p_weather": null,
-   "p_non_weather": null,
-   "p_runs": null,
-   "show": "percent",
-   "band": null,
-   "livestock": null,
-   "missing_from_feed": false
-  },
-  {
-   "key": "003|Brodick|2026-12-26T13:55:00+00:00",
-   "route": "003",
-   "date": "2026-12-26",
-   "depart": "13:55",
-   "from": "Brodick",
-   "to": "Ardrossan",
-   "vessel": "CALEDONIAN ISLES",
-   "departed": true,
-   "calmac": null,
-   "lead_day": null,
-   "lead_hours": null,
-   "p_weather": null,
-   "p_non_weather": null,
-   "p_runs": null,
-   "show": "percent",
-   "band": null,
-   "livestock": null,
-   "missing_from_feed": false
-  },
-  {
-   "key": "003|Ardrossan|2026-12-26T15:20:00+00:00",
-   "route": "003",
-   "date": "2026-12-26",
-   "depart": "15:20",
-   "from": "Ardrossan",
-   "to": "Brodick",
-   "vessel": "CALEDONIAN ISLES",
-   "departed": true,
-   "calmac": null,
-   "lead_day": null,
-   "lead_hours": null,
-   "p_weather": null,
-   "p_non_weather": null,
-   "p_runs": null,
-   "show": "percent",
-   "band": null,
-   "livestock": null,
-   "missing_from_feed": false
-  },
-  {
    "key": "003|Brodick|2026-12-27T08:20:00+00:00",
    "route": "003",
    "date": "2026-12-27",
@@ -383,7 +323,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-27T09:45:00+00:00",
@@ -407,7 +347,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-27T11:05:00+00:00",
@@ -431,7 +371,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-27T12:30:00+00:00",
@@ -455,7 +395,7 @@
     "source": "estimate",
     "why": "The sailing itself is unlikely to run."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-27T13:50:00+00:00",
@@ -479,7 +419,7 @@
     "source": "estimate",
     "why": "The sailing itself is unlikely to run."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-27T15:15:00+00:00",
@@ -503,7 +443,7 @@
     "source": "estimate",
     "why": "The sailing itself is unlikely to run."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-27T16:40:00+00:00",
@@ -527,7 +467,7 @@
     "source": "estimate",
     "why": "The sailing itself is unlikely to run."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-27T18:00:00+00:00",
@@ -551,7 +491,7 @@
     "source": "estimate",
     "why": "The sailing itself is unlikely to run."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-27T19:20:00+00:00",
@@ -575,7 +515,7 @@
     "source": "estimate",
     "why": "The sailing itself is unlikely to run."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-28T07:00:00+00:00",
@@ -599,7 +539,7 @@
     "source": "estimate",
     "why": "The sailing itself is unlikely to run."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-28T08:20:00+00:00",
@@ -623,7 +563,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-28T09:45:00+00:00",
@@ -647,7 +587,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-28T11:05:00+00:00",
@@ -671,7 +611,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-28T12:30:00+00:00",
@@ -695,7 +635,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-28T13:55:00+00:00",
@@ -719,7 +659,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-28T15:20:00+00:00",
@@ -743,7 +683,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-28T16:40:00+00:00",
@@ -767,7 +707,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-28T18:00:00+00:00",
@@ -791,7 +731,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-28T19:20:00+00:00",
@@ -815,7 +755,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-29T07:00:00+00:00",
@@ -832,14 +772,14 @@
    "p_weather": 0.3205,
    "p_non_weather": 0.1279,
    "p_runs": 0.5926,
-   "show": "band",
+   "show": "percent",
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-29T08:20:00+00:00",
@@ -856,14 +796,14 @@
    "p_weather": 0.2432,
    "p_non_weather": 0.1279,
    "p_runs": 0.66,
-   "show": "band",
+   "show": "percent",
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-29T09:45:00+00:00",
@@ -880,14 +820,14 @@
    "p_weather": 0.2402,
    "p_non_weather": 0.1279,
    "p_runs": 0.6627,
-   "show": "band",
+   "show": "percent",
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-29T11:05:00+00:00",
@@ -904,14 +844,14 @@
    "p_weather": 0.3502,
    "p_non_weather": 0.1279,
    "p_runs": 0.5667,
-   "show": "band",
+   "show": "percent",
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-29T12:30:00+00:00",
@@ -928,14 +868,14 @@
    "p_weather": 0.4234,
    "p_non_weather": 0.1279,
    "p_runs": 0.5029,
-   "show": "band",
+   "show": "percent",
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-29T13:55:00+00:00",
@@ -952,14 +892,14 @@
    "p_weather": 0.3992,
    "p_non_weather": 0.1279,
    "p_runs": 0.524,
-   "show": "band",
+   "show": "percent",
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-29T15:20:00+00:00",
@@ -976,14 +916,14 @@
    "p_weather": 0.2205,
    "p_non_weather": 0.1279,
    "p_runs": 0.6798,
-   "show": "band",
+   "show": "percent",
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-29T16:40:00+00:00",
@@ -1000,14 +940,14 @@
    "p_weather": 0.25,
    "p_non_weather": 0.1279,
    "p_runs": 0.654,
-   "show": "band",
+   "show": "percent",
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-29T18:00:00+00:00",
@@ -1024,14 +964,14 @@
    "p_weather": 0.21,
    "p_non_weather": 0.1279,
    "p_runs": 0.689,
-   "show": "band",
+   "show": "percent",
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-29T19:20:00+00:00",
@@ -1048,14 +988,14 @@
    "p_weather": 0.1501,
    "p_non_weather": 0.1279,
    "p_runs": 0.7412,
-   "show": "band",
+   "show": "percent",
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-30T07:00:00+00:00",
@@ -1079,7 +1019,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-30T08:20:00+00:00",
@@ -1103,7 +1043,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-30T09:45:00+00:00",
@@ -1127,7 +1067,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-30T11:05:00+00:00",
@@ -1151,7 +1091,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-30T12:30:00+00:00",
@@ -1175,7 +1115,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-30T13:55:00+00:00",
@@ -1199,7 +1139,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-30T15:20:00+00:00",
@@ -1223,7 +1163,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-30T16:40:00+00:00",
@@ -1247,7 +1187,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Ardrossan|2026-12-30T18:00:00+00:00",
@@ -1271,7 +1211,7 @@
     "source": "estimate",
     "why": "The sailing may not run, so restrictions are likely."
    },
-   "missing_from_feed": false
+   "missing_from_feed": true
   },
   {
    "key": "003|Brodick|2026-12-30T19:20:00+00:00",
@@ -1295,167 +1235,247 @@
     "source": "estimate",
     "why": "The sailing itself is unlikely to run."
    },
-   "missing_from_feed": false
-  },
-  {
-   "key": "301|Brodick|2026-12-26T07:30:00+00:00",
-   "route": "301",
-   "date": "2026-12-26",
-   "depart": "07:30",
-   "from": "Brodick",
-   "to": "Troon",
-   "vessel": "ALFRED",
-   "departed": true,
-   "calmac": null,
-   "lead_day": null,
-   "lead_hours": null,
-   "p_weather": null,
-   "p_non_weather": null,
-   "p_runs": null,
-   "show": "percent",
-   "band": null,
-   "livestock": null,
-   "missing_from_feed": false
-  },
-  {
-   "key": "301|Troon|2026-12-26T10:15:00+00:00",
-   "route": "301",
-   "date": "2026-12-26",
-   "depart": "10:15",
-   "from": "Troon",
-   "to": "Brodick",
-   "vessel": "ALFRED",
-   "departed": true,
-   "calmac": null,
-   "lead_day": null,
-   "lead_hours": null,
-   "p_weather": null,
-   "p_non_weather": null,
-   "p_runs": null,
-   "show": "percent",
-   "band": null,
-   "livestock": null,
-   "missing_from_feed": false
-  },
-  {
-   "key": "301|Brodick|2026-12-26T11:30:00+00:00",
-   "route": "301",
-   "date": "2026-12-26",
-   "depart": "11:30",
-   "from": "Brodick",
-   "to": "Troon",
-   "vessel": "ALFRED",
-   "departed": true,
-   "calmac": null,
-   "lead_day": null,
-   "lead_hours": null,
-   "p_weather": null,
-   "p_non_weather": null,
-   "p_runs": null,
-   "show": "percent",
-   "band": null,
-   "livestock": null,
    "missing_from_feed": true
   },
   {
-   "key": "301|Brodick|2026-12-26T12:05:00+00:00",
-   "route": "301",
-   "date": "2026-12-26",
-   "depart": "12:05",
-   "from": "Brodick",
-   "to": "Troon",
-   "vessel": "ALFRED",
-   "departed": true,
-   "calmac": null,
-   "lead_day": null,
-   "lead_hours": null,
-   "p_weather": null,
-   "p_non_weather": null,
-   "p_runs": null,
-   "show": "percent",
-   "band": null,
-   "livestock": null,
-   "missing_from_feed": false
-  },
-  {
-   "key": "301|Troon|2026-12-26T13:45:00+00:00",
-   "route": "301",
-   "date": "2026-12-26",
-   "depart": "13:45",
-   "from": "Troon",
+   "key": "003|Ardrossan|2026-12-31T07:00:00+00:00",
+   "route": "003",
+   "date": "2026-12-31",
+   "depart": "07:00",
+   "from": "Ardrossan",
    "to": "Brodick",
-   "vessel": "ALFRED",
-   "departed": true,
+   "vessel": "CALEDONIAN ISLES",
+   "departed": false,
    "calmac": null,
-   "lead_day": null,
-   "lead_hours": null,
-   "p_weather": null,
-   "p_non_weather": null,
-   "p_runs": null,
-   "show": "percent",
-   "band": null,
-   "livestock": null,
+   "lead_day": 4,
+   "lead_hours": 115.0,
+   "p_weather": 0.1121,
+   "p_non_weather": 0.1279,
+   "p_runs": 0.7744,
+   "show": "band",
+   "band": "Likely",
+   "livestock": {
+    "light": "amber",
+    "source": "estimate",
+    "why": "Strong enough wind that CalMac may restrict livestock and timber."
+   },
    "missing_from_feed": true
   },
   {
-   "key": "301|Troon|2026-12-26T14:10:00+00:00",
-   "route": "301",
-   "date": "2026-12-26",
-   "depart": "14:10",
-   "from": "Troon",
-   "to": "Brodick",
-   "vessel": "ALFRED",
-   "departed": true,
-   "calmac": null,
-   "lead_day": null,
-   "lead_hours": null,
-   "p_weather": null,
-   "p_non_weather": null,
-   "p_runs": null,
-   "show": "percent",
-   "band": null,
-   "livestock": null,
-   "missing_from_feed": false
-  },
-  {
-   "key": "301|Brodick|2026-12-26T15:35:00+00:00",
-   "route": "301",
-   "date": "2026-12-26",
-   "depart": "15:35",
+   "key": "003|Brodick|2026-12-31T08:20:00+00:00",
+   "route": "003",
+   "date": "2026-12-31",
+   "depart": "08:20",
    "from": "Brodick",
-   "to": "Troon",
-   "vessel": "ALFRED",
-   "departed": true,
+   "to": "Ardrossan",
+   "vessel": "CALEDONIAN ISLES",
+   "departed": false,
    "calmac": null,
-   "lead_day": null,
-   "lead_hours": null,
-   "p_weather": null,
-   "p_non_weather": null,
-   "p_runs": null,
-   "show": "percent",
-   "band": null,
-   "livestock": null,
+   "lead_day": 4,
+   "lead_hours": 116.3,
+   "p_weather": 0.1891,
+   "p_non_weather": 0.1279,
+   "p_runs": 0.7072,
+   "show": "band",
+   "band": "Uncertain",
+   "livestock": {
+    "light": "amber",
+    "source": "estimate",
+    "why": "The sailing may not run, so restrictions are likely."
+   },
    "missing_from_feed": true
   },
   {
-   "key": "301|Brodick|2026-12-26T16:00:00+00:00",
-   "route": "301",
-   "date": "2026-12-26",
-   "depart": "16:00",
-   "from": "Brodick",
-   "to": "Troon",
-   "vessel": "ALFRED",
-   "departed": true,
+   "key": "003|Ardrossan|2026-12-31T09:45:00+00:00",
+   "route": "003",
+   "date": "2026-12-31",
+   "depart": "09:45",
+   "from": "Ardrossan",
+   "to": "Brodick",
+   "vessel": "CALEDONIAN ISLES",
+   "departed": false,
    "calmac": null,
-   "lead_day": null,
-   "lead_hours": null,
-   "p_weather": null,
-   "p_non_weather": null,
-   "p_runs": null,
-   "show": "percent",
-   "band": null,
-   "livestock": null,
-   "missing_from_feed": false
+   "lead_day": 4,
+   "lead_hours": 117.8,
+   "p_weather": 0.2129,
+   "p_non_weather": 0.1279,
+   "p_runs": 0.6865,
+   "show": "band",
+   "band": "Uncertain",
+   "livestock": {
+    "light": "amber",
+    "source": "estimate",
+    "why": "The sailing may not run, so restrictions are likely."
+   },
+   "missing_from_feed": true
+  },
+  {
+   "key": "003|Brodick|2026-12-31T11:05:00+00:00",
+   "route": "003",
+   "date": "2026-12-31",
+   "depart": "11:05",
+   "from": "Brodick",
+   "to": "Ardrossan",
+   "vessel": "CALEDONIAN ISLES",
+   "departed": false,
+   "calmac": null,
+   "lead_day": 4,
+   "lead_hours": 119.1,
+   "p_weather": 0.1938,
+   "p_non_weather": 0.1279,
+   "p_runs": 0.7031,
+   "show": "band",
+   "band": "Uncertain",
+   "livestock": {
+    "light": "amber",
+    "source": "estimate",
+    "why": "The sailing may not run, so restrictions are likely."
+   },
+   "missing_from_feed": true
+  },
+  {
+   "key": "003|Ardrossan|2026-12-31T12:30:00+00:00",
+   "route": "003",
+   "date": "2026-12-31",
+   "depart": "12:30",
+   "from": "Ardrossan",
+   "to": "Brodick",
+   "vessel": "CALEDONIAN ISLES",
+   "departed": false,
+   "calmac": null,
+   "lead_day": 5,
+   "lead_hours": 120.5,
+   "p_weather": 0.1752,
+   "p_non_weather": 0.1279,
+   "p_runs": 0.7193,
+   "show": "band",
+   "band": "Uncertain",
+   "livestock": {
+    "light": "amber",
+    "source": "estimate",
+    "why": "The sailing may not run, so restrictions are likely."
+   },
+   "missing_from_feed": true
+  },
+  {
+   "key": "003|Brodick|2026-12-31T13:55:00+00:00",
+   "route": "003",
+   "date": "2026-12-31",
+   "depart": "13:55",
+   "from": "Brodick",
+   "to": "Ardrossan",
+   "vessel": "CALEDONIAN ISLES",
+   "departed": false,
+   "calmac": null,
+   "lead_day": 5,
+   "lead_hours": 121.9,
+   "p_weather": 0.1634,
+   "p_non_weather": 0.1279,
+   "p_runs": 0.7296,
+   "show": "band",
+   "band": "Uncertain",
+   "livestock": {
+    "light": "amber",
+    "source": "estimate",
+    "why": "The sailing may not run, so restrictions are likely."
+   },
+   "missing_from_feed": true
+  },
+  {
+   "key": "003|Ardrossan|2026-12-31T15:20:00+00:00",
+   "route": "003",
+   "date": "2026-12-31",
+   "depart": "15:20",
+   "from": "Ardrossan",
+   "to": "Brodick",
+   "vessel": "CALEDONIAN ISLES",
+   "departed": false,
+   "calmac": null,
+   "lead_day": 5,
+   "lead_hours": 123.3,
+   "p_weather": 0.1432,
+   "p_non_weather": 0.1279,
+   "p_runs": 0.7472,
+   "show": "band",
+   "band": "Likely",
+   "livestock": {
+    "light": "amber",
+    "source": "estimate",
+    "why": "Strong enough wind that CalMac may restrict livestock and timber."
+   },
+   "missing_from_feed": true
+  },
+  {
+   "key": "003|Brodick|2026-12-31T16:40:00+00:00",
+   "route": "003",
+   "date": "2026-12-31",
+   "depart": "16:40",
+   "from": "Brodick",
+   "to": "Ardrossan",
+   "vessel": "CALEDONIAN ISLES",
+   "departed": false,
+   "calmac": null,
+   "lead_day": 5,
+   "lead_hours": 124.7,
+   "p_weather": 0.1648,
+   "p_non_weather": 0.1279,
+   "p_runs": 0.7284,
+   "show": "band",
+   "band": "Uncertain",
+   "livestock": {
+    "light": "amber",
+    "source": "estimate",
+    "why": "The sailing may not run, so restrictions are likely."
+   },
+   "missing_from_feed": true
+  },
+  {
+   "key": "003|Ardrossan|2026-12-31T18:00:00+00:00",
+   "route": "003",
+   "date": "2026-12-31",
+   "depart": "18:00",
+   "from": "Ardrossan",
+   "to": "Brodick",
+   "vessel": "CALEDONIAN ISLES",
+   "departed": false,
+   "calmac": null,
+   "lead_day": 5,
+   "lead_hours": 126.0,
+   "p_weather": 0.1369,
+   "p_non_weather": 0.1279,
+   "p_runs": 0.7527,
+   "show": "band",
+   "band": "Likely",
+   "livestock": {
+    "light": "amber",
+    "source": "estimate",
+    "why": "Strong enough wind that CalMac may restrict livestock and timber."
+   },
+   "missing_from_feed": true
+  },
+  {
+   "key": "003|Brodick|2026-12-31T19:20:00+00:00",
+   "route": "003",
+   "date": "2026-12-31",
+   "depart": "19:20",
+   "from": "Brodick",
+   "to": "Ardrossan",
+   "vessel": "CALEDONIAN ISLES",
+   "departed": false,
+   "calmac": null,
+   "lead_day": 5,
+   "lead_hours": 127.3,
+   "p_weather": 0.1315,
+   "p_non_weather": 0.1279,
+   "p_runs": 0.7574,
+   "show": "band",
+   "band": "Likely",
+   "livestock": {
+    "light": "amber",
+    "source": "estimate",
+    "why": "Strong enough wind that CalMac may restrict livestock and timber."
+   },
+   "missing_from_feed": true
   },
   {
    "key": "301|Troon|2026-12-27T10:00:00+00:00",
@@ -1736,7 +1756,7 @@
    "p_weather": 0.3723,
    "p_non_weather": 0.0167,
    "p_runs": 0.6172,
-   "show": "band",
+   "show": "percent",
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
@@ -1760,7 +1780,7 @@
    "p_weather": 0.3686,
    "p_non_weather": 0.0167,
    "p_runs": 0.6208,
-   "show": "band",
+   "show": "percent",
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
@@ -1784,7 +1804,7 @@
    "p_weather": 0.4069,
    "p_non_weather": 0.0167,
    "p_runs": 0.5832,
-   "show": "band",
+   "show": "percent",
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
@@ -1808,7 +1828,7 @@
    "p_weather": 0.3423,
    "p_non_weather": 0.0167,
    "p_runs": 0.6467,
-   "show": "band",
+   "show": "percent",
    "band": "Uncertain",
    "livestock": {
     "light": "amber",
@@ -1936,12 +1956,157 @@
     "why": "The sailing may not run, so restrictions are likely."
    },
    "missing_from_feed": false
+  },
+  {
+   "key": "301|Brodick|2026-12-31T07:30:00+00:00",
+   "route": "301",
+   "date": "2026-12-31",
+   "depart": "07:30",
+   "from": "Brodick",
+   "to": "Troon",
+   "vessel": "ALFRED",
+   "departed": false,
+   "calmac": null,
+   "lead_day": 4,
+   "lead_hours": 115.5,
+   "p_weather": 0.0945,
+   "p_non_weather": 0.0167,
+   "p_runs": 0.8904,
+   "show": "band",
+   "band": "Likely",
+   "livestock": {
+    "light": "green",
+    "source": "estimate",
+    "why": "No sign of restrictions in the forecast."
+   },
+   "missing_from_feed": false
+  },
+  {
+   "key": "301|Troon|2026-12-31T10:15:00+00:00",
+   "route": "301",
+   "date": "2026-12-31",
+   "depart": "10:15",
+   "from": "Troon",
+   "to": "Brodick",
+   "vessel": "ALFRED",
+   "departed": false,
+   "calmac": null,
+   "lead_day": 4,
+   "lead_hours": 118.2,
+   "p_weather": 0.1327,
+   "p_non_weather": 0.0167,
+   "p_runs": 0.8528,
+   "show": "band",
+   "band": "Likely",
+   "livestock": {
+    "light": "amber",
+    "source": "estimate",
+    "why": "Strong enough wind that CalMac may restrict livestock and timber."
+   },
+   "missing_from_feed": false
+  },
+  {
+   "key": "301|Brodick|2026-12-31T12:05:00+00:00",
+   "route": "301",
+   "date": "2026-12-31",
+   "depart": "12:05",
+   "from": "Brodick",
+   "to": "Troon",
+   "vessel": "ALFRED",
+   "departed": false,
+   "calmac": null,
+   "lead_day": 5,
+   "lead_hours": 120.1,
+   "p_weather": 0.1123,
+   "p_non_weather": 0.0167,
+   "p_runs": 0.8729,
+   "show": "band",
+   "band": "Likely",
+   "livestock": {
+    "light": "amber",
+    "source": "estimate",
+    "why": "Strong enough wind that CalMac may restrict livestock and timber."
+   },
+   "missing_from_feed": false
+  },
+  {
+   "key": "301|Troon|2026-12-31T14:10:00+00:00",
+   "route": "301",
+   "date": "2026-12-31",
+   "depart": "14:10",
+   "from": "Troon",
+   "to": "Brodick",
+   "vessel": "ALFRED",
+   "departed": false,
+   "calmac": null,
+   "lead_day": 5,
+   "lead_hours": 122.2,
+   "p_weather": 0.1,
+   "p_non_weather": 0.0167,
+   "p_runs": 0.885,
+   "show": "band",
+   "band": "Likely",
+   "livestock": {
+    "light": "green",
+    "source": "estimate",
+    "why": "No sign of restrictions in the forecast."
+   },
+   "missing_from_feed": false
+  },
+  {
+   "key": "301|Brodick|2026-12-31T16:00:00+00:00",
+   "route": "301",
+   "date": "2026-12-31",
+   "depart": "16:00",
+   "from": "Brodick",
+   "to": "Troon",
+   "vessel": "ALFRED",
+   "departed": false,
+   "calmac": null,
+   "lead_day": 5,
+   "lead_hours": 124.0,
+   "p_weather": 0.1135,
+   "p_non_weather": 0.0167,
+   "p_runs": 0.8717,
+   "show": "band",
+   "band": "Likely",
+   "livestock": {
+    "light": "amber",
+    "source": "estimate",
+    "why": "Strong enough wind that CalMac may restrict livestock and timber."
+   },
+   "missing_from_feed": false
+  },
+  {
+   "key": "301|Troon|2026-12-31T18:10:00+00:00",
+   "route": "301",
+   "date": "2026-12-31",
+   "depart": "18:10",
+   "from": "Troon",
+   "to": "Brodick",
+   "vessel": "ALFRED",
+   "departed": false,
+   "calmac": null,
+   "lead_day": 5,
+   "lead_hours": 126.2,
+   "p_weather": 0.0973,
+   "p_non_weather": 0.0167,
+   "p_runs": 0.8876,
+   "show": "band",
+   "band": "Likely",
+   "livestock": {
+    "light": "green",
+    "source": "estimate",
+    "why": "No sign of restrictions in the forecast."
+   },
+   "missing_from_feed": false
   }
  ],
  "sanity": {
   "status": "fail",
   "messages": [
-   "CalMac's timetable feed is returning no sailings (Ardrossan to Brodick); showing the last known timetable."
+   "No sailings to come for Ardrossan to Brodick in the next three days.",
+   "CalMac's feed dropped 49 Ardrossan to Brodick sailings at once at 00:08 27 Dec; not treated as cancellations unless notices say so."
   ]
  }
 }
