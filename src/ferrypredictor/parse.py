@@ -12,6 +12,11 @@ Event types: cancelled, diverted, at_risk, at_risk_diversion, reinstated, review
   diversion_timetables() also returns the raw lists, which the labeller pairs with the whole day.
 - List lines may put a dash between port and time ("**Depart** Brodick – 13:20").
 
+- "all Ardrossan-Brodick sailings are cancelled" cancels every sailing on the route for the dates in the
+  title ("Wednesday 23 December - Saturday 2 January", "Until Saturday 2 January"), or for its own dated
+  section. "for the remainder of the day" only reaches sailings due after the notice was issued. While such
+  a notice is live, run_parse re-reads it each run, as later days join the seven-day timetable.
+
 Sentences that name a sailing but match no rule, or name a sailing the timetable does not have,
 go to data/unparsed/ for review. They are never guessed.
 
@@ -34,7 +39,7 @@ from .collect import NOTICE_SCHEMA, SAILING_SCHEMA, sailing_key
 from .health import update_health
 from .storage import append_rows, load_state, read_dataset, save_state
 
-PARSER_VERSION = 2  # 2: list lines may have a dash between port and time (25 Nov 2026)
+PARSER_VERSION = 3  # 2: list lines may have a dash between port and time (25 Nov 2026); 3: whole-route cancellations (28 Dec 2026)
 UK = ZoneInfo("Europe/London")
 NEAREST_MINUTES = 30
 # Where each route's mainland sailings go when diverted, and the port they replace.
@@ -112,6 +117,12 @@ AT_RISK_RE = re.compile(
     r"|\bdisruption or cancellation\b|\bat short notice\b|\bmay be (?:disrupted|cancelled)\b",
     re.I,
 )
+# "all sailings are cancelled", "all Ardrossan–Brodick sailings are cancelled"; not "all sailings following the 10:15 ..."
+BLANKET_RE = re.compile(
+    rf"\ball\s+(further\s+|remaining\s+)?(?:{PORT}\s*(?:[-\u2013\u2014]|to)\s*{PORT}\s+)?(?:sailings|services)\s+"
+    r"(?:are|have been|will be)\s+(?:now\s+)?cancelled\b", re.I
+)
+REMAINDER_RE = re.compile(r"\b(?:remainder|rest) of (?:the day|today)\b", re.I)
 SERVICE_RE = re.compile(r"\bservices?\b", re.I)
 
 
@@ -208,6 +219,18 @@ def title_date(title: str, ref: date) -> date | None:
     return _date_from(m, ref, hint)
 
 
+def title_range(title: str, ref: date) -> tuple[date, date] | None:
+    """First and last day a title covers. 'Until Saturday 2 January' runs from the day the notice was issued."""
+    first = title_date(title, ref)
+    if first is None:
+        return None
+    found = list(DATE_RE.finditer(title))
+    last = (_date_from(found[-1], ref) if len(found) > 1 else first) or first
+    if re.match(r"\s*until\b", title, re.I):
+        first = min(ref, last)
+    return (first, last) if first <= last else (first, first)
+
+
 def header_date(line: str, ref: date) -> date | None:
     """A line that is only a date, e.g. '**Tuesday 24 November**'."""
     text = _plain(line).rstrip(":")
@@ -254,6 +277,7 @@ class _Notice:
         self.events: list[dict] = []
         self.unparsed: list[dict] = []
         self.seen: set[tuple] = set()
+        self.title_days: tuple[date, date] | None = None  # set until a dated section starts
         self.by_slot: dict[tuple, list[Sailing]] = defaultdict(list)
         self.by_day: dict[tuple, list[Sailing]] = defaultdict(list)
         for s in timetable:
@@ -354,6 +378,22 @@ class _Notice:
         else:
             self.flag(sentence, f"no single sailing {local} from {origin} on {day}", day)
 
+    def blanket(self, m: re.Match, text: str, section: date) -> None:
+        """Every sailing on the route is cancelled, for the title's dates or this dated section."""
+        ports = {p.title() for p in (m.group(2), m.group(3)) if p}
+        first, last = self.title_days or (section, section)
+        stamp = self.n.get("updated_at") or self.n.get("first_seen_at") or self.parsed_at
+        later_only = bool(m.group(1) or REMAINDER_RE.search(text))
+        for (route, day), sailings in sorted(self.by_day.items()):
+            if route != self.route or not first <= day <= last:
+                continue
+            for s in sailings:
+                if ports and ports != {s.origin, s.destination}:
+                    continue
+                if later_only and datetime.fromisoformat(s.key.split("|")[2]) < stamp:
+                    continue
+                self.event("cancelled", text, s, match="route")
+
     # --- parsing ------------------------------------------------------------------------------
     def sentence(self, text: str, section: date | None) -> None:
         if section is None:
@@ -386,11 +426,14 @@ class _Notice:
         elif kind in ("at_risk", "at_risk_diversion") and SERVICE_RE.search(text_rest):
             for s in self.day_sailings(section):
                 self.event(kind, text, s, match="day", confidence=0.9)
+        elif kind == "cancelled" and (whole := BLANKET_RE.search(text_rest)):
+            self.blanket(whole, text, section)
         elif kind in ("cancelled", "diverted", "reinstated"):
             self.flag(text, f"{kind} with no sailing named", section)
 
     def parse(self) -> None:
         section = title_date(self.n.get("title") or "", self.ref)
+        self.title_days = title_range(self.n.get("title") or "", self.ref)
         lines = [ln.strip() for ln in (self.n.get("detail") or "").replace("\r", "").split("\n")]
         list_kind, last_depart = None, None
         for line in lines:
@@ -398,7 +441,7 @@ class _Notice:
                 continue
             new_section = header_date(line, self.ref)
             if new_section:
-                section, list_kind = new_section, None
+                section, list_kind, self.title_days = new_section, None, None
                 continue
             text = _plain(line)
             depart = LIST_DEPART_RE.match(text)
@@ -472,6 +515,17 @@ def notice_version(n: dict) -> str:
     return f"{n['notice_id']}|{stamp.isoformat() if stamp else ''}"
 
 
+def _live_blankets(notices: list[dict], now: datetime) -> list[dict]:
+    """The current version of each live SAILING notice that cancels a whole route."""
+    latest: dict[str, dict] = {}
+    for n in notices:
+        if n.get("notice_type") == "SAILING" and n.get("updated_at") and (
+                n["notice_id"] not in latest or n["updated_at"] > latest[n["notice_id"]]["updated_at"]):
+            latest[n["notice_id"]] = n
+    return [n for n in latest.values() if n.get("is_active") and (n.get("end_at") is None or n["end_at"] > now)
+            and BLANKET_RE.search(_plain(n.get("detail") or ""))]
+
+
 def run_parse(now: datetime, data_dir: Path, site_dir: Path) -> dict:
     data_dir, site_dir = Path(data_dir), Path(site_dir)
     notices = read_dataset(data_dir / "notices", NOTICE_SCHEMA).to_pylist()
@@ -488,6 +542,15 @@ def run_parse(now: datetime, data_dir: Path, site_dir: Path) -> dict:
         events += e
         unparsed += u
         done.add(notice_version(n))
+
+    # A whole-route cancellation also covers days that joined the timetable after it was first read.
+    again = [n for n in _live_blankets(notices, now) if n not in todo]
+    if again:
+        ident = lambda e: (e["notice_id"], e["notice_updated_at"], e["event_type"], e["sailing_key"])
+        have = {ident(e) for e in read_dataset(data_dir / "events", EVENT_SCHEMA).to_pylist()
+                if e["parser_version"] == PARSER_VERSION}
+        for n in again:
+            events += [e for e in parse_notice(n, timetable, now)[0] if e["match"] == "route" and ident(e) not in have]
 
     append_rows(data_dir / "events", events, EVENT_SCHEMA, now)
     append_rows(data_dir / "unparsed", unparsed, UNPARSED_SCHEMA, now)

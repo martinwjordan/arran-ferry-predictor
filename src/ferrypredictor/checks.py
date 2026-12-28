@@ -7,8 +7,9 @@ CalMac had cancelled one sailing (Friday's 07:00 from Ardrossan). Three layers s
 
 1. Corroboration. A sailing dropping out of CalMac's timetable feed is a cancellation only if CalMac's
    notices back it up: the parser has a cancelled, diverted or at-risk event for that sailing. Removals that
-   come in a mass batch (12 or more sailings, or 3 or more days, on one route in one poll) are never
-   confirmed, notice or not: CalMac cancels sailings, it doesn't empty days in bulk without a timetable
+   come in a mass batch (12 or more sailings, or 3 or more days, on one route in one poll) are not
+   confirmed unless a notice cancels the sailing outright (28 December 2026: Caledonian Isles off until
+   2 January, route dropped from the feed). A warning alone is not enough: CalMac cancels sailings, it doesn't empty days in bulk without a timetable
    change. An unconfirmed removal is shown as "missing from CalMac's feed", keeps its forecast chance,
    and is neither trained on nor scored. (The collector itself treats an empty route as a feed gap.)
 
@@ -64,10 +65,13 @@ def mass_batches(timetable: list[Sailing]) -> dict[tuple[str, datetime], int]:
 
 
 def confirm_removals(timetable: list[Sailing], events: list[dict]) -> list[Sailing]:
-    """Set removal_confirmed on each removed sailing: backed by a notice, and not part of a mass batch."""
-    backed = {e["sailing_key"] for e in newest_events(events) if e.get("sailing_key") and e["event_type"] in CORROBORATING}
+    """Set removal_confirmed on each removed sailing: backed by a notice, and in a mass batch only if the notice cancels it."""
+    newest = newest_events(events)
+    backed = {e["sailing_key"] for e in newest if e.get("sailing_key") and e["event_type"] in CORROBORATING}
+    cancelled = {e["sailing_key"] for e in newest if e.get("sailing_key") and e["event_type"] == "cancelled"}
     mass = mass_batches(timetable)
-    return [replace(s, removal_confirmed=s.removed and s.key in backed and (s.route, s.removed_at) not in mass)
+    return [replace(s, removal_confirmed=s.removed and s.key in backed
+                    and ((s.route, s.removed_at) not in mass or s.key in cancelled))
             for s in timetable]
 
 
@@ -128,7 +132,7 @@ def _check(out: list, cid: str, status: str, message: str) -> None:
 
 def sanity(now: datetime, data_dir: Path, site_dir: Path) -> dict:
     from .collect import NOTICE_SCHEMA, SAILING_SCHEMA
-    from .site import active_versions
+    from .site import active_versions, current_events
     from .storage import read_dataset
 
     from .config import load_routes
@@ -139,27 +143,37 @@ def sanity(now: datetime, data_dir: Path, site_dir: Path) -> dict:
     name = {r.code: r.name.replace(" - ", " to ") for r in routes}
     health = {f.stem: json.loads(f.read_text()) for f in sorted((site_dir / "health").glob("*.json"))}
 
+    events = read_dataset(data_dir / "events", parse.EVENT_SCHEMA).to_pylist()
+    tt = timetable(read_dataset(data_dir / "sailings", SAILING_SCHEMA).to_pylist(), events)
+    live = active_versions(read_dataset(data_dir / "notices", NOTICE_SCHEMA).to_pylist(), now)
+    said = current_events(events, live)
+    # Routes CalMac has stood down: a live notice cancels every sailing we know of in the next three days.
+    # No sailings in the feed is then what we'd expect, not a fault.
+    soon_by_route = {r.code: [s for s in tt if s.route == r.code
+                              and now < datetime.fromisoformat(s.key.split("|")[2]) < now + timedelta(days=3)] for r in routes}
+    stood_down = {c for c, ss in soon_by_route.items() if ss and all("cancelled" in said.get(s.key, set()) for s in ss)}
+
     # Feed: the collector ran recently, and CalMac returned sailings for every route
     col = health.get("collect", {})
     last = _ts(col.get("last_success"))
     if last is None or now - last > COLLECT_STALE:
         _check(checks, "collect_fresh", "fail", f"CalMac hasn't been read since {last:%H:%M %d %b}." if last else "CalMac has never been read.")
     gaps = (col.get("details") or {}).get("sailings_feed_empty") or []
+    gaps = [g for g in gaps if g not in stood_down]
     if gaps:
         _check(checks, "feed_empty", "fail", f"CalMac's timetable feed is returning no sailings "
                f"({', '.join(name.get(g, g) for g in gaps)}); showing the last known timetable.")
 
     # Timetable: every route has sailings in the next three days, and no mass removals are recent
-    events = read_dataset(data_dir / "events", parse.EVENT_SCHEMA).to_pylist()
-    tt = timetable(read_dataset(data_dir / "sailings", SAILING_SCHEMA).to_pylist(), events)
     today = now.astimezone(UK).date()
     for r in routes:
-        alive = [s for s in tt if s.route == r.code and not s.removed
-                 and now < datetime.fromisoformat(s.key.split("|")[2]) < now + timedelta(days=3)]
-        if not alive:
+        alive = [s for s in soon_by_route[r.code] if not s.removed]
+        if not alive and r.code not in stood_down:
             _check(checks, f"timetable_{r.code}", "fail", f"No sailings to come for {name[r.code]} in the next three days.")
     recent_mass = {k: n for k, n in mass_batches(tt).items() if now - k[1] < timedelta(hours=48)}
     for (route, at), n in recent_mass.items():
+        if route in stood_down:
+            continue
         _check(checks, f"mass_removal_{route}", "warn", f"CalMac's feed dropped {n} {name.get(route, route)} sailings at once at "
                f"{at.astimezone(UK):%H:%M %d %b}; not treated as cancellations unless notices say so.")
 
@@ -191,7 +205,6 @@ def sanity(now: datetime, data_dir: Path, site_dir: Path) -> dict:
         _check(checks, "predict_fresh", "fail", "No chances have been worked out yet.")
 
     # Livestock and timber: every sentence that mentions them is understood
-    live = active_versions(read_dataset(data_dir / "notices", NOTICE_SCHEMA).to_pylist(), now)
     for n in live.values():
         for sentence in cargo._sentences(n.get("detail") or ""):
             if cargo.CARGO_RE.search(sentence) and cargo.classify(sentence) is None:
