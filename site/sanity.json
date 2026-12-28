@@ -1,17 +1,6 @@
 {
- "checked_at": "2026-12-28T16:27:42+00:00",
- "status": "fail",
- "checks": [
-  {
-   "id": "timetable_003",
-   "status": "fail",
-   "message": "No sailings to come for Ardrossan to Brodick in the next three days."
-  },
-  {
-   "id": "mass_removal_003",
-   "status": "warn",
-   "message": "CalMac's feed dropped 49 Ardrossan to Brodick sailings at once at 00:08 27 Dec; not treated as cancellations unless notices say so."
-  }
- ],
- "quarantine_open": true
+ "checked_at": "2026-12-28T16:44:15+00:00",
+ "status": "ok",
+ "checks": [],
+ "quarantine_open": false
 }

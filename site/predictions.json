@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:27:41+00:00",
+ "generated_at": "2026-12-28T16:44:13+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -16,67 +16,67 @@
      "date": "2026-12-28",
      "time": "18:00",
      "vessel": "CALEDONIAN ISLES",
-     "chance": 48,
+     "chance": 0,
      "show": "percent",
-     "band": "Uncertain",
-     "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-29",
      "time": "07:00",
      "vessel": "CALEDONIAN ISLES",
-     "chance": 56,
+     "chance": 0,
      "show": "percent",
-     "band": "Uncertain",
-     "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-29",
      "time": "09:45",
      "vessel": "CALEDONIAN ISLES",
-     "chance": 72,
+     "chance": 0,
      "show": "percent",
-     "band": "Uncertain",
-     "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-29",
      "time": "12:30",
      "vessel": "CALEDONIAN ISLES",
-     "chance": 73,
+     "chance": 0,
      "show": "percent",
-     "band": "Uncertain",
-     "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-29",
      "time": "15:20",
      "vessel": "CALEDONIAN ISLES",
-     "chance": 76,
+     "chance": 0,
      "show": "percent",
-     "band": "Likely",
-     "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-29",
      "time": "18:00",
      "vessel": "CALEDONIAN ISLES",
-     "chance": 72,
+     "chance": 0,
      "show": "percent",
-     "band": "Uncertain",
-     "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
     }
    ]
   },
@@ -87,69 +87,69 @@
    "sailings": [
     {
      "date": "2026-12-28",
-     "time": "16:40",
-     "vessel": "CALEDONIAN ISLES",
-     "chance": 61,
-     "show": "percent",
-     "band": "Uncertain",
-     "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
-    },
-    {
-     "date": "2026-12-28",
      "time": "19:20",
      "vessel": "CALEDONIAN ISLES",
-     "chance": 49,
+     "chance": 0,
      "show": "percent",
-     "band": "Uncertain",
-     "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-29",
      "time": "08:20",
      "vessel": "CALEDONIAN ISLES",
-     "chance": 70,
+     "chance": 0,
      "show": "percent",
-     "band": "Uncertain",
-     "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-29",
      "time": "11:05",
      "vessel": "CALEDONIAN ISLES",
-     "chance": 72,
+     "chance": 0,
      "show": "percent",
-     "band": "Uncertain",
-     "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-29",
      "time": "13:55",
      "vessel": "CALEDONIAN ISLES",
-     "chance": 73,
+     "chance": 0,
      "show": "percent",
-     "band": "Uncertain",
-     "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-29",
      "time": "16:40",
      "vessel": "CALEDONIAN ISLES",
-     "chance": 67,
+     "chance": 0,
      "show": "percent",
-     "band": "Uncertain",
-     "calmac": null,
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
+    },
+    {
+     "date": "2026-12-29",
+     "time": "19:20",
+     "vessel": "CALEDONIAN ISLES",
+     "chance": 0,
+     "show": "percent",
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
     }
    ]
   },
@@ -310,16 +310,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": true,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": null,
    "lead_hours": null,
    "p_weather": null,
    "p_non_weather": null,
-   "p_runs": null,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": null,
-   "livestock": null,
-   "missing_from_feed": true
+   "band": "Unlikely",
+   "livestock": {
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
+   },
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-28T08:20:00+00:00",
@@ -330,16 +334,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": true,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": null,
    "lead_hours": null,
    "p_weather": null,
    "p_non_weather": null,
-   "p_runs": null,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": null,
-   "livestock": null,
-   "missing_from_feed": true
+   "band": "Unlikely",
+   "livestock": {
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
+   },
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-28T09:45:00+00:00",
@@ -350,16 +358,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": true,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": null,
    "lead_hours": null,
    "p_weather": null,
    "p_non_weather": null,
-   "p_runs": null,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": null,
-   "livestock": null,
-   "missing_from_feed": true
+   "band": "Unlikely",
+   "livestock": {
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
+   },
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-28T11:05:00+00:00",
@@ -370,16 +382,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": true,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": null,
    "lead_hours": null,
    "p_weather": null,
    "p_non_weather": null,
-   "p_runs": null,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": null,
-   "livestock": null,
-   "missing_from_feed": true
+   "band": "Unlikely",
+   "livestock": {
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
+   },
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-28T12:30:00+00:00",
@@ -390,20 +406,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": true,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 6.5,
    "p_weather": 0.3726,
    "p_non_weather": 0.1279,
-   "p_runs": 0.5471,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-28T13:55:00+00:00",
@@ -414,20 +430,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": true,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 7.9,
    "p_weather": 0.3703,
    "p_non_weather": 0.1279,
-   "p_runs": 0.5492,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-28T15:20:00+00:00",
@@ -438,20 +454,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": true,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 9.3,
    "p_weather": 0.2438,
    "p_non_weather": 0.1279,
-   "p_runs": 0.6594,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-28T16:40:00+00:00",
@@ -461,21 +477,21 @@
    "from": "Brodick",
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
-   "departed": false,
-   "calmac": null,
+   "departed": true,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 10.7,
    "p_weather": 0.2961,
    "p_non_weather": 0.1279,
-   "p_runs": 0.6138,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-28T18:00:00+00:00",
@@ -486,20 +502,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 12.0,
    "p_weather": 0.4529,
    "p_non_weather": 0.1279,
-   "p_runs": 0.4771,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-28T19:20:00+00:00",
@@ -510,20 +526,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 13.3,
    "p_weather": 0.4401,
    "p_non_weather": 0.1279,
-   "p_runs": 0.4883,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-29T07:00:00+00:00",
@@ -534,20 +550,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 25.0,
    "p_weather": 0.3534,
    "p_non_weather": 0.1279,
-   "p_runs": 0.5639,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-29T08:20:00+00:00",
@@ -558,20 +574,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 26.3,
    "p_weather": 0.1961,
    "p_non_weather": 0.1279,
-   "p_runs": 0.7011,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-29T09:45:00+00:00",
@@ -582,20 +598,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 27.8,
    "p_weather": 0.1742,
    "p_non_weather": 0.1279,
-   "p_runs": 0.7202,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-29T11:05:00+00:00",
@@ -606,20 +622,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 29.1,
    "p_weather": 0.1784,
    "p_non_weather": 0.1279,
-   "p_runs": 0.7165,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-29T12:30:00+00:00",
@@ -630,20 +646,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 30.5,
    "p_weather": 0.1597,
    "p_non_weather": 0.1279,
-   "p_runs": 0.7328,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-29T13:55:00+00:00",
@@ -654,20 +670,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 31.9,
    "p_weather": 0.1582,
    "p_non_weather": 0.1279,
-   "p_runs": 0.7341,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-29T15:20:00+00:00",
@@ -678,20 +694,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 33.3,
    "p_weather": 0.1312,
    "p_non_weather": 0.1279,
-   "p_runs": 0.7577,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Likely",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "Strong enough wind that CalMac may restrict livestock and timber."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-29T16:40:00+00:00",
@@ -702,20 +718,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 34.7,
    "p_weather": 0.2318,
    "p_non_weather": 0.1279,
-   "p_runs": 0.6699,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-29T18:00:00+00:00",
@@ -726,20 +742,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 36.0,
    "p_weather": 0.176,
    "p_non_weather": 0.1279,
-   "p_runs": 0.7186,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-29T19:20:00+00:00",
@@ -750,20 +766,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 37.3,
    "p_weather": 0.1968,
    "p_non_weather": 0.1279,
-   "p_runs": 0.7005,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-30T07:00:00+00:00",
@@ -774,20 +790,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 2,
    "lead_hours": 49.0,
    "p_weather": 0.2293,
    "p_non_weather": 0.1279,
-   "p_runs": 0.6721,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-30T08:20:00+00:00",
@@ -798,20 +814,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 2,
    "lead_hours": 50.3,
    "p_weather": 0.3174,
    "p_non_weather": 0.1279,
-   "p_runs": 0.5953,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-30T09:45:00+00:00",
@@ -822,20 +838,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 2,
    "lead_hours": 51.8,
    "p_weather": 0.3313,
    "p_non_weather": 0.1279,
-   "p_runs": 0.5832,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-30T11:05:00+00:00",
@@ -846,20 +862,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 2,
    "lead_hours": 53.1,
    "p_weather": 0.3023,
    "p_non_weather": 0.1279,
-   "p_runs": 0.6085,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-30T12:30:00+00:00",
@@ -870,20 +886,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 2,
    "lead_hours": 54.5,
    "p_weather": 0.369,
    "p_non_weather": 0.1279,
-   "p_runs": 0.5503,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-30T13:55:00+00:00",
@@ -894,20 +910,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 2,
    "lead_hours": 55.9,
    "p_weather": 0.3247,
    "p_non_weather": 0.1279,
-   "p_runs": 0.5889,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-30T15:20:00+00:00",
@@ -918,20 +934,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 2,
    "lead_hours": 57.3,
    "p_weather": 0.443,
    "p_non_weather": 0.1279,
-   "p_runs": 0.4858,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-30T16:40:00+00:00",
@@ -942,20 +958,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 2,
    "lead_hours": 58.7,
    "p_weather": 0.4796,
    "p_non_weather": 0.1279,
-   "p_runs": 0.4538,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-30T18:00:00+00:00",
@@ -966,20 +982,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 2,
    "lead_hours": 60.0,
    "p_weather": 0.4845,
    "p_non_weather": 0.1279,
-   "p_runs": 0.4496,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-30T19:20:00+00:00",
@@ -990,20 +1006,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 2,
    "lead_hours": 61.3,
    "p_weather": 0.4337,
    "p_non_weather": 0.1279,
-   "p_runs": 0.4939,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-31T07:00:00+00:00",
@@ -1014,20 +1030,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 3,
    "lead_hours": 73.0,
    "p_weather": 0.3442,
    "p_non_weather": 0.1279,
-   "p_runs": 0.5719,
+   "p_runs": 0.0,
    "show": "band",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-31T08:20:00+00:00",
@@ -1038,20 +1054,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 3,
    "lead_hours": 74.3,
    "p_weather": 0.3387,
    "p_non_weather": 0.1279,
-   "p_runs": 0.5767,
+   "p_runs": 0.0,
    "show": "band",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-31T09:45:00+00:00",
@@ -1062,20 +1078,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 3,
    "lead_hours": 75.8,
    "p_weather": 0.3278,
    "p_non_weather": 0.1279,
-   "p_runs": 0.5862,
+   "p_runs": 0.0,
    "show": "band",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-31T11:05:00+00:00",
@@ -1086,20 +1102,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 3,
    "lead_hours": 77.1,
    "p_weather": 0.3559,
    "p_non_weather": 0.1279,
-   "p_runs": 0.5617,
+   "p_runs": 0.0,
    "show": "band",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-31T12:30:00+00:00",
@@ -1110,20 +1126,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 3,
    "lead_hours": 78.5,
    "p_weather": 0.3848,
    "p_non_weather": 0.1279,
-   "p_runs": 0.5365,
+   "p_runs": 0.0,
    "show": "band",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-31T13:55:00+00:00",
@@ -1134,20 +1150,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 3,
    "lead_hours": 79.9,
    "p_weather": 0.3526,
    "p_non_weather": 0.1279,
-   "p_runs": 0.5646,
+   "p_runs": 0.0,
    "show": "band",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-31T15:20:00+00:00",
@@ -1158,20 +1174,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 3,
    "lead_hours": 81.3,
    "p_weather": 0.3882,
    "p_non_weather": 0.1279,
-   "p_runs": 0.5335,
+   "p_runs": 0.0,
    "show": "band",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-31T16:40:00+00:00",
@@ -1182,20 +1198,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 3,
    "lead_hours": 82.7,
    "p_weather": 0.4297,
    "p_non_weather": 0.1279,
-   "p_runs": 0.4974,
+   "p_runs": 0.0,
    "show": "band",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Ardrossan|2026-12-31T18:00:00+00:00",
@@ -1206,20 +1222,20 @@
    "to": "Brodick",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 3,
    "lead_hours": 84.0,
    "p_weather": 0.3695,
    "p_non_weather": 0.1279,
-   "p_runs": 0.5498,
+   "p_runs": 0.0,
    "show": "band",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "003|Brodick|2026-12-31T19:20:00+00:00",
@@ -1230,20 +1246,20 @@
    "to": "Ardrossan",
    "vessel": "CALEDONIAN ISLES",
    "departed": false,
-   "calmac": null,
+   "calmac": "cancelled",
    "lead_day": 3,
    "lead_hours": 85.3,
    "p_weather": 0.3648,
    "p_non_weather": 0.1279,
-   "p_runs": 0.5539,
+   "p_runs": 0.0,
    "show": "band",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
-   "missing_from_feed": true
+   "missing_from_feed": false
   },
   {
    "key": "301|Brodick|2026-12-28T07:30:00+00:00",
@@ -1823,10 +1839,7 @@
   }
  ],
  "sanity": {
-  "status": "fail",
-  "messages": [
-   "No sailings to come for Ardrossan to Brodick in the next three days.",
-   "CalMac's feed dropped 49 Ardrossan to Brodick sailings at once at 00:08 27 Dec; not treated as cancellations unless notices say so."
-  ]
+  "status": "ok",
+  "messages": []
  }
 }
