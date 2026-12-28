@@ -1,230 +1,220 @@
 {
- "generated_at": "2026-12-28T16:47:50+00:00",
+ "generated_at": "2026-12-28T16:53:51+00:00",
  "labels_from": "2026-11-24",
  "labels_through": "2026-12-26",
  "labelled_sailings": 480,
- "scored_sailings": 419,
- "left_out_calmac_already_cancelled": 22,
+ "scored_sailings": 441,
+ "left_out_calmac_already_cancelled": 42,
  "by_lead": {
   "1": {
-   "sailings": 417,
-   "ran": 0.9209,
-   "mean_chance": 0.7841,
-   "brier": 0.0934,
-   "brier_assume_sails": 0.0791,
-   "brier_climatology": 0.0802,
-   "skill_vs_assume_sails": -0.18,
-   "skill_vs_climatology": -0.164,
-   "auc": 0.812
+   "sailings": 436,
+   "ran": 0.867,
+   "mean_chance": 0.7818,
+   "brier": 0.0796,
+   "brier_assume_sails": 0.133,
+   "brier_climatology": 0.1155,
+   "skill_vs_assume_sails": 0.402,
+   "skill_vs_climatology": 0.311,
+   "auc": 0.875
   },
   "2": {
-   "sailings": 399,
-   "ran": 0.9198,
-   "mean_chance": 0.8111,
-   "brier": 0.078,
-   "brier_assume_sails": 0.0802,
-   "brier_climatology": 0.0809,
-   "skill_vs_assume_sails": 0.027,
-   "skill_vs_climatology": 0.036,
-   "auc": 0.808
+   "sailings": 418,
+   "ran": 0.8636,
+   "mean_chance": 0.8054,
+   "brier": 0.0804,
+   "brier_assume_sails": 0.1364,
+   "brier_climatology": 0.1177,
+   "skill_vs_assume_sails": 0.41,
+   "skill_vs_climatology": 0.317,
+   "auc": 0.887
   },
   "3": {
-   "sailings": 391,
-   "ran": 0.913,
-   "mean_chance": 0.8065,
-   "brier": 0.0806,
-   "brier_assume_sails": 0.087,
-   "brier_climatology": 0.0852,
-   "skill_vs_assume_sails": 0.073,
-   "skill_vs_climatology": 0.054,
-   "auc": 0.78
+   "sailings": 407,
+   "ran": 0.8501,
+   "mean_chance": 0.7983,
+   "brier": 0.0881,
+   "brier_assume_sails": 0.1499,
+   "brier_climatology": 0.1265,
+   "skill_vs_assume_sails": 0.412,
+   "skill_vs_climatology": 0.304,
+   "auc": 0.871
   },
   "4": {
-   "sailings": 377,
-   "ran": 0.9098,
-   "mean_chance": 0.826,
-   "brier": 0.0806,
-   "brier_assume_sails": 0.0902,
-   "brier_climatology": 0.0872,
-   "skill_vs_assume_sails": 0.106,
-   "skill_vs_climatology": 0.076,
-   "auc": 0.737
+   "sailings": 392,
+   "ran": 0.8469,
+   "mean_chance": 0.8231,
+   "brier": 0.1058,
+   "brier_assume_sails": 0.1531,
+   "brier_climatology": 0.1287,
+   "skill_vs_assume_sails": 0.309,
+   "skill_vs_climatology": 0.177,
+   "auc": 0.833
   },
   "5": {
-   "sailings": 67,
-   "ran": 0.8806,
-   "mean_chance": 0.8149,
-   "brier": 0.0959,
-   "brier_assume_sails": 0.1194,
-   "brier_climatology": 0.1052,
-   "skill_vs_assume_sails": 0.197,
-   "skill_vs_climatology": 0.088,
-   "auc": 0.699
+   "sailings": 69,
+   "ran": 0.8261,
+   "mean_chance": 0.8144,
+   "brier": 0.1189,
+   "brier_assume_sails": 0.1739,
+   "brier_climatology": 0.1416,
+   "skill_vs_assume_sails": 0.316,
+   "skill_vs_climatology": 0.16,
+   "auc": 0.791
   }
  },
  "bands": {
   "Likely": {
-   "sailings": 1369,
-   "ran": 0.958,
+   "sailings": 1389,
+   "ran": 0.948,
    "mean_chance": 0.868
   },
   "Uncertain": {
-   "sailings": 207,
-   "ran": 0.734,
-   "mean_chance": 0.604
+   "sailings": 263,
+   "ran": 0.506,
+   "mean_chance": 0.603
   },
   "Unlikely": {
-   "sailings": 75,
-   "ran": 0.613,
-   "mean_chance": 0.247
+   "sailings": 70,
+   "ran": 0.343,
+   "mean_chance": 0.246
   }
  },
  "confident_only": {
   "by_lead": {
    "1": {
-    "sailings": 335,
-    "ran": 0.9284,
-    "mean_chance": 0.8106,
-    "brier": 0.0768,
-    "brier_assume_sails": 0.0716,
-    "brier_climatology": 0.0753,
-    "skill_vs_assume_sails": -0.072,
-    "skill_vs_climatology": -0.019,
-    "auc": 0.844
+    "sailings": 367,
+    "ran": 0.8556,
+    "mean_chance": 0.7824,
+    "brier": 0.077,
+    "brier_assume_sails": 0.1444,
+    "brier_climatology": 0.1227,
+    "skill_vs_assume_sails": 0.467,
+    "skill_vs_climatology": 0.373,
+    "auc": 0.902
    },
    "2": {
-    "sailings": 318,
-    "ran": 0.9277,
-    "mean_chance": 0.8276,
-    "brier": 0.0702,
-    "brier_assume_sails": 0.0723,
-    "brier_climatology": 0.0758,
-    "skill_vs_assume_sails": 0.03,
-    "skill_vs_climatology": 0.074,
-    "auc": 0.827
+    "sailings": 350,
+    "ran": 0.8514,
+    "mean_chance": 0.8045,
+    "brier": 0.0816,
+    "brier_assume_sails": 0.1486,
+    "brier_climatology": 0.1254,
+    "skill_vs_assume_sails": 0.451,
+    "skill_vs_climatology": 0.349,
+    "auc": 0.908
    },
    "3": {
-    "sailings": 320,
-    "ran": 0.9219,
-    "mean_chance": 0.8226,
-    "brier": 0.07,
-    "brier_assume_sails": 0.0781,
-    "brier_climatology": 0.0794,
-    "skill_vs_assume_sails": 0.104,
-    "skill_vs_climatology": 0.118,
-    "auc": 0.799
+    "sailings": 350,
+    "ran": 0.84,
+    "mean_chance": 0.7971,
+    "brier": 0.0878,
+    "brier_assume_sails": 0.16,
+    "brier_climatology": 0.1328,
+    "skill_vs_assume_sails": 0.451,
+    "skill_vs_climatology": 0.339,
+    "auc": 0.894
    },
    "4": {
-    "sailings": 311,
-    "ran": 0.9196,
-    "mean_chance": 0.8368,
-    "brier": 0.0717,
-    "brier_assume_sails": 0.0804,
-    "brier_climatology": 0.0805,
-    "skill_vs_assume_sails": 0.108,
-    "skill_vs_climatology": 0.109,
-    "auc": 0.756
+    "sailings": 340,
+    "ran": 0.8382,
+    "mean_chance": 0.8244,
+    "brier": 0.107,
+    "brier_assume_sails": 0.1618,
+    "brier_climatology": 0.1338,
+    "skill_vs_assume_sails": 0.339,
+    "skill_vs_climatology": 0.2,
+    "auc": 0.863
    },
    "5": {
-    "sailings": 51,
-    "ran": 0.9216,
-    "mean_chance": 0.8239,
-    "brier": 0.0708,
-    "brier_assume_sails": 0.0784,
-    "brier_climatology": 0.0769,
-    "skill_vs_assume_sails": 0.097,
-    "skill_vs_climatology": 0.079,
-    "auc": 0.809
+    "sailings": 57,
+    "ran": 0.8246,
+    "mean_chance": 0.81,
+    "brier": 0.1095,
+    "brier_assume_sails": 0.1754,
+    "brier_climatology": 0.1403,
+    "skill_vs_assume_sails": 0.376,
+    "skill_vs_climatology": 0.219,
+    "auc": 0.904
    }
   },
   "bands": {
    "Likely": {
-    "sailings": 1160,
-    "ran": 0.964,
+    "sailings": 1181,
+    "ran": 0.952,
     "mean_chance": 0.871
    },
    "Uncertain": {
-    "sailings": 128,
-    "ran": 0.68,
-    "mean_chance": 0.603
+    "sailings": 221,
+    "ran": 0.425,
+    "mean_chance": 0.593
    },
    "Unlikely": {
-    "sailings": 47,
-    "ran": 0.617,
-    "mean_chance": 0.266
+    "sailings": 62,
+    "ran": 0.323,
+    "mean_chance": 0.242
    }
   }
  },
  "misses": [
   {
-   "date": "2026-12-23",
-   "route": "301",
-   "depart": "18:10",
-   "vessel": "ALFRED",
-   "lead_day": 1,
-   "chance": 0.213,
-   "label": "operated",
-   "confidence": "timetable"
+   "date": "2026-12-24",
+   "route": "003",
+   "depart": "11:05",
+   "vessel": "CALEDONIAN ISLES",
+   "lead_day": 4,
+   "chance": 0.779,
+   "label": "cancelled_unknown",
+   "confidence": "notice"
   },
   {
-   "date": "2026-12-23",
-   "route": "301",
-   "depart": "16:00",
-   "vessel": "ALFRED",
+   "date": "2026-12-24",
+   "route": "003",
+   "depart": "09:45",
+   "vessel": "CALEDONIAN ISLES",
    "lead_day": 1,
-   "chance": 0.034,
-   "label": "operated",
-   "confidence": "timetable"
+   "chance": 0.775,
+   "label": "cancelled_unknown",
+   "confidence": "notice"
+  },
+  {
+   "date": "2026-12-24",
+   "route": "003",
+   "depart": "08:20",
+   "vessel": "CALEDONIAN ISLES",
+   "lead_day": 1,
+   "chance": 0.787,
+   "label": "cancelled_unknown",
+   "confidence": "notice"
+  },
+  {
+   "date": "2026-12-24",
+   "route": "003",
+   "depart": "07:00",
+   "vessel": "CALEDONIAN ISLES",
+   "lead_day": 1,
+   "chance": 0.799,
+   "label": "cancelled_unknown",
+   "confidence": "notice"
   },
   {
    "date": "2026-12-23",
    "route": "301",
    "depart": "14:10",
    "vessel": "ALFRED",
-   "lead_day": 1,
-   "chance": 0.012,
-   "label": "operated",
-   "confidence": "timetable"
-  },
-  {
-   "date": "2026-12-23",
-   "route": "003",
-   "depart": "13:55",
-   "vessel": "CALEDONIAN ISLES",
-   "lead_day": 1,
-   "chance": 0.029,
-   "label": "operated",
-   "confidence": "at_risk"
-  },
-  {
-   "date": "2026-12-23",
-   "route": "003",
-   "depart": "12:30",
-   "vessel": "CALEDONIAN ISLES",
-   "lead_day": 1,
-   "chance": 0.038,
-   "label": "operated",
-   "confidence": "at_risk"
+   "lead_day": 4,
+   "chance": 0.764,
+   "label": "cancelled_weather",
+   "confidence": "notice"
   },
   {
    "date": "2026-12-23",
    "route": "301",
    "depart": "12:05",
    "vessel": "ALFRED",
-   "lead_day": 1,
-   "chance": 0.027,
-   "label": "operated",
-   "confidence": "timetable"
-  },
-  {
-   "date": "2026-12-23",
-   "route": "003",
-   "depart": "11:05",
-   "vessel": "CALEDONIAN ISLES",
-   "lead_day": 1,
-   "chance": 0.045,
-   "label": "operated",
-   "confidence": "at_risk"
+   "lead_day": 4,
+   "chance": 0.778,
+   "label": "cancelled_weather",
+   "confidence": "notice"
   },
   {
    "date": "2026-12-23",
@@ -241,20 +231,20 @@
    "route": "003",
    "depart": "09:45",
    "vessel": "CALEDONIAN ISLES",
-   "lead_day": 1,
-   "chance": 0.046,
-   "label": "operated",
-   "confidence": "at_risk"
+   "lead_day": 4,
+   "chance": 0.758,
+   "label": "cancelled_unknown",
+   "confidence": "notice"
   },
   {
    "date": "2026-12-23",
    "route": "003",
    "depart": "08:20",
    "vessel": "CALEDONIAN ISLES",
-   "lead_day": 1,
-   "chance": 0.283,
-   "label": "operated",
-   "confidence": "at_risk"
+   "lead_day": 4,
+   "chance": 0.765,
+   "label": "cancelled_unknown",
+   "confidence": "notice"
   },
   {
    "date": "2026-12-23",
@@ -263,7 +253,7 @@
    "vessel": "CALEDONIAN ISLES",
    "lead_day": 4,
    "chance": 0.759,
-   "label": "cancelled_weather",
+   "label": "cancelled_unknown",
    "confidence": "notice"
   },
   {
@@ -301,10 +291,20 @@
    "route": "003",
    "depart": "18:00",
    "vessel": "CALEDONIAN ISLES",
+   "lead_day": 5,
+   "chance": 0.763,
+   "label": "cancelled_weather",
+   "confidence": "notice"
+  },
+  {
+   "date": "2026-12-17",
+   "route": "003",
+   "depart": "15:20",
+   "vessel": "CALEDONIAN ISLES",
    "lead_day": 1,
-   "chance": 0.088,
+   "chance": 0.15,
    "label": "operated",
-   "confidence": "at_risk"
+   "confidence": "timetable"
   }
  ]
 }
