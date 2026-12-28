@@ -115,14 +115,10 @@ def main(argv: list[str] | None = None) -> int:
     env = {k: os.environ[k] for k in REQUIRED[args.job]}
     now = datetime.now(timezone.utc)
     if args.job == "gate":  # after the commit: decide whether to open or close the data-problem issue
-        from .checks import gate
-
-        from .checks import QUARANTINE_STATE, UK, _ts
-        from .storage import load_state
+        from .checks import UK, failing_since, gate
 
         decision = gate(SITE_DIR, DATA_DIR, now)
-        windows = load_state(DATA_DIR / "state" / QUARANTINE_STATE, [])
-        start = _ts(windows[-1]["start"]) if windows and windows[-1].get("end") is None else now
+        start = failing_since(SITE_DIR) or now
         lines = [f"decision={decision}", f"since={start.astimezone(UK):%H:%M %-d %b}"]
         print("\n".join(lines))
         if out := os.environ.get("GITHUB_OUTPUT"):

@@ -29,7 +29,7 @@ print("\n".join("- " + c["message"] for c in out["checks"] if c["status"] == "fa
 
 ${problems}
 
-The phone page shows the red \"Data problem\" banner and the Home Assistant alert is on. Affected sailings are quarantined from training and scoring. Collect keeps running every 20 minutes; this issue closes itself when the checks pass again.
+The phone page shows the red \"Data problem\" banner and the Home Assistant alert is on. If the data itself is at fault, the affected routes are left out of training and scoring. Collect keeps running every 20 minutes; this issue closes itself when the checks pass again.
 
 First reported by ${run_url}"
     ;;

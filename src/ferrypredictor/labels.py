@@ -34,6 +34,9 @@ Sailings CalMac added to the timetable less than 24 hours before departure (reli
 sailings, such as Caledonian Isles running from Troon) are labelled but marked additional_unscheduled,
 as in the FOI labels: not trained on or scored.
 
+Labels heal themselves: when the notice parser improves, or a quarantine window opens and closes, every
+settled day is labelled again from the logs, and the newest labels win.
+
 A day settles at the end of the following UK day, because notices often mention the previous
 evening's sailings the next morning. Each settled day is written once to data/labels_live/ in the
 same shape as the FOI labels (plus labeller_version, confidence and labelled_at), so training can
@@ -51,11 +54,12 @@ from .collect import NOTICE_SCHEMA, ROUTE_STATUS_SCHEMA, SAILING_SCHEMA, sailing
 from .foi import LABEL_SCHEMA
 from .health import update_health
 from . import checks
-from .parse import DIVERSION, EVENT_SCHEMA, UK, Sailing, build_timetable, diversion_timetables
+from .parse import DIVERSION, EVENT_SCHEMA, PARSER_VERSION, UK, Sailing, build_timetable, diversion_timetables
 from .predict import _route_overrides, operating_vessels
 from .storage import append_rows, load_state, read_dataset, save_state
 
-LABELLER_VERSION = 3  # 2: diversion-day pairing (25 Nov 2026); 3: removals need a notice, quarantine (26 Nov 2026)
+LABELLER_VERSION = 4  # 2: diversion-day pairing (25 Nov 2026); 3: removals need a notice, quarantine (26 Nov 2026);
+# 4: quarantine by route, notice-confirmed outcomes count, unread "all cancelled" days left out (28 Dec 2026)
 SOURCE = "live"
 PLANNED_AHEAD = timedelta(hours=72)
 DEFINITIVE = ("cancelled", "diverted", "reinstated")
@@ -72,7 +76,7 @@ LIVE_LABEL_SCHEMA = pa.schema(
 ADDED_LATE = timedelta(hours=24)
 RAN = ("operated", "diverted")
 NOT_SCORED = ("planned_timetable_change", "additional_unscheduled", "diversion_day_unresolved",
-              "removal_unconfirmed", "data_fault")  # left out of scoring
+              "removal_unconfirmed", "data_fault", "calmac_disagrees")  # left out of scoring
 CONFIDENT = ("notice", "timetable", "diversion_timetable")
 PAIR_WINDOW = 150  # minutes between a diversion departure and the scheduled sailing it replaces
 
@@ -318,18 +322,39 @@ def read_live_labels(data_dir: Path) -> list[dict]:
 
 
 def quarantine(rows: list[dict], timetable: list[Sailing], windows: list[dict]) -> None:
-    """Leave out of training and scoring any sailing due, or removed, while the data was known to be faulty."""
+    """Leave out of training and scoring any sailing due, or removed, while its route's data was known to be faulty,
+    unless CalMac's own notice says what happened to it."""
     removed_at = {s.key: s.removed_at for s in timetable if s.removed}
     for r in rows:
-        if checks.quarantined(r.get("departure_at"), windows) or checks.quarantined(removed_at.get(r["sailing_key"]), windows):
+        if r["confidence"] == "notice":
+            continue
+        route = r["route_code"]
+        if checks.quarantined(r.get("departure_at"), windows, route) or checks.quarantined(removed_at.get(r["sailing_key"]), windows, route):
             r["exclusion"], r["train"] = "data_fault", False
+
+
+def leave_out_disagreements(rows: list[dict], timetable: list[Sailing], notices: list[dict], status: list[dict], events: list[dict]) -> None:
+    """A sailing we'd call operated, though CalMac was reporting the whole route cancelled when it was due: we don't know."""
+    by_key = {s.key: s for s in timetable}
+    for r in rows:
+        if r["label"] == "operated" and r["confidence"] != "notice" and r["exclusion"] is None:
+            just_before = r["departure_at"] - timedelta(minutes=1)
+            if checks.holds(just_before, [by_key[r["sailing_key"]]], notices, status, events).get(r["sailing_key"]) == "all_cancelled":
+                r["exclusion"], r["train"] = "calmac_disagrees", False
+
+
+def _basis(data_dir: Path) -> dict:
+    """What past labels rest on besides the logs. When it changes, every settled day is labelled again."""
+    return {"parser_version": PARSER_VERSION,
+            "quarantine": [[str(w["start"]), str(w["end"]), w["routes"]] for w in checks.quarantine_windows(data_dir) if w["end"]]}
 
 
 def run_labels(now: datetime, data_dir: Path, site_dir: Path) -> dict:
     data_dir = Path(data_dir)
     state_path = data_dir / "state" / "labels_live.json"
     state = load_state(state_path, {"labeller_version": 0, "days": []})
-    relabel = state.get("labeller_version") != LABELLER_VERSION
+    basis = _basis(data_dir)
+    relabel = state.get("labeller_version") != LABELLER_VERSION or state.get("basis") != basis
     done = set() if relabel else set(state.get("days", []))
 
     sailing_rows = read_dataset(data_dir / "sailings", SAILING_SCHEMA).to_pylist()
@@ -360,8 +385,9 @@ def run_labels(now: datetime, data_dir: Path, site_dir: Path) -> dict:
             rows += build_labels(d, timetable, events, status, now, overrides, seen, log_start, notices)
             done.add(d.isoformat())
         quarantine(rows, timetable, checks.quarantine_windows(data_dir))
+        leave_out_disagreements(rows, timetable, notices, status, events)
         append_rows(data_dir / "labels_live", rows, LIVE_LABEL_SCHEMA, now)
-    save_state(state_path, {"labeller_version": LABELLER_VERSION, "days": sorted(done)})
+    save_state(state_path, {"labeller_version": LABELLER_VERSION, "days": sorted(done), "basis": basis})
 
     counts: dict[str, int] = {}
     for r in rows:

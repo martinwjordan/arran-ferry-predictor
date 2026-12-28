@@ -9,7 +9,8 @@ Lead day: hours from the forecast run to departure, in whole days, clipped to 1-
 model learned from starts at lead day 1, so same-day sailings use the day-1 model).
 
 CalMac first: a sailing CalMac has cancelled (or dropped from its timetable) shows a 0% chance of
-running whatever the forecast says. Diversions and warnings are shown alongside the model's figure.
+running whatever the forecast says. Where CalMac's sources disagree with the page, no chance is shown
+(checks.holds); the model's own figures are still archived for scoring. Diversions and warnings are shown alongside the model's figure.
 
 Display (design spec): today and the next two days as percentages; the two days after as bands:
 Likely (75% or more), Uncertain (40-74%), Unlikely (below 40%).
@@ -149,8 +150,11 @@ def build(now: datetime, data_dir: Path, bundle: Bundle) -> tuple[list[dict], di
     for r in sail_rows:
         if r.get("departure_at"):
             detail[r.get("sailing_key") or sailing_key(r["route_code"], r["origin"], r["departure_at"])] = r
-    vessels = operating_vessels(read_dataset(data_dir / "route_status", ROUTE_STATUS_SCHEMA).to_pylist(), _route_overrides())
-    live = active_versions(read_dataset(data_dir / "notices", NOTICE_SCHEMA).to_pylist(), now)
+    status_rows = read_dataset(data_dir / "route_status", ROUTE_STATUS_SCHEMA).to_pylist()
+    vessels = operating_vessels(status_rows, _route_overrides())
+    notices = read_dataset(data_dir / "notices", NOTICE_SCHEMA).to_pylist()
+    live = active_versions(notices, now)
+    held = checks.holds(now, timetable, notices, status_rows, all_events)  # CalMac disagrees: show no chance
     events = current_events(all_events, live)
     stock = cargo.restrictions(live, timetable)
     forecasts, runs = latest_runs(read_dataset(data_dir / "forecasts", FORECAST_SCHEMA).to_pandas())
@@ -192,7 +196,8 @@ def build(now: datetime, data_dir: Path, bundle: Bundle) -> tuple[list[dict], di
         dep = row["departure_at"]
         word = calmac_word(events.get(s.key, set()), s.removed and s.removal_confirmed)
         p = preds.get(s.key)
-        p_runs = 0.0 if word == "cancelled" else (p["p_runs"] if p else None)
+        hold = held.get(s.key) if word != "cancelled" else None
+        p_runs = 0.0 if word == "cancelled" else None if hold else (p["p_runs"] if p else None)
         offset = (s.date - today).days
         stock_light = cargo.light(stock.get(s.key), events.get(s.key, set()), word == "cancelled",
                                   p_runs, p["p_weather"] if p else None)
@@ -207,6 +212,7 @@ def build(now: datetime, data_dir: Path, bundle: Bundle) -> tuple[list[dict], di
             "show": "percent" if offset < PERCENT_DAYS else "band",
             "band": band(p_runs) if p_runs is not None else None,
             "livestock": stock_light,
+            "hold": hold,
             "missing_from_feed": s.removed and not s.removal_confirmed,
         })
     return out, meta
@@ -224,7 +230,7 @@ def next_by_direction(sailings: list[dict], n: int = NEXT_PER_DIRECTION) -> list
         out.append({"route": route, "from": origin, "to": dest, "sailings": [
             {"date": s["date"], "time": s["depart"], "vessel": s["vessel"],
              "chance": None if s["p_runs"] is None else round(s["p_runs"] * 100),
-             "show": s["show"], "band": s["band"], "calmac": s["calmac"],
+             "show": s["show"], "band": s["band"], "calmac": "check CalMac" if s.get("hold") else s["calmac"],
              "livestock": (s.get("livestock") or {}).get("light"),
              "livestock_source": (s.get("livestock") or {}).get("source")} for s in up]})
     return out

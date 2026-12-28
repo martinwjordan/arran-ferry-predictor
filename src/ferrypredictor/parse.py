@@ -39,7 +39,8 @@ from .collect import NOTICE_SCHEMA, SAILING_SCHEMA, sailing_key
 from .health import update_health
 from .storage import append_rows, load_state, read_dataset, save_state
 
-PARSER_VERSION = 3  # 2: list lines may have a dash between port and time (25 Nov 2026); 3: whole-route cancellations (28 Dec 2026)
+PARSER_VERSION = 4  # 2: list lines may have a dash between port and time (25 Nov 2026); 3: whole-route cancellations (28 Dec 2026);
+# 4: several times on one line of a cancellation list
 UK = ZoneInfo("Europe/London")
 NEAREST_MINUTES = 30
 # Where each route's mainland sailings go when diverted, and the port they replace.
@@ -97,6 +98,8 @@ AFTER_MENTION_DATE_RE = re.compile(
 )
 LIST_SEP = r"\s*[-\u2013\u2014:]?\s*"  # "Depart Troon 10:15", "Depart Troon - 10:15", "Depart Brodick – 13:20"
 LIST_DEPART_RE = re.compile(rf"^Depart\s+{PORT}{LIST_SEP}{TIME}$", re.I)
+LIST_TIMES_RE = re.compile(rf"^Depart\s+{PORT}{LIST_SEP}({TIME}(?:\s*(?:,|&|and|,\s*and)\s*{TIME})+)\.?$", re.I)  # "Depart Brodick - 16:40 and 19:20"
+UNREAD_LIST_LINE = "line in a cancellation list not understood"
 LIST_ARRIVE_RE = re.compile(rf"^Arrive\s+{PORT}{LIST_SEP}{TIME}$", re.I)
 DIVERSION_PORT_RE = re.compile(r"\b(?:via|from|to)\s+(Troon|Ardrossan)\b", re.I)
 REVIEW_RE = re.compile(rf"\breview\b.*?\b(?:at|around)\s+(?:approximately\s+|about\s+)?{TIME}", re.I)
@@ -450,6 +453,14 @@ class _Notice:
                 if depart:
                     last_depart = (depart.group(1).title(), _hhmm(depart.group(2), depart.group(3)))
                     self.apply_list_item(list_kind, *last_depart, None, section, text)
+                continue
+            if list_kind == "cancelled" and re.match(r"Depart\b", text, re.I) and section:
+                several = LIST_TIMES_RE.match(text)
+                if several:
+                    for h, m in re.findall(TIME, several.group(2)):
+                        self.apply_list_item("cancelled", several.group(1).title(), _hhmm(h, m), None, section, text)
+                else:
+                    self.flag(text, UNREAD_LIST_LINE, section)
                 continue
             if depart and section:  # a Depart line outside a recognised list
                 self.flag(text, "timetable line without a recognised heading", section)
