@@ -178,6 +178,8 @@ def build(now: datetime, data_dir: Path, site_dir: Path) -> dict:
     live = active_versions(notices, now)
     events = current_events(all_events, live)
     fc = latest_forecasts(read_dataset(data_dir / "forecasts", FORECAST_SCHEMA).to_pylist())
+    status_rows = read_dataset(data_dir / "route_status", ROUTE_STATUS_SCHEMA).to_pylist()
+    held = checks.holds(now, timetable, notices, status_rows, all_events)
     chances, model = load_predictions(site_dir, now)
     stock = cargo.restrictions(live, timetable)
 
@@ -190,9 +192,10 @@ def build(now: datetime, data_dir: Path, site_dir: Path) -> dict:
             row = sailing_rows.get(s.key, {})
             depart, arrive = row.get("departure_at"), row.get("arrival_at")
             kinds = sorted(events.get(s.key, set()), key=EVENT_ORDER.index)
-            chance = None if depart and depart < now else chances.get(s.key)
             removed = s.removed and s.removal_confirmed  # unconfirmed removals are not cancellations (checks.py)
             cancelled = "cancelled" in kinds or removed
+            hold = None if cancelled else held.get(s.key)
+            chance = None if hold or (depart and depart < now) else chances.get(s.key)
             livestock = None if depart and depart < now else cargo.light(
                 stock.get(s.key), kinds, cancelled, chance["p"] if chance else None, chance["p_weather"] if chance else None)
             sailings.append(
@@ -206,6 +209,7 @@ def build(now: datetime, data_dir: Path, site_dir: Path) -> dict:
                     "departed": bool(depart and depart < now),
                     "removed": removed,
                     "missing": s.removed and not s.removal_confirmed,
+                    "hold": hold,
                     "calmac": kinds,
                     "wind": wind_for(s.route, depart, arrive, fc) if depart else None,
                     "waves": waves_for(s.route, depart, arrive, fc) if depart else None,
@@ -224,7 +228,7 @@ def build(now: datetime, data_dir: Path, site_dir: Path) -> dict:
             pass
     return {
         "generated_at": now.isoformat(timespec="seconds"),
-        "routes": route_summaries(read_dataset(data_dir / "route_status", ROUTE_STATUS_SCHEMA).to_pylist(), live),
+        "routes": route_summaries(status_rows, live),
         "days": days,
         "model": model,
         "health": {k: {"last_success": v.get("last_success"), "error": v.get("error")} for k, v in health.items()},

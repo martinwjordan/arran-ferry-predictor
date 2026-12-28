@@ -32,7 +32,7 @@ jobs:
       - name: Check out the data branch
         # Forecasts: this month and last, so the latest run is there on the 1st too.
         run: >-
-          bash scripts/checkout_data_branch.sh store data/notices data/sailings data/events data/route_status data/predictions data/labels_live
+          bash scripts/checkout_data_branch.sh store data/notices data/sailings data/events data/unparsed data/route_status data/predictions data/labels_live
           "data/forecasts/$(date -u +%Y-%m)" "data/forecasts/$(date -u -d "$(date -u +%Y-%m-01) -1 day" +%Y-%m)"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

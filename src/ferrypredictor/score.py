@@ -4,7 +4,7 @@ For each labelled sailing and lead day (1 to 5), the chance from the latest fore
 day is scored against whether the sailing ran (operated or diverted). The model's own chance is used,
 (1 - weather risk) x (1 - technical/other risk), and predictions made after CalMac had already
 cancelled the sailing are left out: the page shows those as 0% whatever the model says, so they
-would flatter the score. Planned timetable changes and late-added relief sailings are not scored.
+would flatter the score. That goes by when CalMac's notice was issued, not when we managed to read it. Planned timetable changes and late-added relief sailings are not scored.
 
 Scores: Brier (lower is better) against two baselines, "assume it sails" (always 100%) and
 climatology (the model's own long-run cancellation rates for the route, with no forecast), plus
@@ -22,9 +22,10 @@ import numpy as np
 import pandas as pd
 
 from .bundle import Bundle
-from .checks import quarantine_windows, quarantined
+from .checks import newest_events, quarantine_windows, quarantined
 from .health import update_health
 from .labels import CONFIDENT, NOT_SCORED, RAN, read_live_labels
+from .parse import EVENT_SCHEMA
 from .predict import MODEL_PATH, PREDICTION_SCHEMA
 from .storage import read_dataset
 
@@ -62,6 +63,19 @@ def joined(predictions: pd.DataFrame, labels: pd.DataFrame, bundle: Bundle | Non
         df["p_clim"] = np.nan
     decided_keys = set(predictions.loc[predictions["calmac"] == "cancelled", "sailing_key"])
     return df, len(decided_keys & set(labels["sailing_key"]))
+
+
+def cancelled_since(events: list[dict], labels: pd.DataFrame) -> dict[str, datetime]:
+    """When CalMac first issued a notice cancelling each sailing that a notice confirms was cancelled."""
+    if labels.empty:
+        return {}
+    gone = set(labels.loc[labels["label"].str.startswith("cancelled") & (labels["confidence"] == "notice"), "sailing_key"])
+    out: dict[str, datetime] = {}
+    for e in newest_events(events):
+        k, t = e.get("sailing_key"), e.get("notice_updated_at")
+        if e["event_type"] == "cancelled" and k in gone and t and (k not in out or t < out[k]):
+            out[k] = t
+    return out
 
 
 def summary(df: pd.DataFrame) -> dict:
@@ -157,8 +171,12 @@ def run_score(now: datetime, data_dir: Path, site_dir: Path, model_path: Path = 
     predictions = read_dataset(data_dir / "predictions", PREDICTION_SCHEMA).to_pandas()
     windows = quarantine_windows(data_dir)  # predictions made while the data was faulty are not scored
     if windows and len(predictions):
-        bad = predictions["predicted_at"].map(lambda t: quarantined(t.to_pydatetime() if hasattr(t, "to_pydatetime") else t, windows) is not None)
-        predictions = predictions[~bad]
+        bad = [quarantined(t.to_pydatetime(), windows, r) is not None for t, r in zip(predictions["predicted_at"], predictions["route_code"])]
+        predictions = predictions[~np.array(bad)]
+    if len(predictions):
+        told = cancelled_since(read_dataset(data_dir / "events", EVENT_SCHEMA).to_pylist(), labels)
+        late = [k in told and t.to_pydatetime() >= told[k] for k, t in zip(predictions["sailing_key"], predictions["predicted_at"])]
+        predictions.loc[late, "calmac"] = "cancelled"
     try:
         bundle = Bundle.load(model_path)
     except (OSError, ValueError):

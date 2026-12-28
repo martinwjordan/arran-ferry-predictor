@@ -189,6 +189,7 @@
   function chance(s, cancelled) {
     if (s.departed) return el("div", { class: "chance" });
     if (cancelled) return el("div", { class: "chance" }, el("span", { class: "gone", text: "Cancelled" }));
+    if (s.hold) return el("div", { class: "chance" }, el("span", { class: "gone", text: "Check CalMac" }));
     const c = s.chance;
     if (!c) return el("div", { class: "chance" }, el("span", { class: "none", text: "No estimate yet" }));
     if (c.show === "percent") return el("div", { class: "chance" }, el("span", { class: `pct ${tone(c.p)}`, text: pc(c.p) }));
@@ -198,6 +199,8 @@
   function detail(s, cancelled) {
     const c = s.chance, lines = [];
     if (cancelled) lines.push("CalMac has cancelled this sailing.");
+    else if (s.hold === "all_cancelled") lines.push("CalMac reports all sailings cancelled on this route, but we couldn't confirm it for this one. Check CalMac before travelling.");
+    else if (s.hold) lines.push("CalMac has taken this sailing out of its timetable without a notice, so we aren't giving a chance. Check CalMac before travelling.");
     else if (c && c.show === "percent") {
       lines.push(`Weather: ${pc(c.p_weather)} chance of a weather cancellation, from the forecast wind and how this ferry has coped in similar forecasts.`);
       lines.push(`Technical, crew or other: ${pc(c.p_other)}, from how often this ferry was cancelled for those reasons in the six months to ${data.model ? longDate(data.model.data_through) : "the latest records"}.`);
