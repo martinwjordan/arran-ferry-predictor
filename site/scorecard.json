@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T23:47:44+00:00",
+ "generated_at": "2026-12-28T00:07:47+00:00",
  "labels_from": "2026-11-24",
- "labels_through": "2026-12-24",
- "labelled_sailings": 469,
+ "labels_through": "2026-12-26",
+ "labelled_sailings": 480,
  "scored_sailings": 419,
  "left_out_calmac_already_cancelled": 22,
  "by_lead": {
