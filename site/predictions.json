@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:27:46+00:00",
+ "generated_at": "2026-12-28T07:47:45+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -160,17 +160,6 @@
    "sailings": [
     {
      "date": "2026-12-28",
-     "time": "07:30",
-     "vessel": "ALFRED",
-     "chance": 55,
-     "show": "percent",
-     "band": "Uncertain",
-     "calmac": null,
-     "livestock": "red",
-     "livestock_source": "calmac"
-    },
-    {
-     "date": "2026-12-28",
      "time": "12:05",
      "vessel": "ALFRED",
      "chance": 62,
@@ -215,9 +204,20 @@
     },
     {
      "date": "2026-12-30",
+     "time": "07:30",
+     "vessel": "ALFRED",
+     "chance": 41,
+     "show": "percent",
+     "band": "Uncertain",
+     "calmac": null,
+     "livestock": "amber",
+     "livestock_source": "estimate"
+    },
+    {
+     "date": "2026-12-30",
      "time": "12:05",
      "vessel": "ALFRED",
-     "chance": 51,
+     "chance": 50,
      "show": "percent",
      "band": "Uncertain",
      "calmac": null,
@@ -1269,7 +1269,7 @@
    "from": "Brodick",
    "to": "Troon",
    "vessel": "ALFRED",
-   "departed": false,
+   "departed": true,
    "calmac": null,
    "lead_day": 1,
    "lead_hours": 7.5,
@@ -1526,6 +1526,30 @@
    "missing_from_feed": false
   },
   {
+   "key": "301|Brodick|2026-12-30T07:30:00+00:00",
+   "route": "301",
+   "date": "2026-12-30",
+   "depart": "07:30",
+   "from": "Brodick",
+   "to": "Troon",
+   "vessel": "ALFRED",
+   "departed": false,
+   "calmac": null,
+   "lead_day": 2,
+   "lead_hours": 55.5,
+   "p_weather": 0.583,
+   "p_non_weather": 0.0167,
+   "p_runs": 0.41,
+   "show": "percent",
+   "band": "Uncertain",
+   "livestock": {
+    "light": "amber",
+    "source": "estimate",
+    "why": "The sailing may not run, so restrictions are likely."
+   },
+   "missing_from_feed": false
+  },
+  {
    "key": "301|Troon|2026-12-30T10:15:00+00:00",
    "route": "301",
    "date": "2026-12-30",
@@ -1537,9 +1561,9 @@
    "calmac": null,
    "lead_day": 2,
    "lead_hours": 58.2,
-   "p_weather": 0.4437,
+   "p_weather": 0.456,
    "p_non_weather": 0.0167,
-   "p_runs": 0.547,
+   "p_runs": 0.5349,
    "show": "percent",
    "band": "Uncertain",
    "livestock": {
@@ -1561,9 +1585,9 @@
    "calmac": null,
    "lead_day": 2,
    "lead_hours": 60.1,
-   "p_weather": 0.4831,
+   "p_weather": 0.4955,
    "p_non_weather": 0.0167,
-   "p_runs": 0.5083,
+   "p_runs": 0.4961,
    "show": "percent",
    "band": "Uncertain",
    "livestock": {
@@ -1585,9 +1609,9 @@
    "calmac": null,
    "lead_day": 2,
    "lead_hours": 62.2,
-   "p_weather": 0.4078,
+   "p_weather": 0.4198,
    "p_non_weather": 0.0167,
-   "p_runs": 0.5823,
+   "p_runs": 0.5705,
    "show": "percent",
    "band": "Uncertain",
    "livestock": {
@@ -1609,9 +1633,9 @@
    "calmac": null,
    "lead_day": 2,
    "lead_hours": 64.0,
-   "p_weather": 0.3898,
+   "p_weather": 0.4017,
    "p_non_weather": 0.0167,
-   "p_runs": 0.6,
+   "p_runs": 0.5883,
    "show": "percent",
    "band": "Uncertain",
    "livestock": {
@@ -1633,9 +1657,9 @@
    "calmac": null,
    "lead_day": 2,
    "lead_hours": 66.2,
-   "p_weather": 0.186,
+   "p_weather": 0.1936,
    "p_non_weather": 0.0167,
-   "p_runs": 0.8004,
+   "p_runs": 0.7929,
    "show": "percent",
    "band": "Likely",
    "livestock": {
