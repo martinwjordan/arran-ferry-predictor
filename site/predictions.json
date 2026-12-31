@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T07:03:39+00:00",
+ "generated_at": "2026-12-31T07:07:39+00:00",
  "model_as_of": "2026-12-01",
  "data_through": "2026-11-30",
  "runs": {
@@ -162,12 +162,12 @@
      "date": "2026-12-31",
      "time": "07:30",
      "vessel": "ALFRED",
-     "chance": 72,
+     "chance": 0,
      "show": "percent",
-     "band": "Uncertain",
-     "calmac": "at_risk",
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-31",
@@ -176,7 +176,7 @@
      "chance": 70,
      "show": "percent",
      "band": "Uncertain",
-     "calmac": "at_risk",
+     "calmac": null,
      "livestock": "amber",
      "livestock_source": "estimate"
     },
@@ -187,7 +187,7 @@
      "chance": 84,
      "show": "percent",
      "band": "Likely",
-     "calmac": "at_risk",
+     "calmac": null,
      "livestock": "amber",
      "livestock_source": "estimate"
     },
@@ -235,12 +235,12 @@
      "date": "2026-12-31",
      "time": "10:15",
      "vessel": "ALFRED",
-     "chance": 61,
+     "chance": 0,
      "show": "percent",
-     "band": "Uncertain",
-     "calmac": "at_risk",
-     "livestock": "amber",
-     "livestock_source": "estimate"
+     "band": "Unlikely",
+     "calmac": "cancelled",
+     "livestock": "red",
+     "livestock_source": "calmac"
     },
     {
      "date": "2026-12-31",
@@ -249,7 +249,7 @@
      "chance": 88,
      "show": "percent",
      "band": "Likely",
-     "calmac": "at_risk",
+     "calmac": null,
      "livestock": "amber",
      "livestock_source": "estimate"
     },
@@ -260,7 +260,7 @@
      "chance": 87,
      "show": "percent",
      "band": "Likely",
-     "calmac": "at_risk",
+     "calmac": null,
      "livestock": "amber",
      "livestock_source": "estimate"
     },
@@ -1035,18 +1035,18 @@
    "to": "Troon",
    "vessel": "ALFRED",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 7.5,
    "p_weather": 0.2688,
    "p_non_weather": 0.0167,
-   "p_runs": 0.719,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
    "hold": null,
    "missing_from_feed": false
@@ -1060,18 +1060,18 @@
    "to": "Brodick",
    "vessel": "ALFRED",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": "cancelled",
    "lead_day": 1,
    "lead_hours": 10.2,
    "p_weather": 0.3814,
    "p_non_weather": 0.0167,
-   "p_runs": 0.6083,
+   "p_runs": 0.0,
    "show": "percent",
-   "band": "Uncertain",
+   "band": "Unlikely",
    "livestock": {
-    "light": "amber",
-    "source": "estimate",
-    "why": "The sailing may not run, so restrictions are likely."
+    "light": "red",
+    "source": "calmac",
+    "why": "CalMac has cancelled this sailing."
    },
    "hold": null,
    "missing_from_feed": false
@@ -1085,7 +1085,7 @@
    "to": "Troon",
    "vessel": "ALFRED",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 12.1,
    "p_weather": 0.2837,
@@ -1110,7 +1110,7 @@
    "to": "Brodick",
    "vessel": "ALFRED",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 14.2,
    "p_weather": 0.1053,
@@ -1135,7 +1135,7 @@
    "to": "Troon",
    "vessel": "ALFRED",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 16.0,
    "p_weather": 0.1477,
@@ -1160,7 +1160,7 @@
    "to": "Brodick",
    "vessel": "ALFRED",
    "departed": false,
-   "calmac": "at_risk",
+   "calmac": null,
    "lead_day": 1,
    "lead_hours": 18.2,
    "p_weather": 0.1199,
