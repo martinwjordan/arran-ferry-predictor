@@ -95,42 +95,6 @@
   "sailing_date": "2027-01-03",
   "status": "SCHEDULED"
  },
- "301|Brodick|2026-12-31T07:30:00+00:00": {
-  "arrival_at": "2026-12-31T08:50:00+00:00",
-  "calmac_id": 63884250,
-  "departure_at": "2026-12-31T07:30:00+00:00",
-  "destination": "Troon",
-  "origin": "Brodick",
-  "rescheduled_arrival_at": null,
-  "rescheduled_departure_at": null,
-  "route_code": "301",
-  "sailing_date": "2026-12-31",
-  "status": "SCHEDULED"
- },
- "301|Brodick|2026-12-31T12:05:00+00:00": {
-  "arrival_at": "2026-12-31T13:25:00+00:00",
-  "calmac_id": 63884242,
-  "departure_at": "2026-12-31T12:05:00+00:00",
-  "destination": "Troon",
-  "origin": "Brodick",
-  "rescheduled_arrival_at": null,
-  "rescheduled_departure_at": null,
-  "route_code": "301",
-  "sailing_date": "2026-12-31",
-  "status": "SCHEDULED"
- },
- "301|Brodick|2026-12-31T16:00:00+00:00": {
-  "arrival_at": "2026-12-31T17:20:00+00:00",
-  "calmac_id": 63884247,
-  "departure_at": "2026-12-31T16:00:00+00:00",
-  "destination": "Troon",
-  "origin": "Brodick",
-  "rescheduled_arrival_at": null,
-  "rescheduled_departure_at": null,
-  "route_code": "301",
-  "sailing_date": "2026-12-31",
-  "status": "SCHEDULED"
- },
  "301|Brodick|2027-01-02T07:30:00+00:00": {
   "arrival_at": "2027-01-02T08:50:00+00:00",
   "calmac_id": 63884246,
@@ -455,28 +419,76 @@
   "sailing_date": "2027-01-07",
   "status": "SCHEDULED"
  },
- "301|Troon|2026-12-31T14:10:00+00:00": {
-  "arrival_at": "2026-12-31T15:30:00+00:00",
-  "calmac_id": 63884243,
-  "departure_at": "2026-12-31T14:10:00+00:00",
-  "destination": "Brodick",
-  "origin": "Troon",
+ "301|Brodick|2027-01-08T07:30:00+00:00": {
+  "arrival_at": "2027-01-08T08:50:00+00:00",
+  "calmac_id": 63884641,
+  "departure_at": "2027-01-08T07:30:00+00:00",
+  "destination": "Troon",
+  "origin": "Brodick",
   "rescheduled_arrival_at": null,
   "rescheduled_departure_at": null,
   "route_code": "301",
-  "sailing_date": "2026-12-31",
+  "sailing_date": "2027-01-08",
   "status": "SCHEDULED"
  },
- "301|Troon|2026-12-31T18:10:00+00:00": {
-  "arrival_at": "2026-12-31T19:30:00+00:00",
-  "calmac_id": 63884244,
-  "departure_at": "2026-12-31T18:10:00+00:00",
-  "destination": "Brodick",
-  "origin": "Troon",
+ "301|Brodick|2027-01-08T09:10:00+00:00": {
+  "arrival_at": "2027-01-08T10:30:00+00:00",
+  "calmac_id": 63884665,
+  "departure_at": "2027-01-08T09:10:00+00:00",
+  "destination": "Troon",
+  "origin": "Brodick",
   "rescheduled_arrival_at": null,
   "rescheduled_departure_at": null,
   "route_code": "301",
-  "sailing_date": "2026-12-31",
+  "sailing_date": "2027-01-08",
+  "status": "SCHEDULED"
+ },
+ "301|Brodick|2027-01-08T12:05:00+00:00": {
+  "arrival_at": "2027-01-08T13:25:00+00:00",
+  "calmac_id": 63884643,
+  "departure_at": "2027-01-08T12:05:00+00:00",
+  "destination": "Troon",
+  "origin": "Brodick",
+  "rescheduled_arrival_at": null,
+  "rescheduled_departure_at": null,
+  "route_code": "301",
+  "sailing_date": "2027-01-08",
+  "status": "SCHEDULED"
+ },
+ "301|Brodick|2027-01-08T13:20:00+00:00": {
+  "arrival_at": "2027-01-08T14:40:00+00:00",
+  "calmac_id": 63884666,
+  "departure_at": "2027-01-08T13:20:00+00:00",
+  "destination": "Troon",
+  "origin": "Brodick",
+  "rescheduled_arrival_at": null,
+  "rescheduled_departure_at": null,
+  "route_code": "301",
+  "sailing_date": "2027-01-08",
+  "status": "SCHEDULED"
+ },
+ "301|Brodick|2027-01-08T16:00:00+00:00": {
+  "arrival_at": "2027-01-08T17:20:00+00:00",
+  "calmac_id": 63884671,
+  "departure_at": "2027-01-08T16:00:00+00:00",
+  "destination": "Troon",
+  "origin": "Brodick",
+  "rescheduled_arrival_at": null,
+  "rescheduled_departure_at": null,
+  "route_code": "301",
+  "sailing_date": "2027-01-08",
+  "status": "SCHEDULED"
+ },
+ "301|Brodick|2027-01-08T19:00:00+00:00": {
+  "arrival_at": "2027-01-08T20:20:00+00:00",
+  "calmac_id": 63884646,
+  "departure_at": "2027-01-08T19:00:00+00:00",
+  "destination": "Troon",
+  "origin": "Brodick",
+  "rescheduled_arrival_at": null,
+  "rescheduled_departure_at": null,
+  "route_code": "301",
+  "sailing_date": "2027-01-08",
   "status": "SCHEDULED"
  },
  "301|Troon|2027-01-02T10:15:00+00:00": {
@@ -777,6 +789,78 @@
   "rescheduled_departure_at": null,
   "route_code": "301",
   "sailing_date": "2027-01-07",
+  "status": "SCHEDULED"
+ },
+ "301|Troon|2027-01-08T07:00:00+00:00": {
+  "arrival_at": "2027-01-08T08:20:00+00:00",
+  "calmac_id": 63884640,
+  "departure_at": "2027-01-08T07:00:00+00:00",
+  "destination": "Brodick",
+  "origin": "Troon",
+  "rescheduled_arrival_at": null,
+  "rescheduled_departure_at": null,
+  "route_code": "301",
+  "sailing_date": "2027-01-08",
+  "status": "SCHEDULED"
+ },
+ "301|Troon|2027-01-08T10:15:00+00:00": {
+  "arrival_at": "2027-01-08T11:30:00+00:00",
+  "calmac_id": 63884664,
+  "departure_at": "2027-01-08T10:15:00+00:00",
+  "destination": "Brodick",
+  "origin": "Troon",
+  "rescheduled_arrival_at": null,
+  "rescheduled_departure_at": null,
+  "route_code": "301",
+  "sailing_date": "2027-01-08",
+  "status": "SCHEDULED"
+ },
+ "301|Troon|2027-01-08T11:30:00+00:00": {
+  "arrival_at": "2027-01-08T12:50:00+00:00",
+  "calmac_id": 63884642,
+  "departure_at": "2027-01-08T11:30:00+00:00",
+  "destination": "Brodick",
+  "origin": "Troon",
+  "rescheduled_arrival_at": null,
+  "rescheduled_departure_at": null,
+  "route_code": "301",
+  "sailing_date": "2027-01-08",
+  "status": "SCHEDULED"
+ },
+ "301|Troon|2027-01-08T14:10:00+00:00": {
+  "arrival_at": "2027-01-08T15:30:00+00:00",
+  "calmac_id": 63884668,
+  "departure_at": "2027-01-08T14:10:00+00:00",
+  "destination": "Brodick",
+  "origin": "Troon",
+  "rescheduled_arrival_at": null,
+  "rescheduled_departure_at": null,
+  "route_code": "301",
+  "sailing_date": "2027-01-08",
+  "status": "SCHEDULED"
+ },
+ "301|Troon|2027-01-08T16:00:00+00:00": {
+  "arrival_at": "2027-01-08T17:20:00+00:00",
+  "calmac_id": 63884645,
+  "departure_at": "2027-01-08T16:00:00+00:00",
+  "destination": "Brodick",
+  "origin": "Troon",
+  "rescheduled_arrival_at": null,
+  "rescheduled_departure_at": null,
+  "route_code": "301",
+  "sailing_date": "2027-01-08",
+  "status": "SCHEDULED"
+ },
+ "301|Troon|2027-01-08T18:10:00+00:00": {
+  "arrival_at": "2027-01-08T19:30:00+00:00",
+  "calmac_id": 63884650,
+  "departure_at": "2027-01-08T18:10:00+00:00",
+  "destination": "Brodick",
+  "origin": "Troon",
+  "rescheduled_arrival_at": null,
+  "rescheduled_departure_at": null,
+  "route_code": "301",
+  "sailing_date": "2027-01-08",
   "status": "SCHEDULED"
  }
 }
