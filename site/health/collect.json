@@ -2,10 +2,10 @@
  "details": {
   "notices": 0,
   "route_status": 0,
-  "sailings": 12,
+  "sailings": 0,
   "sailings_tracked": 72
  },
  "job": "collect",
- "last_success": "2027-01-01T00:07:43+00:00",
- "updated": "2027-01-01T00:07:43+00:00"
+ "last_success": "2027-01-01T00:27:48+00:00",
+ "updated": "2027-01-01T00:27:48+00:00"
 }
