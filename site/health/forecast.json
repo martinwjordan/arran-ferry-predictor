@@ -1,25 +1,19 @@
 {
  "details": {
   "rows": {
-   "ecmwf_ifs": 660,
-   "ecmwf_ifs025": 660,
-   "gfs_seamless": 660,
-   "marine": 660,
+   "ecmwf_ifs": 0,
+   "ecmwf_ifs025": 630,
+   "gfs_seamless": 630,
+   "marine": 630,
    "ukmo_uk_deterministic_2km": 245
   },
   "run_times": {
    "ecmwf_ifs": "2027-01-02T06:00:00+00:00",
-   "ecmwf_ifs025": "2027-01-02T00:00:00+00:00",
-   "gfs_seamless": "2027-01-02T06:00:00+00:00",
-   "ukmo_uk_deterministic_2km": "2027-01-02T08:00:00+00:00"
+   "ecmwf_ifs025": "2027-01-02T06:00:00+00:00",
+   "gfs_seamless": "2027-01-02T12:00:00+00:00",
+   "ukmo_uk_deterministic_2km": "2027-01-02T14:00:00+00:00"
   },
   "shared_grid_cells": {
-   "ecmwf_ifs": [
-    [
-     "ardrossan",
-     "mid_ardrossan"
-    ]
-   ],
    "ecmwf_ifs025": [
     [
      "ardrossan",
@@ -42,6 +36,6 @@
  "job": "forecast",
  "last_error": "ForecastError: ecmwf_ifs: HTTP 429 Daily API request limit exceeded. Please try again tomorrow.; ukmo_uk_deterministic_2km: HTTP 429 Daily API request limit exceeded. Please try again tomorrow.; gfs_seamless: HTTP 429 Daily API request limit exceeded. Please try again tomorrow.; ecmwf_ifs025: HTTP 4",
  "last_failure": "2027-01-01T06:53:38+00:00",
- "last_success": "2027-01-02T12:53:33+00:00",
- "updated": "2027-01-02T12:53:33+00:00"
+ "last_success": "2027-01-02T18:46:59+00:00",
+ "updated": "2027-01-02T18:46:59+00:00"
 }
