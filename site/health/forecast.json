@@ -1,22 +1,47 @@
 {
  "details": {
   "rows": {
-   "ecmwf_ifs": 0,
-   "ecmwf_ifs025": 0,
-   "gfs_seamless": 0,
-   "marine": 685,
-   "ukmo_uk_deterministic_2km": 0
+   "ecmwf_ifs": 660,
+   "ecmwf_ifs025": 660,
+   "gfs_seamless": 660,
+   "marine": 660,
+   "ukmo_uk_deterministic_2km": 245
   },
   "run_times": {
-   "ecmwf_ifs": "2027-01-01T18:00:00+00:00",
-   "ecmwf_ifs025": "2027-01-01T18:00:00+00:00",
-   "gfs_seamless": "2027-01-02T00:00:00+00:00",
-   "ukmo_uk_deterministic_2km": "2027-01-02T02:00:00+00:00"
+   "ecmwf_ifs": "2027-01-02T06:00:00+00:00",
+   "ecmwf_ifs025": "2027-01-02T00:00:00+00:00",
+   "gfs_seamless": "2027-01-02T06:00:00+00:00",
+   "ukmo_uk_deterministic_2km": "2027-01-02T08:00:00+00:00"
+  },
+  "shared_grid_cells": {
+   "ecmwf_ifs": [
+    [
+     "ardrossan",
+     "mid_ardrossan"
+    ]
+   ],
+   "ecmwf_ifs025": [
+    [
+     "ardrossan",
+     "troon"
+    ],
+    [
+     "brodick",
+     "mid_ardrossan",
+     "mid_troon"
+    ]
+   ],
+   "gfs_seamless": [
+    [
+     "mid_ardrossan",
+     "mid_troon"
+    ]
+   ]
   }
  },
  "job": "forecast",
  "last_error": "ForecastError: ecmwf_ifs: HTTP 429 Daily API request limit exceeded. Please try again tomorrow.; ukmo_uk_deterministic_2km: HTTP 429 Daily API request limit exceeded. Please try again tomorrow.; gfs_seamless: HTTP 429 Daily API request limit exceeded. Please try again tomorrow.; ecmwf_ifs025: HTTP 4",
  "last_failure": "2027-01-01T06:53:38+00:00",
- "last_success": "2027-01-02T07:17:29+00:00",
- "updated": "2027-01-02T07:17:29+00:00"
+ "last_success": "2027-01-02T12:53:33+00:00",
+ "updated": "2027-01-02T12:53:33+00:00"
 }
