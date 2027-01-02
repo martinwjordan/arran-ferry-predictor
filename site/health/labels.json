@@ -1,18 +1,12 @@
 {
  "details": {
-  "days_labelled": [
-   "2026-12-31"
-  ],
+  "days_labelled": [],
   "labeller_version": 4,
-  "labels": {
-   "cancelled_other": 2,
-   "cancelled_unknown": 10,
-   "operated": 4
-  },
+  "labels": {},
   "relabelled_all": false,
   "settled_through": "2026-12-31"
  },
  "job": "labels",
- "last_success": "2027-01-02T00:07:48+00:00",
- "updated": "2027-01-02T00:07:48+00:00"
+ "last_success": "2027-01-02T00:27:41+00:00",
+ "updated": "2027-01-02T00:27:41+00:00"
 }
