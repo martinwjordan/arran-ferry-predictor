@@ -1,13 +1,7 @@
 {
- "checked_at": "2027-01-02T07:27:47+00:00",
- "status": "warn",
+ "checked_at": "2027-01-02T07:47:56+00:00",
+ "status": "ok",
  "failing_since": null,
- "checks": [
-  {
-   "id": "mass_removal_003",
-   "status": "warn",
-   "message": "CalMac's feed dropped 41 Ardrossan to Brodick sailings at once at 07:47 31 Dec; not treated as cancellations unless notices say so."
-  }
- ],
+ "checks": [],
  "quarantine_open": false
 }

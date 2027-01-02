@@ -1,9 +1,9 @@
 {
  "details": {
-  "checks": 1,
-  "status": "warn"
+  "checks": 0,
+  "status": "ok"
  },
  "job": "sanity",
- "last_success": "2027-01-02T07:27:47+00:00",
- "updated": "2027-01-02T07:27:47+00:00"
+ "last_success": "2027-01-02T07:47:56+00:00",
+ "updated": "2027-01-02T07:47:56+00:00"
 }
