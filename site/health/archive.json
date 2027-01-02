@@ -1,17 +1,16 @@
 {
  "details": {
-  "requests": 0,
-  "rows": 0,
-  "target": "2026-12-30",
+  "requests": 2,
+  "rows": 1200,
+  "target": "2026-12-31",
   "through": {
-   "ecmwf_ifs025": "2026-12-30",
-   "gfs_seamless": "2026-12-30"
+   "ecmwf_ifs025": "2026-12-31",
+   "gfs_seamless": "2026-12-31"
   }
  },
- "error": "ForecastError: top-up gfs_seamless 2026-12-31..2026-12-31: network error: _ssl.c:994: The handshake operation timed out",
  "job": "archive",
  "last_error": "ForecastError: top-up gfs_seamless 2026-12-31..2026-12-31: network error: _ssl.c:994: The handshake operation timed out",
  "last_failure": "2027-01-02T00:53:25+00:00",
- "last_success": "2027-01-01T20:36:10+00:00",
- "updated": "2027-01-02T00:53:25+00:00"
+ "last_success": "2027-01-02T06:53:32+00:00",
+ "updated": "2027-01-02T06:53:32+00:00"
 }
