@@ -6,10 +6,10 @@
    "ecmwf_ifs025": "2027-01-01T12:00:00+00:00",
    "gfs_seamless": "2027-01-01T12:00:00+00:00"
   },
-  "sailings": 58,
-  "with_chance": 58
+  "sailings": 79,
+  "with_chance": 79
  },
  "job": "predict",
- "last_success": "2027-01-01T23:57:36+00:00",
- "updated": "2027-01-01T23:57:36+00:00"
+ "last_success": "2027-01-02T00:07:46+00:00",
+ "updated": "2027-01-02T00:07:46+00:00"
 }
